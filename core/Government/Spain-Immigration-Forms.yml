@@ -1,0 +1,29 @@
+---
+title: Spain Immigration Forms (EX series)
+homepage: https://github.com/Lvalentine16/spain-immigration-forms
+category: Government
+description: Structured metadata for all 27 official Spanish immigration application forms (modelos EX) published by the Ministry of Inclusion, with official names, English and Ukrainian titles, links to the official and editable PDFs, and plain-language guide links. JSON and CSV.
+version: 1.0
+keywords: Spain, immigration, residence permits, government forms, extranjería, administrative procedures
+temporal: 2026
+spatial: Spain
+access_level: public
+data_quality: true
+data_dictionary: https://github.com/Lvalentine16/spain-immigration-forms/blob/main/README.md
+language: es,en,uk
+license: CC BY 4.0
+publisher:
+  - name: Guía Extranjeros
+    web: https://guiaextranjeros.es/
+organization:
+  - name: Guía Extranjeros
+    web: https://guiaextranjeros.es/
+issued_time: 2026-10-03
+sources:
+  - name: CSV
+    access_url: https://raw.githubusercontent.com/Lvalentine16/spain-immigration-forms/main/data/ex-forms.csv
+  - name: JSON
+    access_url: https://raw.githubusercontent.com/Lvalentine16/spain-immigration-forms/main/data/ex-forms.json
+references:
+  - title: Source of the forms (Ministerio de Inclusión, modelos generales)
+    reference: https://www.inclusion.gob.es/web/migraciones/modelos-generales
