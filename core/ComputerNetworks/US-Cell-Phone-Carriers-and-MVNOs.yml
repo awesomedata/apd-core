@@ -1,0 +1,40 @@
+---
+title: US Cell Phone Carriers and MVNOs, Host Network and Shutdown Status
+homepage: https://github.com/mcurtismccoy-stack/us-cell-phone-carriers
+category: ComputerNetworks
+description: >-
+  317 US cell phone carriers, MVNOs and phone-service brands (300 mobile, 12
+  wireline, 5 VoIP), each mapped to the network that carries its calls:
+  Verizon, T-Mobile, AT&T, its own network, more than one network, or Sprint
+  (retired) for brands that ran on Sprint's shut-down network. A host network
+  is recorded only when the carrier names it or two independent sources agree;
+  otherwise it is left blank. 165 brands that no longer operate stay in the
+  file with a flag. A companion file lists those 165 shutdowns with when it
+  happened, what happened to the brand and where its customers went. Two CSV
+  files with field definitions.
+version: '2026-11-27.3'
+keywords: MVNO, wireless carriers, cell phone carriers, host network, Verizon, T-Mobile, AT&T, Sprint, defunct carriers, telecommunications, United States
+temporal: 2026-11
+spatial: United States
+access_level: public
+accrual_periodicity: irregular
+specification: https://github.com/mcurtismccoy-stack/us-cell-phone-carriers/blob/main/README-carriers.md
+data_quality: false
+language: en
+license: CC BY 4.0
+publisher:
+  - name: BestCellular.com
+    web: https://bestcellular.com/data/
+issued_time: 2026.11
+sources:
+  - name: US cell phone carriers and MVNOs (CSV)
+    access_url: https://github.com/mcurtismccoy-stack/us-cell-phone-carriers/blob/main/bestcellular-us-carriers-mvnos-2026-11-27.csv
+  - name: US wireless carriers that shut down (CSV)
+    access_url: https://github.com/mcurtismccoy-stack/us-cell-phone-carriers/blob/main/bestcellular-us-carriers-that-shut-down-2026-11-27.csv
+  - name: Zenodo record, carrier list (DOI)
+    access_url: https://doi.org/10.5281/zenodo.24614145
+  - name: Zenodo record, carriers that shut down (DOI)
+    access_url: https://doi.org/10.5281/zenodo.24618486
+references:
+  - title: Hugging Face mirror
+    reference: https://huggingface.co/datasets/MCurtisMcCoy/us-cell-phone-carriers
