@@ -1,0 +1,18 @@
+---
+title: Counter-Strike 2 Steam case asking prices around the November 2026 Market update
+homepage: https://steamvaults.org/data/cs2-case-market-update-2026-11-23/steamvaults-cs2-case-market-followthrough-2026-11-23.csv
+category: Entertainment
+description: >
+  A fixed panel of 27 Counter-Strike 2 cases observed on the Steam Community Market
+  from November 23 through 26, 2026. The CSV contains 135 rows with the item name,
+  observation phase, UTC timestamp, lowest asking price in USD, and links to the
+  item history and its Steam listing. The five phases span the pre-announcement
+  observation, the first post-announcement reading, and readings near 24, 48,
+  and 72 hours after the update.
+keywords: Counter-Strike 2, Steam Community Market, listing prices, matched panel, virtual goods
+temporal: 2026-11-23 through 2026-11-26 UTC
+access_level: public
+language: en
+references:
+  - title: Observation windows, sample selection and summary
+    reference: https://steamvaults.org/blog/steam-market-update-cs2-case-prices-2026-11-23
