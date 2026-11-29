@@ -1,0 +1,24 @@
+---
+title: US card dispute and chargeback data
+homepage: https://github.com/chargewarden/chargeback-data
+category: Finance
+description: >
+  Sourced CSV and JSON on US card disputes: published dispute fees of US
+  payment providers on standard pricing (17 fee lines), 104 Visa, Mastercard, American Express
+  and Discover dispute reason codes with time limits, and CFPB consumer complaint
+  counts about disputed card purchases from 2017 to 2026. Every row links to its
+  primary source.
+keywords: chargebacks, card disputes, payments, dispute fees, reason codes, CFPB
+access_level: public
+license: CC BY 4.0
+language: en
+spatial: United States
+temporal: 2017-2026
+publisher:
+  - name: ChargeWarden
+    web: https://chargewarden.com
+sources:
+  - name: CFPB Consumer Complaint Database
+    access_url: https://www.consumerfinance.gov/data-research/consumer-complaints/
+  - name: Visa Core Rules and Visa Product and Service Rules
+    access_url: https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf
