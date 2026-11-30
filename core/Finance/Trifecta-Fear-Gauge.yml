@@ -1,0 +1,31 @@
+---
+title: Trifecta Fear Gauge daily sentiment series, 2020 to present
+homepage: https://github.com/trifectasignals/fear-gauge-feed
+category: Finance
+description: Daily U.S. stock market sentiment gauge on a 0-100 scale (0 = extreme fear, 100 = extreme greed), read from the daily close and published as a JSON feed. The feed's series array carries every daily reading from 2020-01-02 onward (1,735 readings through 2026-11-25), together with the current reading's zone and six published component readings. Updated after each U.S. market close. Plain JSON over HTTPS, no API key or signup. The linked repository documents the feed's fields and zones and includes ready-to-run Python and JavaScript examples.
+version:
+keywords: stock market sentiment, fear and greed, sentiment index, daily time series, JSON feed, U.S. equities
+image:
+temporal: 2020-2026
+spatial: United States
+access_level: public
+copyrights: Free to read and display with a visible credit to Trifecta Signals (see the repository Terms). Data provided as-is.
+accrual_periodicity: daily
+specification: https://github.com/trifectasignals/fear-gauge-feed/blob/main/openapi.yaml
+data_quality: false
+data_dictionary:
+language: en
+license: Free with credit (feed data, see repository Terms); MIT (example code)
+publisher:
+  - name: Trifecta Signals
+    web: https://trifectasignals.com
+organization:
+  - name: Trifecta Signals
+    web: https://trifectasignals.com
+issued_time: '2026.11'
+sources:
+  - name: fear-gauge.json
+    access_url: https://trifectasignals.com/fear-gauge.json
+references:
+  - title: Trifecta Fear Gauge feed documentation (fields, zones, terms)
+    reference: https://github.com/trifectasignals/fear-gauge-feed
