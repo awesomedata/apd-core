@@ -1,0 +1,29 @@
+---
+title: Spain - Approved and unannounced firefighter posts
+homepage: https://github.com/albnavper/plazas-bombero-sin-convocar
+category: Government
+description: Open data on firefighter posts (open-competition quota) approved in Spanish public employment offers (OEP) and not yet called, with the official gazette reference and the date each offer lapses (EBEP art. 70, three years). CSV and JSON, updated weekly.
+version:
+keywords: Spain, firefighters, public employment, public job offers, OEP, official gazette
+image:
+temporal:
+spatial: Spain
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification:
+data_quality: false
+data_dictionary: https://github.com/albnavper/plazas-bombero-sin-convocar#campos
+language: es
+license: CC BY 4.0
+publisher:
+  - name: Ojo de Fuego
+    web: https://ojodefuego.com
+organization:
+sources:
+  - name: Zenodo (DOI 10.5281/zenodo.24542843)
+    access_url: https://doi.org/10.5281/zenodo.24542843
+  - name: GitHub Pages
+    access_url: https://albnavper.github.io/plazas-bombero-sin-convocar/
+references:
+issued_time: 2026.11
