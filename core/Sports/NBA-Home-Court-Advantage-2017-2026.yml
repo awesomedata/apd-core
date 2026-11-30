@@ -30,8 +30,6 @@ sources:
     access_url: https://github.com/MrBridgeHQ/mrbridge-datasets/blob/main/nba-home-court-2017-2026/nba-home-court-2017-2026.json
   - name: Zenodo archive
     access_url: https://doi.org/10.5281/zenodo.20936430
-  - name: Hugging Face mirror
-    access_url: https://huggingface.co/datasets/Mr-Bridge/nba-home-court-2017-2026
 references:
   - title:
     reference:
