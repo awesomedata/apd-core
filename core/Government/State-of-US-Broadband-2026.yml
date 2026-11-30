@@ -1,0 +1,31 @@
+---
+title: State of US Broadband 2026 — State Ranking Dataset
+homepage: https://github.com/ispseek/us-state-broadband-data
+category: Government
+description: This dataset contains rankings of all 50 US states plus DC, Puerto Rico and the U.S. Virgin Islands on broadband choice, price, fiber access and 100 Mbps+ availability, built from FCC Broadband Data Collection filings (June 2026) and verified provider plan pages. It includes overall scores, grades and four 0-100 sub-scores per state, plus raw statistics for five states. Archived with DOI 10.5281/zenodo.24663419.
+version: 2026.1
+keywords: broadband, internet, FCC, telecommunications, United States
+image:
+temporal:
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity: annual
+specification:
+data_quality: false
+data_dictionary: https://github.com/ispseek/us-state-broadband-data/blob/main/data-dictionary.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: ISPSeek Research Team
+    web: https://ispseek.com
+organization:
+  - name: ISPSeek
+    web: https://ispseek.com
+issued_time: 2026.11
+sources:
+  - name: FCC Broadband Data Collection
+    access_url: https://broadbandmap.fcc.gov/
+references:
+  - title: State of US Broadband 2026 — State Ranking Dataset
+    reference: https://doi.org/10.5281/zenodo.24663419
