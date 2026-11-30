@@ -1,0 +1,29 @@
+---
+title: SalvageAlert Salvage Auction Lots Daily Sample
+homepage: https://github.com/SalvageAlert/SalvageAlert-auctions-dataset
+category: Transportation
+description: Free daily CSV sample of salvage and insurance vehicle auction lots from Copart and IAA (US, Canada, UK), Copart Germany, Japanese auctions and Encar Korea. Each file holds the lots whose sale fell on that day (up to 1,000 rows per auction) with year, make, model, damage, title type, odometer, location and sale date in one schema across auctions. Some premium fields (VIN, bids, values, seller, image and listing URLs) are masked in the free sample. Field definitions in schema/fields.json.
+version: 1
+keywords: vehicles,cars,salvage,auctions,Copart,IAA,insurance,used cars,CSV,daily
+image:
+temporal: 2026-10-30 to present (daily files)
+spatial: United States, Canada, United Kingdom, Germany, Japan, South Korea
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification: https://github.com/SalvageAlert/SalvageAlert-auctions-dataset/blob/main/schema/fields.json
+data_quality: true
+data_dictionary: https://github.com/SalvageAlert/SalvageAlert-auctions-dataset/blob/main/schema/fields.json
+language: en
+license: CC BY-NC 4.0
+publisher: SalvageAlert
+organization:
+  - name: SalvageAlert
+    web: https://salvagealert.com/
+issued_time: 2026-10-30
+sources:
+  - name: SalvageAlert auctions dataset (GitHub, daily CSV files)
+    access_url: https://github.com/SalvageAlert/SalvageAlert-auctions-dataset/tree/main/data
+references:
+  - title: Dataset README with schema and example queries
+    reference: https://github.com/SalvageAlert/SalvageAlert-auctions-dataset#readme
