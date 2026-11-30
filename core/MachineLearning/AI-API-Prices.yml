@@ -1,0 +1,42 @@
+---
+title: AI API Prices Dataset
+homepage: https://github.com/Liutasil501/ai-api-prices
+category: MachineLearning
+description: >-
+  Normalized daily list prices for over 2,000 AI models and 3,100 API offers
+  across 59 providers and 7 modalities (text, image, video, speech-to-text,
+  text-to-speech, embedding, and web search). One row per model and provider
+  with normalized USD rates in each modality's natural unit, official provider
+  source URL, upstream open dataset attribution, first_seen_at, and
+  last_changed_at. Automated pipeline guards require price changes to persist
+  across two consecutive daily runs before publication. Available as CSV and
+  JSON with full daily Git commit price history.
+version: "2026-11-30"
+keywords: ai pricing, llm, inference cost, machine learning, apis, open data, benchmarking
+temporal: 2026 to present
+spatial: Worldwide
+access_level: public
+copyrights: MIT
+accrual_periodicity: daily
+data_dictionary: https://github.com/Liutasil501/ai-api-prices#readme
+language: en
+license: MIT
+publisher:
+  - name: AISelect.online
+    web: https://aiselect.online/open-data
+organization:
+  - name: AISelect.online
+    web: https://aiselect.online
+issued_time: 2026.10
+sources:
+  - name: CSV in the repository
+    access_url: https://raw.githubusercontent.com/Liutasil501/ai-api-prices/main/ai-api-prices.csv
+  - name: JSON in the repository
+    access_url: https://raw.githubusercontent.com/Liutasil501/ai-api-prices/main/ai-api-prices.json
+  - name: Hugging Face mirror
+    access_url: https://huggingface.co/datasets/AiSelectOnline/ai-api-prices
+  - name: Kaggle mirror
+    access_url: https://www.kaggle.com/datasets/aiselect/ai-api-prices-llm-image-video-audio-and-search
+references:
+  - title: Methodology and daily documentation
+    reference: https://aiselect.online/methodology
