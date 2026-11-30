@@ -1,0 +1,47 @@
+---
+title: FDA GxP Enforcement & Regulatory Open Datasets (2021-2026)
+homepage: https://github.com/opvia/fda-gxp-datasets
+category: Healthcare
+description: Clean CSV and JSON datasets of official US FDA GxP enforcement and regulatory records compiled from FDA Inspection Observations (Form 483s FY2023-FY2025), live FY2026 FDA QMSR ISO 13485 citations, 1,608 FDA GxP Warning Letters (2021-2026), 15,036 openFDA drug and device recalls by quality root cause, 100 active FDA Section 503B outsourcing facilities (corporate registration data only, personal contacts omitted), and 56 operational clauses across 21 CFR Part 11, EU GMP Annex 11, and ISO 13485:2016.
+version: 2026.11
+keywords: FDA, Form 483, Warning Letters, openFDA, Recalls, QMSR, ISO 13485, 503B, CGMP, GxP, pharmaceuticals, medical devices, 21 CFR Part 11
+image:
+temporal: 2021-01/2026-11
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://github.com/opvia/fda-gxp-datasets/blob/main/README.md
+language: en
+license: CC0 1.0 Universal
+publisher:
+  - name: Seal (Opvia Ltd)
+    web: https://seal.run
+organization:
+  - name: Seal (Opvia Ltd)
+    web: https://seal.run
+issued_time: 2026-11-30
+sources:
+  - name: FDA GxP Warning Letters 2021-2026 (CSV)
+    access_url: https://raw.githubusercontent.com/opvia/fda-gxp-datasets/main/data/fda-warning-letters-2021-2026.csv
+  - name: FDA Form 483 & FY2026 QMSR Citations (CSV)
+    access_url: https://raw.githubusercontent.com/opvia/fda-gxp-datasets/main/data/fda-form-483-citations.csv
+  - name: FDA Section 503B Outsourcing Facilities (CSV)
+    access_url: https://raw.githubusercontent.com/opvia/fda-gxp-datasets/main/data/fda-503b-outsourcing-facilities.csv
+  - name: openFDA Drug & Device Recall Causes 2023-2026 (CSV)
+    access_url: https://raw.githubusercontent.com/opvia/fda-gxp-datasets/main/data/openfda-recall-causes-2023-2026.csv
+  - name: 21 CFR 820 to FDA QMSR Crosswalk (CSV)
+    access_url: https://raw.githubusercontent.com/opvia/fda-gxp-datasets/main/data/qmsr-iso13485-crosswalk.csv
+  - name: GxP Regulatory Clauses (CSV)
+    access_url: https://raw.githubusercontent.com/opvia/fda-gxp-datasets/main/data/gxp-regulatory-clauses.csv
+references:
+  - title: 2026 State of FDA GxP Enforcement Report
+    reference: https://seal.run/tools/fda-enforcement-report-2026
+  - title: FDA Form 483 Citation Explorer
+    reference: https://seal.run/tools/fda-483-explorer
+  - title: FDA GxP Warning Letters Explorer
+    reference: https://seal.run/tools/fda-warning-letters
+  - title: FDA Registered Outsourcing Facilities (Section 503B)
+    reference: https://www.fda.gov/drugs/human-drug-compounding/registered-outsourcing-facilities
