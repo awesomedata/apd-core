@@ -1,0 +1,37 @@
+---
+title: US tax-exempt organizations with coordinates (IRS EO BMF, geocoded)
+homepage: https://huggingface.co/datasets/gridpin/us-nonprofits-geocoded
+category: Government
+description: >-
+  The IRS Exempt Organizations Business Master File extract of 2026-11-10 with a latitude and longitude for each street address. 1,606,273 organizations, one row per EIN, with name, city, state, ZIP, subsection, NTEE code and ruling date as in the IRS extract, plus the point, the precision of the point (house number, street range, street, town or none) and the address the point belongs to. Post-office-box addresses and the IRS "In Care of Name" field are left out. One Parquet file, downloadable without login.
+version: 2026-11-10
+keywords:
+  - nonprofits
+  - IRS
+  - tax-exempt organizations
+  - EO BMF
+  - geocoded
+  - geospatial
+  - United States
+image:
+temporal: IRS extract of 2026-11-10
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary: https://huggingface.co/datasets/gridpin/us-nonprofits-geocoded
+language: en
+license: IRS public extract; address sources listed on the dataset card
+publisher:
+  - name: GridPin maintainers
+    web: https://huggingface.co/gridpin
+organization:
+issued_time: 2026.11
+sources:
+  - name: Hugging Face (Parquet)
+    access_url: https://huggingface.co/datasets/gridpin/us-nonprofits-geocoded
+references:
+  - title: IRS Exempt Organizations Business Master File Extract
+    reference: https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf
