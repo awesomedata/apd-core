@@ -1,0 +1,45 @@
+---
+title: AI Video Generation Pricing & Cost-Per-Clip Index (2026)
+homepage: https://github.com/watchingyourback1/ai-video-pricing-index
+category: Economics
+description: >-
+  1,283 verified retail subscription and direct pay-per-second API pricing rates across 53 AI video
+  generation platforms (232 subscription tiers) and 31 canonical video models (including Seedance 2.5,
+  Kling 4.0, Wan 3.0, Google Veo 3.1, Magi-2, and Runway Gen-4.5). Normalizes credit-based subscriptions
+  and per-second APIs into comparable USD/second rates, cross-platform arbitrage spreads, and 1x/2.5x/3x
+  retry-adjusted cost-per-usable-clip benchmarks. Refreshed daily in JSON and CSV under CC BY 4.0 with
+  no authentication required.
+version: 2026.12.0
+keywords: AI video, video generation, pricing, API pricing, subscription pricing, SaaS economics, cost per clip, Seedance, Kling, Wan, Veo, Runway, open data
+image:
+temporal: 2025-01-01 to present
+spatial: global (prices in USD)
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification: https://aivideowatch.com/api/v1/openapi.json
+data_quality: true
+data_dictionary: https://aivideowatch.com/methodology
+language: en
+license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+publisher:
+  - name: AIVideoWatch
+    web: https://aivideowatch.com/
+organization:
+  - name: AIVideoWatch
+    web: https://aivideowatch.com/
+issued_time: 2026.12
+sources:
+  - name: Cost-per-clip CSV on GitHub (direct download)
+    access_url: https://raw.githubusercontent.com/watchingyourback1/ai-video-pricing-index/main/data/cost-per-clip.csv
+  - name: Full pricing JSON on GitHub (direct download)
+    access_url: https://raw.githubusercontent.com/watchingyourback1/ai-video-pricing-index/main/data/pricing.json
+  - name: Live cost-per-clip CSV endpoint (no auth, CC BY 4.0)
+    access_url: https://aivideowatch.com/api/v1/cost-per-clip.csv
+  - name: Live models JSON endpoint (no auth, CC BY 4.0)
+    access_url: https://aivideowatch.com/api/v1/models.json
+references:
+  - title: Dataset documentation and schema overview
+    reference: https://aivideowatch.com/datasets
+  - title: Pricing verification and credit-normalization methodology
+    reference: https://aivideowatch.com/methodology
