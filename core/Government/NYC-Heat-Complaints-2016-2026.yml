@@ -1,0 +1,32 @@
+---
+title: NYC Heat and Hot Water Complaints (2016-2026)
+homepage: https://github.com/arimove/arimove-open-data
+category: Government
+description: Derived CSV and JSON tables (10 flat CSVs, 110-column codebook, Frictionless datapackage.json, and results.json) and reproducible Python 3 (stdlib-only) scripts covering ten winters (2016-17 through 2025-26) of NYC HPD heat and hot water 311 complaints (2,445,429 deduplicated complaints) joined with PLUTO residential tax lots (171,942 lots with 3+ residential units, excluding NYCHA) and NOAA NCEI Central Park daily weather. Includes exact Socrata and NOAA queries, definitions, and documented data limitations. Independent project built on public records, not affiliated with the City of New York or HPD.
+version: 1.0
+keywords: NYC, New York City, 311, HPD, heat complaints, hot water, housing, PLUTO, NOAA, municipal data
+image:
+temporal: 2016-2026
+spatial: New York City, New York, United States
+access_level: public
+copyrights:
+accrual_periodicity: irregular
+specification:
+data_quality: false
+data_dictionary: https://github.com/arimove/arimove-open-data/blob/main/heat-complaints/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Arimove
+    web: https://arimove.com
+organization:
+  - name:
+    web:
+issued_time: 2026.11
+sources:
+  - name: NYC Open Data - HPD Housing Maintenance Code Complaints and Problems (ygpa-z7cr)
+    access_url: https://data.cityofnewyork.us/Housing-Development/Housing-Maintenance-Code-Complaints-and-Problems/ygpa-z7cr
+  - name: NYC Open Data - Primary Land Use Tax Lot Output (PLUTO, 64uk-42ks)
+    access_url: https://data.cityofnewyork.us/City-Government/Primary-Land-Use-Tax-Lot-Output-PLUTO-/64uk-42ks
+  - name: NOAA NCEI Daily Summaries (Central Park USW00094728)
+    access_url: https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00094728&startDate=2016-07-01&endDate=2026-11-16&dataTypes=TMIN,TMAX&units=standard&format=json
