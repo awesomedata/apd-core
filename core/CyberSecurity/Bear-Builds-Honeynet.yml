@@ -1,0 +1,22 @@
+---
+title: Bear Builds Honeynet
+homepage: https://github.com/beartester34/bearbuilds-honeynet
+category: CyberSecurity
+description: One year (22 Nov 2025 to 28 Nov 2026) of scrubbed request-level events from a single honeypot sensor on one VPS, about 9.8 million deduplicated events from 58,270 source IPs. Covers SSH, MySQL, VPN logins and web panels, plus four weeks of emulated AI and developer tools (Ollama, Open WebUI, MCP, Docker and Kubernetes APIs and others). Includes IP blocklists, credential wordlists and statistics. JSON Lines and Parquet on Hugging Face (firstlightdog/bearbuilds-honeynet); archived on Zenodo (DOI 10.5281/zenodo.24705488).
+version: 1.0.0
+keywords: honeypot, threat intelligence, SSH brute force, network security, AI security, MCP, credential stuffing
+image:
+temporal: 2025-11-22/2026-11-28
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: CC BY 4.0
+publisher:
+organization:
+issued_time: 2026.12
+sources: []
