@@ -1,0 +1,36 @@
+---
+title: FDIC Bank Health and Financials MCP
+homepage: https://www.mcpstamp.com/free-servers/fdic-bank-health-financials-mcp/
+category: Finance
+description: Free keyless Model Context Protocol (MCP) server and live dataset interface for U.S. FDIC BankFind institutional profiles, quarterly Call Report financials (assets, deposits, equity, ROA, ROE), bank failure history, and branch locations.
+version: 1.0
+keywords:
+  - fdic
+  - banking
+  - call reports
+  - bank failures
+  - financial data
+  - mcp
+image:
+temporal: 1934 to present
+spatial: United States
+access_level: public
+copyrights: Public Domain (FDIC BankFind data)
+accrual_periodicity: quarterly
+specification:
+data_quality: false
+data_dictionary: https://github.com/theluckystrike/fdic-bank-health-financials-mcp
+language: en
+license: MIT
+publisher:
+  - name: McpStamp
+    web: https://www.mcpstamp.com
+organization:
+  - name: McpStamp
+    web: https://www.mcpstamp.com
+issued_time: 2026.12
+sources:
+  - name: GitHub repository
+    access_url: https://github.com/theluckystrike/fdic-bank-health-financials-mcp
+  - name: Live MCP documentation and endpoint
+    access_url: https://www.mcpstamp.com/free-servers/fdic-bank-health-financials-mcp/
