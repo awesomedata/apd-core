@@ -1,0 +1,31 @@
+---
+title: 3CReal Real Bokeh Pairs from Three Camera Systems
+homepage: https://huggingface.co/datasets/ming0531/3CReal
+category: ImageProcessing
+description: 89 real image pairs for bokeh rendering, refocusing and defocus deblurring, each showing one scene from a fixed tripod as a deep depth-of-field input and a shallow depth-of-field target, with the target's focal point. Captured with three camera and lens systems (Canon EOS 750D, FUJIFILM X-E5, FUJIFILM X100VI); pairs are aligned by ECC registration and include EXIF metadata.
+version: 1.0
+keywords: bokeh, depth of field, refocusing, defocus, computational photography.
+image: https://huggingface.co/datasets/ming0531/3CReal/resolve/main/preview.jpg
+temporal:
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: https://creativecommons.org/licenses/by-nc/4.0/
+publisher:
+  - name:
+    web:
+organization:
+  - name: National Cheng Kung University; University at Albany, SUNY; National Yang Ming Chiao Tung University
+    web:
+issued_time: 2026.10
+sources:
+  - name: 3CReal (Hugging Face)
+    access_url: https://huggingface.co/datasets/ming0531/3CReal
+references:
+  - title: "FlashReFocus: Interactive Image Refocusing in Seconds"
+    reference: https://arxiv.org/abs/2610.23297
