@@ -1,0 +1,36 @@
+---
+title: U.S. Verified Military and Veteran Brand Discount Policies Dataset (198 Brands)
+homepage: https://github.com/holaclea/military-discount-checklist
+category: SocialSciences
+description: Source-dated audit dataset of 198 U.S. retail, travel, wireless, and everyday consumer brands offering military and veteran discounts, documenting exact discount percentages, eligible groups (Active Duty, Veterans, Military Spouses), verification gates (ID.me, SheerID, GovX, in-store ID), and primary source URLs. Includes publisher comparison tables and offline audit scripts in CSV and JSON under MIT license.
+version: 2026.11
+keywords: military discounts, veteran benefits, consumer policy, ID.me, SheerID, US retail, open data
+temporal: 2026
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification: https://github.com/holaclea/military-discount-checklist/blob/main/source-audit.md
+data_quality: true
+data_dictionary: https://github.com/holaclea/military-discount-checklist/blob/main/README.md
+language: en
+license: MIT
+publisher:
+  - name: SaluteScout Open Audit Checklist
+    web: https://github.com/holaclea/military-discount-checklist
+organization:
+  - name: SaluteScout
+    web: https://salutescout.com
+issued_time: 2026.11
+sources:
+  - name: Audited 198-Brand Military Discounts CSV (GitHub)
+    access_url: https://raw.githubusercontent.com/holaclea/military-discount-checklist/main/audited-brands-2026-11-28.csv
+  - name: Audited 198-Brand Military Discounts JSON (GitHub)
+    access_url: https://raw.githubusercontent.com/holaclea/military-discount-checklist/main/audited-brands-2026-11-28.json
+  - name: Publisher Comparison CSV (GitHub)
+    access_url: https://raw.githubusercontent.com/holaclea/military-discount-checklist/main/publisher-comparison.csv
+references:
+  - title: Source Audit Methodology
+    reference: https://github.com/holaclea/military-discount-checklist/blob/main/source-audit.md
+  - title: Interactive Directory & Verification Walkthroughs
+    reference: https://salutescout.com/
