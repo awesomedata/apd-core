@@ -1,0 +1,35 @@
+---
+title: Global B2B Market Size Index
+homepage: https://github.com/BlackMangoMarketing/global-b2b-market-size-index
+category: Economics
+description: Open CSV dataset estimating reachable business contacts across 249 countries and territories, 2,997 states/provinces, and 147 industries (70,092 country x region x industry segments), rounded to two significant figures with no personal or company-level PII.
+version: 1.0
+keywords: b2b, economics, market size, industries, international, csv
+image:
+temporal: 2026
+spatial: global
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Black Mango
+    web: https://blackmango.ca
+organization:
+  - name: Black Mango
+    web: https://blackmango.ca
+issued_time: 2026.12
+sources:
+  - name: GitHub CSV Repository
+    access_url: https://github.com/BlackMangoMarketing/global-b2b-market-size-index
+  - name: Zenodo Archive
+    access_url: https://doi.org/10.5281/zenodo.24672459
+  - name: Hugging Face
+    access_url: https://huggingface.co/datasets/BlackMangoMarketing/global-b2b-market-size-index
+references:
+  - title: People Data Labs Free Company Dataset
+    reference: https://www.peopledatalabs.com/company-dataset
