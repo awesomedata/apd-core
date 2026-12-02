@@ -1,0 +1,34 @@
+---
+title: U.S. SCHD Dividend ETF Holdings and Split-Adjusted Distribution History Dataset
+homepage: https://github.com/holaclea/dividend-data-toolkit
+category: Finance
+description: Open CSV dataset of Schwab U.S. Dividend Equity ETF (SCHD) 102 constituent holdings snapshots, weights, sectors, and split-adjusted quarterly dividend payout records, bundled with zero-dependency Python audit scripts, JSON schemas, and automated verification tests. Released under MIT license for personal finance and quantitative dividend compounding research.
+version: 1.0.0
+keywords: SCHD, dividend ETF, DRIP, dividend history, ETF holdings, US equities, open data
+temporal: 2011 to 2026
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: quarterly
+specification: https://github.com/holaclea/dividend-data-toolkit/blob/main/data-dictionary.md
+data_quality: true
+data_dictionary: https://github.com/holaclea/dividend-data-toolkit/blob/main/data-dictionary.md
+language: en
+license: MIT
+publisher:
+  - name: DividendSteps Open Data Toolkit
+    web: https://github.com/holaclea/dividend-data-toolkit
+organization:
+  - name: DividendSteps
+    web: https://dividendsteps.com
+issued_time: 2026.09
+sources:
+  - name: SCHD Holdings CSV (GitHub)
+    access_url: https://raw.githubusercontent.com/holaclea/dividend-data-toolkit/main/schd-holdings-2026-09-08.csv
+  - name: SCHD Payments History CSV (GitHub)
+    access_url: https://raw.githubusercontent.com/holaclea/dividend-data-toolkit/main/schd-payments-as-listed.csv
+references:
+  - title: Primary Data Sources & Methodology
+    reference: https://github.com/holaclea/dividend-data-toolkit/blob/main/SOURCES.md
+  - title: Interactive SCHD Holdings & DRIP Explorer
+    reference: https://dividendsteps.com/schd-holdings-list/
