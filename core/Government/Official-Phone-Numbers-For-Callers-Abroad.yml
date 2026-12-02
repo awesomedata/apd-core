@@ -1,0 +1,35 @@
+---
+title: Official Phone Numbers for Callers Abroad
+homepage: https://doi.org/10.5281/zenodo.24369439
+category: Government
+description: The numbers that tax offices, pension and benefits agencies, immigration services, consulates, banks, mobile carriers and airlines publish for people calling them from outside their country, one row per line, in about 100 countries. Each row has the number as the organisation writes it and in E.164, the hours as published with their IANA time zone, a note on what the line is for, the organisation's own page it was read on and the date it was read. Domestic short and toll-free numbers usually do not connect from abroad, which is why these lines exist. Available as CSV and JSON on the live directory and archived on Zenodo with a DOI.
+version: 2026.12
+keywords: government phone numbers, customer service numbers, calling from abroad, overseas callers, expatriates, international students, tax office, pensions, consulates, banks, E.164, open data
+image:
+temporal: 2026
+spatial: about 100 countries
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: irregular
+specification:
+data_quality: true
+data_dictionary: https://internationalcall.co/call/from-abroad/data
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: InternationalCall.co
+    web: https://internationalcall.co/
+organization:
+  - name: InternationalCall.co
+    web: https://internationalcall.co/
+issued_time: 2026.11
+sources:
+  - name: Directory JSON (live)
+    access_url: https://internationalcall.co/call/from-abroad/data
+  - name: Directory CSV (live)
+    access_url: https://internationalcall.co/call/from-abroad/data?format=csv
+  - name: Zenodo deposit (CSV and JSON)
+    access_url: https://doi.org/10.5281/zenodo.24369439
+references:
+  - title: Official numbers for callers abroad, by country and organisation
+    reference: https://internationalcall.co/call/from-abroad
