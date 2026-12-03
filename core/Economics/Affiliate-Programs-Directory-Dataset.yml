@@ -1,0 +1,34 @@
+---
+title: Affiliate Programs Directory Dataset
+homepage: https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs
+category: Economics
+description: Source-verified dataset of 4,132 affiliate programs across 19 categories and 18 affiliate networks, one row per program, with published commission rate, cookie window, recurring commission flag, network, requirements, modelled value per referral, verification date, and source URLs. Directly downloadable in JSONL and CSV formats without login or purchase.
+version: 2026.12
+keywords: affiliate programs, affiliate marketing, commission rates, SaaS pricing, e-commerce economics, referral economics, open data
+temporal: 2026
+spatial: global
+access_level: public
+copyrights: Attribution required (BestAffiliatePrograms.cc open data terms)
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs/blob/main/README.md
+language: en
+license: https://bestaffiliateprograms.cc/data#license
+publisher:
+  - name: BestAffiliatePrograms.cc
+    web: https://bestaffiliateprograms.cc/
+organization:
+  - name: BestAffiliatePrograms.cc
+    web: https://bestaffiliateprograms.cc/
+issued_time: 2026.10
+sources:
+  - name: Affiliate Programs Dataset (JSONL on Hugging Face)
+    access_url: https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs/resolve/main/affiliate-programs.jsonl
+  - name: Affiliate Programs Dataset (CSV on Hugging Face)
+    access_url: https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs/resolve/main/affiliate-programs.csv
+references:
+  - title: Dataset card and field definitions
+    reference: https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs
+  - title: Modelled value methodology
+    reference: https://bestaffiliateprograms.cc/methodology
