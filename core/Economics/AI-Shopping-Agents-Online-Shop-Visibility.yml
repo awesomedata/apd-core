@@ -1,0 +1,33 @@
+---
+title: What AI Shopping Agents Can See of 1,000 Online Shops
+homepage: https://github.com/fidemcheck/agent-shop-dataset
+category: Economics
+description: Measurement of 1,000 online shops in 14 countries (Spain, UK, Germany, France, Italy, Netherlands, Portugal, Ireland, Belgium, US, Mexico, Argentina, Colombia, Chile) on what a program acting for a buyer can learn from public sources before paying. Per shop, whether the website blocks programs, whether the company behind it can be matched in an official register (EU VIES) or a company TLS certificate, domain registration date (RDAP), certificate type, published return window, presence in open phishing lists, what robots.txt allows for AI agents acting for users, and whether the shop publishes a signed merchant file. Sample drawn from top stores by region and platform (Shopify, WooCommerce, PrestaShop, Magento, Shopware, Wix). No VAT numbers and no personal names. CSV.
+version: 1.0
+keywords: e-commerce, online shops, AI agents, agentic commerce, robots.txt, merchant identity, VIES, web measurement
+image:
+temporal: 2026-11-24
+spatial: Europe, North America, Latin America
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://github.com/fidemcheck/agent-shop-dataset#columns
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Fidem
+    web: https://github.com/fidemcheck
+organization:
+  - name: Fidem
+    web: https://github.com/fidemcheck
+issued_time: 2026.11
+sources:
+  - name: shops.csv
+    access_url: https://raw.githubusercontent.com/fidemcheck/agent-shop-dataset/main/shops.csv
+  - name: summary.json
+    access_url: https://raw.githubusercontent.com/fidemcheck/agent-shop-dataset/main/summary.json
+references:
+  - title: Method and limits
+    reference: https://github.com/fidemcheck/agent-shop-dataset#method-and-limits
