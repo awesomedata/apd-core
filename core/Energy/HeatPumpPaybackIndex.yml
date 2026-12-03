@@ -1,0 +1,22 @@
+---
+title: Heat Pump Payback Index (US states)
+homepage: https://github.com/hvacbaseline/heat-pump-payback-index
+category: Energy
+description: State-level estimates of heat pump payback years in the US (50 states plus DC), by current heating fuel and replacement timing, built from NOAA climate normals, EIA fuel prices and Census heating-fuel data
+version: 2026
+keywords: heat pump, residential heating, energy cost, payback
+image:
+temporal:
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: CC BY 4.0
+publisher: HVAC Baseline
+organization: HVAC Baseline
+issued_time: 2026
+sources: []
