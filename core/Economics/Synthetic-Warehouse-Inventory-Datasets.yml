@@ -1,0 +1,28 @@
+---
+title: Synthetic Warehouse and Inventory Analytics Datasets with Answer Keys
+homepage: https://github.com/maerskinua/loqmetra-datasets
+category: Economics
+description: Fully synthetic warehouse, inventory and logistics datasets for learning and for checking supply-chain calculations. Includes 200 SKUs x 24 months of demand with the expected ABC / XYZ / ABC-XYZ classification, an OTIF (on time in full) order-line case study, a messy ERP-style export with hidden data-quality traps and no answer key, a deterministic generator of a complete synthetic warehouse (orders, shipments, purchasing, receipts, cycle counts, shifts, costs; 23 tables), and a catalogue of 51 warehouse and inventory metrics with required fields and formulas. All companies and figures are fictional.
+version: 1.0
+keywords: supply chain, inventory management, warehouse, ABC analysis, XYZ analysis, OTIF, logistics, synthetic data
+image:
+temporal: 2024-2026
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary: https://github.com/maerskinua/loqmetra-datasets/blob/main/docs/DATA-DICTIONARY.md
+language: en
+license: CC BY 4.0 (data), MIT (generator code)
+publisher: LOQMETRA
+organization: LOQMETRA
+issued_time: 2026.12
+sources:
+  - name: ABC/XYZ demand data with answer key
+    access_url: https://github.com/maerskinua/loqmetra-datasets/tree/main/data/abc-xyz
+  - name: OTIF case study
+    access_url: https://github.com/maerskinua/loqmetra-datasets/tree/main/data/otif-nordpeak
+  - name: Data-quality challenge export
+    access_url: https://github.com/maerskinua/loqmetra-datasets/tree/main/challenges/dommelvaart
