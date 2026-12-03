@@ -1,0 +1,41 @@
+---
+title: AI Training Pay - Listed Pay for AI Training Jobs
+homepage: https://www.aitrainingpay.com/open-data
+category: Economics
+description: Every open AI training role (RLHF, model evaluation, expert data, annotation) on the public job boards of 16 platforms, including Mercor, Handshake AI, Alignerr, micro1, Turing, Invisible, OpenTrain AI, RWS TrainAI and Welo Data. Each row has the title, platform, field, language, places, the pay the listing states with its unit, an hourly equivalent, required credentials and posting date. "Up to" ceilings are flagged and kept apart from ranges, and a role reposted on another board is counted once. Refreshed every one to two days, with daily history since October 2026 and a frozen monthly panel. Listed pay, not earnings.
+version: 2026.12
+keywords: labor economics, gig economy, AI training, RLHF, data annotation, wages, remote work, platform work
+image:
+temporal: 2026-
+spatial: global
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification:
+data_quality: true
+data_dictionary: https://www.aitrainingpay.com/methodology
+language: en
+license: CC BY 4.0
+publisher:
+  - name: AI Training Pay (Hokuto Labs)
+    web: https://www.aitrainingpay.com/
+organization:
+  - name: Hokuto Labs
+    web: https://www.aitrainingpay.com/about
+issued_time: 2026.10
+sources:
+  - name: Open roles (CSV)
+    access_url: https://www.aitrainingpay.com/data/roles.csv
+  - name: Open roles (JSON)
+    access_url: https://www.aitrainingpay.com/data/roles.json
+  - name: Median pay by field (CSV)
+    access_url: https://www.aitrainingpay.com/data/pay-by-field.csv
+  - name: Daily history (CSV)
+    access_url: https://www.aitrainingpay.com/trends.csv
+  - name: Monthly panel
+    access_url: https://www.aitrainingpay.com/research/monthly-panel
+references:
+  - title: Dataset DOI (Zenodo)
+    reference: https://doi.org/10.5281/zenodo.24525171
+  - title: Methodology
+    reference: https://www.aitrainingpay.com/methodology
