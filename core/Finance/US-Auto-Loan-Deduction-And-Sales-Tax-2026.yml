@@ -1,0 +1,33 @@
+---
+title: U.S. Auto Loan Interest Deduction & 50-State Car Sales Tax Benchmark (2026)
+homepage: https://github.com/carfinancelab/us-auto-loan-tax-open-data
+category: Finance
+description: Open CSV and JSON benchmark covering 50 popular 2026 U.S. vehicles (final-assembly status, U.S. assembly plants, VIN WMI/plant codes, and estimated Year-1 IRS Schedule 1-A interest tax savings) and all 51 U.S. jurisdictions (50 states plus D.C. auto sales tax rates and trade-in credit rules). Direct download, no signup, CC BY 4.0.
+version: 2026.1.1
+keywords: auto-loan, irs-schedule-1a, us-car-sales-tax, nhtsa-vin, automotive-finance, csv
+image:
+temporal: 2025 to 2028
+spatial: United States (50 states + D.C.)
+access_level: public
+copyrights:
+accrual_periodicity: annual
+specification:
+data_quality: false
+data_dictionary: https://github.com/carfinancelab/us-auto-loan-tax-open-data#whats-included
+language: en
+license: CC BY 4.0
+publisher:
+  - name: CarFinanceLab Open Data
+    web: https://carfinancelab.com/open-data/
+organization:
+  - name: CarFinanceLab Open Data
+    web: https://github.com/carfinancelab/us-auto-loan-tax-open-data
+issued_time: 2026.12
+sources:
+  - name: GitHub (CSV & JSON)
+    access_url: https://github.com/carfinancelab/us-auto-loan-tax-open-data
+  - name: Zenodo Archive (DOI 10.5281/zenodo.24774295)
+    access_url: https://doi.org/10.5281/zenodo.24774295
+references:
+  - title: U.S. DOT NHTSA vPIC VIN Decoder
+    reference: https://vpic.nhtsa.dot.gov/

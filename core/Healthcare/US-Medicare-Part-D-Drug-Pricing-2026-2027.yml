@@ -1,0 +1,33 @@
+---
+title: Medicare Part D Prescription Drug Pricing & CMS MFP Benchmark (2026–2027)
+homepage: https://github.com/rxcostcalc/medicare-part-d-open-data
+category: Healthcare
+description: Open CSV and JSON benchmark covering 102 Medicare Part D prescription drugs (including CMS Inflation Reduction Act Cycle 1 2026 and Cycle 2 2027 negotiated Maximum Fair Prices) and 15 major Part D carriers and PBM mappings. Direct download, no signup, CC BY 4.0.
+version: 2026.1.2
+keywords: medicare-part-d, prescription-drug-pricing, cms-mfp, healthcare-economics, m3p, csv
+image:
+temporal: 2026 to 2027
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: annual
+specification:
+data_quality: false
+data_dictionary: https://github.com/rxcostcalc/medicare-part-d-open-data#data-dictionary-medicare-part-d-drugs-2026-2027csv
+language: en
+license: CC BY 4.0
+publisher:
+  - name: RxCostCalc.com Open Data
+    web: https://rxcostcalc.com/open-data/
+organization:
+  - name: RxCostCalc.com Open Data
+    web: https://github.com/rxcostcalc/medicare-part-d-open-data
+issued_time: 2026.12
+sources:
+  - name: GitHub (CSV & JSON)
+    access_url: https://github.com/rxcostcalc/medicare-part-d-open-data
+  - name: Zenodo Archive (DOI 10.5281/zenodo.24772501)
+    access_url: https://doi.org/10.5281/zenodo.24772501
+references:
+  - title: CMS Medicare Drug Price Negotiation Program
+    reference: https://www.cms.gov/inflation-reduction-act-and-medicare/medicare-drug-price-negotiation-program

@@ -1,0 +1,33 @@
+---
+title: Swiss Pillar 3a (Säule 3a) Cantonal & Municipal Tax Benchmark (2026)
+homepage: https://github.com/3acalc-ch/swiss-pillar-3a-open-data
+category: Finance
+description: Open CSV and JSON benchmark covering all 26 Swiss cantons (182 income-bracket rows across CHF 50k–300k) and 69 municipalities under the 2026 BVV 3 / OPP 3 Pillar 3a retroactive buy-in reform, including marginal tax rates, lump-sum withdrawal tax rates, and municipal tax multipliers. Direct download, no signup, CC BY 4.0.
+version: 2026.1.2
+keywords: switzerland, pillar-3a, saeule-3a, tax-benchmark, personal-finance, csv
+image:
+temporal: 2025 to 2027
+spatial: Switzerland (26 cantons, 69 municipalities)
+access_level: public
+copyrights:
+accrual_periodicity: annual
+specification:
+data_quality: false
+data_dictionary: https://github.com/3acalc-ch/swiss-pillar-3a-open-data#data-dictionary-swiss-pillar-3a-cantons-2026csv
+language: en
+license: CC BY 4.0
+publisher:
+  - name: 3aCalc.ch Open Data
+    web: https://3acalc.ch/daten/
+organization:
+  - name: 3aCalc.ch Open Data
+    web: https://github.com/3acalc-ch/swiss-pillar-3a-open-data
+issued_time: 2026.12
+sources:
+  - name: GitHub (CSV & JSON)
+    access_url: https://github.com/3acalc-ch/swiss-pillar-3a-open-data
+  - name: Zenodo Archive (DOI 10.5281/zenodo.24772499)
+    access_url: https://doi.org/10.5281/zenodo.24772499
+references:
+  - title: Swiss BSV Pillar 3a Statutory Rules
+    reference: https://www.bsv.admin.ch/
