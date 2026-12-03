@@ -1,0 +1,35 @@
+---
+title: Waite's The Pictorial Key to the Tarot (1910), structured
+homepage: https://huggingface.co/datasets/npobognik/pictorial-key-to-the-tarot
+category: NaturalLanguage
+description: Arthur Edward Waite's 1910 book on the Rider-Waite-Smith tarot turned into structured data from the proofread Wikisource transcription. All 78 cards with Waite's description of each picture and his divinatory meanings, upright and reversed, plus the additional meanings of the 56 minor cards, his table of what repeated cards mean in a reading (84 rows) and the ten positions of his Celtic Cross spread. About 11,000 words in JSONL and CSV; the build script is included. A historical text, kept unchanged, with its content limitations documented in the dataset card.
+version: 1.0
+keywords: tarot, tarot cards, divination, folklore, historical text, public domain, 20th century
+image:
+temporal: 1910
+spatial:
+access_level: public
+copyrights: The original text (1910) is in the public domain.
+accrual_periodicity:
+specification: https://huggingface.co/datasets/npobognik/pictorial-key-to-the-tarot#files
+data_quality: false
+data_dictionary: https://huggingface.co/datasets/npobognik/pictorial-key-to-the-tarot#cards
+language: en
+license: CC0 1.0
+publisher:
+  - name:
+    web:
+organization:
+  - name:
+    web:
+issued_time: 2026.12
+sources:
+  - name: Hugging Face
+    access_url: https://huggingface.co/datasets/npobognik/pictorial-key-to-the-tarot
+  - name: GitHub
+    access_url: https://github.com/siteboss777-lgtm/pictorial-key-to-the-tarot
+  - name: Zenodo (DOI 10.5281/zenodo.24793391)
+    access_url: https://doi.org/10.5281/zenodo.24793391
+references:
+  - title:
+    reference:
