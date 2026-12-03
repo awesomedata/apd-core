@@ -1,0 +1,35 @@
+---
+title: AFL Analytics Open Data (Speccy Nightly)
+homepage: https://github.com/nightlydata-official/afl-analytics-open-data
+category: Sports
+description: "Weekly Australian Football League analytics derived by Speccy Nightly: team Elo ratings, win probability and expected margin for the remaining games, the model's pre-game view of every game since 2012, premiership and finals odds from 6,000 simulated seasons, predicted Brownlow Medal votes with a backtest, the National Draft pick value curve, draft returns per club, club records at every ground and upcoming career milestones. 10 CSV tables with a datapackage.json data dictionary. Official match statistics are not included; ratings and odds are model outputs."
+version:
+keywords: AFL, Australian rules football, Elo, Brownlow Medal, AFL draft, sports analytics
+image:
+temporal: 2012-
+spatial: Australia
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification: https://github.com/nightlydata-official/afl-analytics-open-data#tables
+data_quality: true
+data_dictionary: https://github.com/nightlydata-official/afl-analytics-open-data/blob/main/datapackage.json
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Speccy Nightly
+    web: https://speccynightly.com
+organization:
+issued_time: 2026.11
+sources:
+  - name: GitHub repository (CSV, weekly)
+    access_url: https://github.com/nightlydata-official/afl-analytics-open-data
+  - name: Zenodo, monthly DOI-versioned archive
+    access_url: https://doi.org/10.5281/zenodo.24786108
+  - name: Hugging Face mirror
+    access_url: https://huggingface.co/datasets/nightlydata/afl-analytics-open-data
+  - name: Kaggle mirror
+    access_url: https://www.kaggle.com/datasets/nightlydata/afl-analytics-open-data
+references:
+  - title: Methods and license
+    reference: https://speccynightly.com/data-license

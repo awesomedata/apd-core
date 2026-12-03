@@ -1,0 +1,35 @@
+---
+title: NFL Analytics Open Data (Pigskin Nightly)
+homepage: https://github.com/nightlydata-official/nfl-analytics-open-data
+category: Sports
+description: "Weekly NFL analytics tables derived by Pigskin Nightly from public game data: the game model's forecasts with a calibration and luck check, referee crew and penalty tendencies by era, end-of-game clock decisions, market versus model by game, scheme traits, cap hits against production (bargains, quarterbacks, injured money), crowd, roof and turf splits by stadium and surface, coaching careers and playoff-race scenarios. 50 CSV tables with a datapackage.json data dictionary. The ratings and forecasts are model outputs, not official statistics."
+version:
+keywords: NFL, American football, sports analytics, referees, win probability, model forecasts, salary cap
+image:
+temporal: 
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification: https://github.com/nightlydata-official/nfl-analytics-open-data#tables
+data_quality: true
+data_dictionary: https://github.com/nightlydata-official/nfl-analytics-open-data/blob/main/datapackage.json
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Pigskin Nightly
+    web: https://pigskinnightly.com
+organization:
+issued_time: 2026.11
+sources:
+  - name: GitHub repository (CSV, weekly)
+    access_url: https://github.com/nightlydata-official/nfl-analytics-open-data
+  - name: Zenodo, monthly DOI-versioned archive
+    access_url: https://doi.org/10.5281/zenodo.24786119
+  - name: Hugging Face mirror
+    access_url: https://huggingface.co/datasets/nightlydata/nfl-analytics-open-data
+  - name: Kaggle mirror
+    access_url: https://www.kaggle.com/datasets/nightlydata/nfl-analytics-open-data
+references:
+  - title: Methods and license
+    reference: https://pigskinnightly.com/data-license
