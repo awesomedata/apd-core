@@ -1,0 +1,31 @@
+---
+title: Customer-Service and Government Hotline Numbers with Test-Call Results
+homepage: https://github.com/paycallteam/hotline-data
+category: Government
+description: "1,167 official customer-service and government hotline numbers in 21 countries (most in the US, Australia, Canada and the UK): banks, insurers, airlines, hotels, car rentals and government lines. Each row has the number in E.164, hours with IANA time zone where published, the organisation's own source page and the date it was checked. Added from real calls: the last date a call from abroad connected (467 lines), what each line says first, recorded by a test robot (207 lines), phone-menu routes to a person or a tested dead end (6) and measured hold times (6). No caller data. CSV, JSON and JSON Schema, directly downloadable without login, updated daily. Archived on Zenodo (DOI 10.5281/zenodo.24753423)."
+version: v7
+keywords: phone numbers, hotlines, customer service, government, call center, IVR, phone menus, hold times, international calling
+image:
+temporal: 2026 to present
+spatial: 21 countries (United States, Australia, Canada, United Kingdom, Germany and others)
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification: https://github.com/paycallteam/hotline-data/blob/main/data/hotlines.schema.json
+data_quality: true
+data_dictionary: https://github.com/paycallteam/hotline-data#fields
+language: en
+license: CC BY 4.0
+publisher:
+  - name: PayCall, Inc.
+    web: https://pay-call.com/hotline-data
+organization:
+  - name:
+    web:
+issued_time: 2026.11
+sources:
+  - name: Official websites of each organisation (source URL per row)
+    access_url: https://github.com/paycallteam/hotline-data/blob/main/data/hotlines.csv
+references:
+  - title: Zenodo archive
+    reference: https://doi.org/10.5281/zenodo.24753423
