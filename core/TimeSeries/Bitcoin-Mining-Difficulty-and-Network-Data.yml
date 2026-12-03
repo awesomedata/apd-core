@@ -1,0 +1,33 @@
+---
+title: Bitcoin Mining Difficulty and Network Data
+homepage: https://github.com/Doefin/bitcoin-mining-data
+category: TimeSeries
+description: Every Bitcoin difficulty adjustment since the genesis block, as one row per 2,016-block period with its first block hash, nBits, difficulty and percentage change. A daily table adds network hashrate estimated over 144 and 2,016 blocks. Doefin Research builds both from block headers downloaded over the Bitcoin peer-to-peer network and checks every header against the consensus rules. Anyone can rebuild the files with the included standard-library Python scripts. CSV and JSON, with a release and a Zenodo DOI for each difficulty adjustment.
+version: 1.0.0
+keywords: Bitcoin, mining difficulty, difficulty adjustment, hashrate, block headers, time series.
+image:
+temporal: 2009-01-03 to present
+spatial:
+access_level: public
+copyrights: Doefin Ltd
+accrual_periodicity: daily
+specification: Frictionless Data Package 2.0, MLCommons Croissant 1.1
+data_quality: true
+data_dictionary: https://github.com/Doefin/bitcoin-mining-data/blob/main/datapackage.json
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Doefin Ltd
+    web: https://doefin.com
+organization:
+  - name: Doefin Research
+    web: https://doefin.com
+issued_time: 2026.12
+sources:
+  - name: Bitcoin block headers from the peer-to-peer network
+    access_url: https://developer.bitcoin.org/reference/block_chain.html#block-headers
+references:
+  - title: Zenodo archive (concept DOI, always the latest release)
+    reference: https://doi.org/10.5281/zenodo.24763653
+  - title: Datasheet (collection, computation and known limits)
+    reference: https://github.com/Doefin/bitcoin-mining-data/blob/main/DATASHEET.md
