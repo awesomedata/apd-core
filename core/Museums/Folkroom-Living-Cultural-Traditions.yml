@@ -1,0 +1,24 @@
+---
+title: Folkroom Living Cultural Traditions & Vitality Dataset
+homepage: https://github.com/akshaykrsingh25/folkroom-open-data
+category: Museums
+description: Source-cited register of living folk music, dance-drama, textile, craft, painting, culinary, and oral traditions across six continents with native-script orthography, WGS84 coordinates, verified Wikidata QIDs, UNESCO ICH inscriptions, and IUCN-modeled intergenerational vitality tiers in CSV, JSONL, JSON, and MLCommons Croissant 1.0.
+version: 1.1.0
+keywords: cultural heritage, intangible cultural heritage, museums, folk art, ethnomusicology, textiles, unesco, wikidata
+image:
+temporal:
+spatial: Global
+access_level: public
+copyrights:
+accrual_periodicity: continuous
+specification: http://mlcommons.org/croissant/1.0
+data_quality: true
+data_dictionary: https://github.com/akshaykrsingh25/folkroom-open-data/blob/main/croissant.json
+language: en
+license: CC-BY-SA-4.0
+publisher: Folkroom Archival Collective
+organization: Folkroom
+issued_time: 2026.12
+sources:
+  - https://doi.org/10.5281/zenodo.24751326
+  - https://huggingface.co/datasets/folkroom/living-traditions-v1
