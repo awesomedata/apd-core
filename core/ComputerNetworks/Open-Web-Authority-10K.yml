@@ -1,0 +1,35 @@
+---
+title: 'Open Web Authority 10K: the 10,000 most linked commercial domains'
+homepage: https://github.com/Specstreamai/open-web-authority-10k
+category: ComputerNetworks
+description: The 10,000 most linked commercial domains on the web, ranked by the outbound link graph of a 6.77 billion page web index (December 2, 2026). One row per domain with authority rank, link authority score (0 to 65535 and 0 to 100), the server platform the site answers from, the country tied to the domain, and counts of organization, product and job posting entities read on its pages. Government, military and education domains are removed. CSV and Parquet, with the script that builds the sample.
+version: 2026.12
+keywords: link graph, domain authority, web graph, backlinks, domain ranking, web crawl, server platform, internet infrastructure
+image:
+temporal: 2026
+spatial: Worldwide
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: true
+data_dictionary: https://github.com/Specstreamai/open-web-authority-10k#readme
+language: en
+license: CC BY 4.0
+publisher:
+- name: SpecStream
+  web: https://specstream.ai
+organization:
+- name: SpecStream
+  web: https://specstream.ai
+issued_time: 2026.12
+sources:
+- name: Dataset repository (CSV and Parquet)
+  access_url: https://github.com/Specstreamai/open-web-authority-10k
+- name: Hugging Face mirror
+  access_url: https://huggingface.co/datasets/SpecStreamAI/open-web-authority-10k
+- name: Kaggle mirror
+  access_url: https://www.kaggle.com/datasets/specstream/open-web-authority-10k
+references:
+- title:
+  reference:
