@@ -1,12 +1,13 @@
 ---
 title: SchoolDates US School District Calendar Dates 2026-27
-homepage: https://schooldates.org/data/
+homepage: https://github.com/dmtro-tr/schooldates-data
 category: Education
-description: First and last day of school and Thanksgiving, winter and spring break dates for 1,345 US public school districts in 49 states for the 2026-27 school year, one row per district. Each date is read from the district's own published calendar, and every row links that source calendar and gives the date it was read. One CSV file, direct download, no login.
-version: 2026-27
+description: First and last day of school and Thanksgiving, winter and spring break dates for 1,345 US public school districts in 48 states and the District of Columbia for the 2026-27 school year, one row per district. Each date is read from the district's own published calendar, and every row links that source calendar and gives the date it was read. One CSV file with a Frictionless datapackage.json, direct download, no login.
+version: 2026-27.3
 keywords: school calendar, school districts, K-12, school breaks, winter break, spring break, Thanksgiving break, United States
+license: CC BY 4.0
 temporal: 2026-27 school year
-spatial: United States (49 states)
+spatial: United States (48 states and the District of Columbia)
 access_level: public
 data_quality: false
 data_dictionary: https://schooldates.org/data/
