@@ -1,0 +1,31 @@
+---
+title: China Manufacturing Industry Knowledge Base
+homepage: https://github.com/life908/china-manufacturing-knowledge-base
+category: Economics
+description: Open-source Chinese manufacturing knowledge base covering all 31 major manufacturing categories (GB/T 4754-2017) across 51 industry sub-libraries (714 Markdown files). Includes industry terminology, product parameters, process cost structures, compliance standards, quality inspection, quotation practices, export channels, and cited references with reliability grades (A-D).
+version: 0.1
+keywords: china, manufacturing, industry classification, GB/T 4754-2017, supply chain, export, standards, knowledge base
+image:
+temporal: 2026
+spatial: China
+access_level: public
+copyrights: Wen Xu (zhizaofde.com)
+accrual_periodicity: irregular
+specification: https://github.com/life908/china-manufacturing-knowledge-base#readme
+data_quality: false
+data_dictionary: https://github.com/life908/china-manufacturing-knowledge-base/blob/main/README.md
+language: zh
+license: CC BY 4.0
+publisher:
+  - name: Wen Xu
+    web: https://zhizaofde.com
+organization:
+  - name: ZhizaoFDE
+    web: https://zhizaofde.com/wiki/
+issued_time: 2026.11
+sources:
+  - name: National Bureau of Statistics of China - GB/T 4754-2017 Industrial Classification
+    access_url: https://www.stats.gov.cn/
+references:
+  - title: Web Reading Edition & Per-Industry ZIP Archives
+    reference: https://zhizaofde.com/wiki/
