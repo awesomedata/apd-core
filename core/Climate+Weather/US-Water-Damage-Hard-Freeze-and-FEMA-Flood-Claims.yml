@@ -1,0 +1,33 @@
+---
+title: US Water Damage, Hard-Freeze Pipe Risk, and FEMA Flood Claims (269 Cities, 51 States)
+homepage: https://github.com/founden-bot/us-water-damage-freeze-data
+category: Climate+Weather
+description: Annual hard-freeze nights (<=32F, <=20F, <=10F, <=0F), median first/last 20F burst-pipe season dates (NOAA NCEI 1991-2020), housing age and values (Census ACS 2020-2024), and BEA 2024 Regional Price Parities for all 269 US cities >=100k population, alongside 51-state OpenFEMA NFIP flood claim counts, total/median payouts, and water/winter disaster declarations. CSV files.
+version: 1.0.0
+keywords: freeze, hard freeze, burst pipes, water damage, FEMA, NFIP, flood claims, NOAA climate normals, US cities
+image:
+temporal: 1991-2026
+spatial: United States, 269 cities (>=100k pop) and 51 states/DC
+access_level: public
+copyrights:
+accrual_periodicity: yearly
+specification:
+data_quality:
+data_dictionary: https://github.com/founden-bot/us-water-damage-freeze-data#files-in-this-repository
+language: en
+license: CC BY 4.0
+publisher: WaterDamageRepair.Now
+organization: O-mega Enterprise, Inc.
+issued_time: 2026.12
+sources:
+  - name: NOAA NCEI U.S. Climate Normals (1991-2020)
+    access_url: https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals
+  - name: OpenFEMA Redacted NFIP Claims and Disaster Declarations
+    access_url: https://www.fema.gov/about/openfema/data-sets
+  - name: U.S. Census Bureau ACS 2020-2024 and BEA 2024 Regional Price Parities
+    access_url: https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area
+references:
+  - title: Zenodo Archive DOI
+    reference: https://doi.org/10.5281/zenodo.24709981
+  - title: Interactive 269-City Hard-Freeze & Cost Explorer
+    reference: https://waterdamagerepair.now/frozen-pipes
