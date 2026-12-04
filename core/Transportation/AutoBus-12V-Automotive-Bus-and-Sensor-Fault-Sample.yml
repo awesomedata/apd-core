@@ -1,0 +1,31 @@
+---
+title: AutoBus-12V Automotive DC Bus and IoT Sensor Fault Sample
+homepage: https://huggingface.co/datasets/651shadow/autobus-12v-sensor-fault-sample
+category: Transportation
+description: Free 1,000-window (4.0 s window, 0.10 s stride, 41 columns) real-world 12V automotive electrical bus and microcontroller sensor fault benchmark captured with an ESP32 12-bit ADC, INA219 (4 mV LSB), dual ACS712-30A Hall current sensors, and an analog thermal probe. Includes 935 clean baseline windows and 65 labeled hardware fault windows across 5 fault modes with episode-grouped splits, Parquet/CSV files, data card, JSON schema, and no login requirement.
+version: 1.0
+keywords: automotive,12V bus,IoT,ESP32,INA219,ACS712,anomaly detection,sensor faults,time series,Parquet
+image: https://huggingface.co/datasets/651shadow/autobus-12v-sensor-fault-sample/resolve/main/cover_1280x720.png
+temporal: 2026
+spatial: Live passenger vehicle 12V electrical bus capture
+access_level: public
+copyrights: AutoBus Data
+accrual_periodicity: irregular
+specification: https://huggingface.co/datasets/651shadow/autobus-12v-sensor-fault-sample/raw/main/schema.json
+data_quality: true
+data_dictionary: https://huggingface.co/datasets/651shadow/autobus-12v-sensor-fault-sample/raw/main/DATA_CARD.md
+language: en
+license: Other (Evaluation Sample License)
+publisher: AutoBus Data
+organization:
+  - name: AutoBus Data
+    web: https://github.com/651Shadow/autobus-12v-benchmark
+issued_time: 2026-11-27
+sources:
+  - name: Hugging Face 1k Parquet and CSV files
+    access_url: https://huggingface.co/datasets/651shadow/autobus-12v-sensor-fault-sample/tree/main
+  - name: Kaggle 1k mirror (10.0/10 Usability)
+    access_url: https://www.kaggle.com/datasets/shadow651/autobus-12v-automotive-bus-and-sensor-fault-1k
+references:
+  - title: Hardware Fault EDA and Leakage-Free GroupKFold Baseline Notebook
+    reference: https://www.kaggle.com/code/shadow651/autobus-12v-hardware-fault-eda-baseline
