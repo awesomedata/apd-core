@@ -1,0 +1,39 @@
+---
+title: US Payroll Provider Switching Facts and Prices
+homepage: https://github.com/DPWonder/payroll-switch-guide/tree/main/docs/data
+category: Economics
+description: Daily readings of what 18 US payroll providers' own public pages state about switch and setup time, offers for new or switching customers, published plan prices and leaving terms, plus what IRS, SSA and state agency pages say about switching payroll. Every row carries the source URL and the date read; a silent page is recorded as "not stated". Five CSV files, no login. Not a ranking or a measurement. Maintained by Payroll Switch Guide, whose site carries disclosed referral links to some providers.
+version:
+keywords: payroll, payroll providers, small business, pricing, switching, IRS, United States
+image:
+temporal: 2026-12-02 onward
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification: https://payrollswitchguide.com/payroll-switching-data/
+data_quality: true
+data_dictionary: https://payrollswitchguide.com/payroll-switching-data/
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Payroll Switch Guide
+    web: https://payrollswitchguide.com/
+organization:
+  - name: Payroll Switch Guide
+    web: https://payrollswitchguide.com/
+issued_time: 2026.12
+sources:
+  - name: Switch times, offers and prices (CSV)
+    access_url: https://payrollswitchguide.com/data/switch-times-offers-prices.csv
+  - name: Provider facts (CSV)
+    access_url: https://payrollswitchguide.com/data/provider-facts.csv
+  - name: Pricing history (CSV)
+    access_url: https://payrollswitchguide.com/data/pricing-history.csv
+  - name: Price changes (CSV)
+    access_url: https://payrollswitchguide.com/data/price-changes.csv
+  - name: Official IRS, SSA and state guidance (CSV)
+    access_url: https://payrollswitchguide.com/data/official.csv
+references:
+  - title: Kaggle mirror
+    reference: https://www.kaggle.com/datasets/payrollswitchguide/us-payroll-provider-switching-facts-and-prices
