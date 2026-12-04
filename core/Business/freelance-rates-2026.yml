@@ -1,0 +1,8 @@
+title: Freelance Rates 2026
+homepage: https://github.com/ohbro9/freelance-rates-2026-dataset
+category: Business
+description: >
+  Freelance hourly rates for 20 professions derived from BLS OEWS May 2025
+  percentile wages (multiplier 2.8939: billable-hours, benefits and tax
+  gross-up), plus 1099 total tax at $75,000 profit for 22 US state locations.
+  CSV, CC-BY-4.0.
