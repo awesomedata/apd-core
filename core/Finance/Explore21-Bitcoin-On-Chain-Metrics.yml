@@ -1,0 +1,31 @@
+---
+title: Explore21 Bitcoin On-Chain Metrics
+homepage: https://charts.explore21.com/data
+category: Finance
+description: Daily Bitcoin on-chain metrics computed by replaying every block from a self-hosted Bitcoin Core node, not resold from a data vendor. 18 CSV files, one per metric, including MVRV ratio and Z-Score, realized price, realized cap, realized profit and loss, percent of supply in profit, HODL waves (supply by coin age), cost-basis distribution, hashrate, mining difficulty, block size and interval, transactions per day, Puell Multiple, Mayer Multiple, the 200-week moving average and daily USD/EUR price. Direct download, no login. The method for each metric is written on its chart page.
+version: "2026-12"
+keywords: bitcoin, blockchain, on-chain, mvrv, realized price, utxo, hodl waves, hashrate, cryptocurrency, csv
+image:
+temporal: 2009-01 / ongoing
+spatial: global
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Explore21
+    web: https://charts.explore21.com/
+organization:
+  - name:
+    web:
+issued_time: 2026.10
+sources:
+  - name: CSV downloads (one file per metric)
+    access_url: https://charts.explore21.com/data
+references:
+  - title: CC BY 4.0 licence
+    reference: https://creativecommons.org/licenses/by/4.0/
