@@ -1,0 +1,35 @@
+---
+title: MoveKit Exercise Database (CC BY 4.0)
+homepage: https://github.com/movekit-dev/exercise-database
+category: Sports
+description: Open JSON and CSV dataset of 697 gym and bodyweight exercises with canonical names, aliases, 16 primary muscle groups, 29 equipment types, 14 movement patterns, 3 difficulty levels, and reference preview links. Directly downloadable from GitHub or jsDelivr CDN with no login or API key. Licensed under CC BY 4.0.
+version: "2026-12-04"
+keywords: exercise database, fitness, strength training, biomechanics, muscles, equipment, taxonomy, sports science
+image:
+temporal: 2026
+spatial:
+access_level: public
+copyrights: MoveKit
+accrual_periodicity: irregular
+specification: https://github.com/movekit-dev/exercise-database/blob/main/data/taxonomies.json
+data_quality: false
+data_dictionary: https://github.com/movekit-dev/exercise-database#sample-record
+language: en
+license: CC BY 4.0
+publisher:
+  - name: MoveKit
+    web: https://github.com/movekit-dev/exercise-database
+organization:
+  - name:
+    web:
+issued_time: 2026.12
+sources:
+  - name: GitHub repository (JSON and CSV)
+    access_url: https://github.com/movekit-dev/exercise-database
+  - name: jsDelivr CDN JSON mirror
+    access_url: https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.json
+  - name: jsDelivr CDN CSV mirror
+    access_url: https://cdn.jsdelivr.net/gh/movekit-dev/exercise-database@main/data/exercises.csv
+references:
+  - title: Live public catalog JSON
+    reference: https://movekit.com/catalog.json
