@@ -1,0 +1,29 @@
+---
+title: PrivateByte Open Infrastructure Datasets (CGNAT, Cloud VPS TCO, Proxy Expiry & 3-POP RTT)
+homepage: https://github.com/privatebyte-com/infrastructure-datasets
+category: ComputerNetworks
+description: Open CC BY 4.0 machine-readable JSON and CSV datasets covering Carrier-Grade NAT (CGNAT) and static IP policies across 185 global ISPs, 14-provider cloud VPS all-in pricing and egress overages, 8-provider residential proxy bandwidth expiry benchmarks, 55-endpoint live 3-POP TCP RTT latency (Dallas, London, Amsterdam), and 3-POP network throughput benchmarks.
+version: "2026.12"
+keywords: CGNAT, ASN, ISP, latency, RTT, cloud pricing, VPS, proxies, computer networks
+image:
+temporal: Monthly refresh
+spatial: Global
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification:
+data_quality: false
+data_dictionary: https://github.com/privatebyte-com/infrastructure-datasets#included-datasets-data
+language: en
+license: CC BY 4.0
+publisher:
+  - name: PrivateByte Research
+    web: https://privatebyte.com/research
+organization: PrivateByte Ltd
+issued_time: 2026.12
+sources:
+  - name: PrivateByte Research & Open Benchmarks
+    access_url: https://privatebyte.com/benchmarks
+  - name: DB-IP Lite ASN Base Data (CC BY 4.0)
+    access_url: https://db-ip.com
+references:
