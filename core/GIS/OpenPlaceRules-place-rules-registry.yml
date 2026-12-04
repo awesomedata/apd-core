@@ -2,12 +2,12 @@
 title: OpenPlaceRules place-rules registry
 homepage: https://github.com/openplacerules/dataset/
 category: GIS
-description: A JSON registry of documented rules for camera glasses, recording, AI capture, robots and drones at physical places. 269 entries in 34 jurisdictions, each citing a public source URL. Direct download, no login. Licence ODbL-1.0.
+description: A JSON registry of documented rules for camera glasses, recording, AI capture, robots and drones at physical places. 467 entries in 45 jurisdictions, each citing a public source URL. Direct download, no login. Licence ODbL-1.0.
 version: 0.3.0
 keywords: place rules, museums, heritage, photography, drones, robots, camera glasses, geodata
 image:
 temporal:
-spatial: worldwide (34 jurisdictions)
+spatial: worldwide (45 jurisdictions)
 access_level: public
 copyrights:
 accrual_periodicity: irregular
