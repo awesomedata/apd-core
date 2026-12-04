@@ -1,0 +1,37 @@
+---
+title: BestPrintOnDemand Print-on-Demand Supplier Pricing Dataset
+homepage: https://bestprintondemand.co/data
+category: Economics
+description: Live US and EU print-on-demand supplier unit economics dataset tracking base blank prices, first-item shipping rates, landed delivered costs, paid-plan discount pricing, fulfillment turnaround windows, and 2026 holiday shipping cutoffs across 156 matched catalog products from Printify, Printful, Gelato, CustomCat, and Tapstitch. Updated continuously with hourly price-change history and served as open JSON, OpenAPI 3.1, and Model Context Protocol (MCP) endpoints with no authentication required.
+version: 1.2
+keywords: ecommerce, print on demand, unit economics, pricing dataset, fulfillment, shipping rates, apparel, retail margins, Printify, Printful, Gelato
+image:
+temporal: 2026-present
+spatial: United States, European Union, United Kingdom, Canada, Australia
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification: https://bestprintondemand.co/openapi.json
+data_quality: true
+data_dictionary: https://bestprintondemand.co/data
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: BestPrintOnDemand
+    web: https://bestprintondemand.co/
+organization:
+  - name: BestPrintOnDemand
+    web: https://bestprintondemand.co/
+issued_time: 2026.12
+sources:
+  - name: BestPrintOnDemand Live Pricing Snapshot (JSON)
+    access_url: https://bestprintondemand.co/data.json
+  - name: BestPrintOnDemand OpenAPI 3.1 Specification
+    access_url: https://bestprintondemand.co/openapi.json
+  - name: BestPrintOnDemand Remote MCP Endpoint
+    access_url: https://bestprintondemand.co/mcp
+references:
+  - title: Dataset Documentation and Methodology
+    reference: https://bestprintondemand.co/data
+  - title: Print-on-Demand Cost Statistics
+    reference: https://bestprintondemand.co/print-on-demand-statistics
