@@ -1,0 +1,24 @@
+---
+title: Soho Houses Worldwide and Private Members Clubs Dataset
+homepage: https://github.com/founden-bot/soho-houses-locations
+category: GIS
+description: Open GeoJSON and CSV dataset of all 58 Soho House locations worldwide (49 open and 9 announced for 2027-2028) with WGS84 coordinates, 2026 membership pricing by club, 28 bedroom availability rules, 84 Cities Without Houses rates, and 49 comparable private members clubs across 10 major cities.
+version: 1.0
+keywords: gis, geojson, csv, hospitality, hotels, travel, private-clubs, locations, worldwide
+image: https://sohomap.cc/opengraph-image
+temporal: 2026
+spatial: Worldwide (19 countries across Europe, North America, Latin America, Asia-Pacific, and the Middle East)
+access_level: public
+accrual_periodicity: quarterly
+specification: RFC 7946 GeoJSON and UTF-8 CSV
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Soho Houses Map
+    web: https://sohomap.cc/
+issued_time: 2026.12
+sources:
+  - name: Soho Houses Map interactive directory
+    access_url: https://sohomap.cc/
+  - name: Soho Houses Worldwide Open Dataset (GeoJSON and CSV)
+    access_url: https://github.com/founden-bot/soho-houses-locations
