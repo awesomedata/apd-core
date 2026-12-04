@@ -29,3 +29,5 @@ sources:
 references:
   - title: GitHub repository (data, build scripts, methodology)
     reference: https://github.com/audiala/open-data
+  - title: CERN Zenodo permanent archive (Concept DOI 10.5281/zenodo.24847659)
+    reference: https://doi.org/10.5281/zenodo.24847659
