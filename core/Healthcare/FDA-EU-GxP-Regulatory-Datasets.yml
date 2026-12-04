@@ -1,0 +1,32 @@
+title: FDA & EU GxP Regulatory Open Datasets (2021-2026)
+homepage: https://github.com/opvia/fda-gxp-datasets
+category: Healthcare
+description: Clean, machine-readable CC0 CSV and JSON compilations of official U.S. FDA and EU life-sciences regulatory datasets, refreshed regularly from primary government sources (fda.gov, openFDA, eCFR, EudraLex). Includes FDA Orange Book approved drugs, patents and 2026-2032 patent cliffs (48,990 products, 22,354 active patents), FDA Purple Book licensed biologics and biosimilars (757 BLAs, 96 biosimilars), 57,592 Class III PMA approvals and 7 supplement tracks, 9,389 FDA 510(k) clearances with real review-day medians, 7,106 FDA device classification product codes, 1,851 active FDA GxP guidances, 1,575 drug shortage NDCs, 447 FY2023-FY2026 Form 483 and QMSR ISO 13485 citations, 1,608 warning letters, 15,036 openFDA recalls, 100 active Section 503B outsourcing facilities, and EU MDR / EU GMP Annex 11 & Draft Annex 22 crosswalks.
+version: 1.7
+keywords: fda, gxp, pharma, biotech, medical devices, openfda, orange book, purple book, biosimilars, 510k, pma, form 483, qmsr, iso 13485, eu mdr, drug shortages, warning letters, recalls, regulatory
+image:
+temporal: 2021-2026
+spatial: USA, European Union
+access_level: public
+copyrights: Seal (Opvia Ltd.)
+accrual_periodicity: weekly
+specification:
+data_quality: true
+data_dictionary: https://github.com/opvia/fda-gxp-datasets#included-datasets-data
+language: en
+license: CC0-1.0
+publisher:
+  - name: Seal (Opvia Ltd.)
+    web: https://seal.run/tools
+organization:
+  - name: Seal (Opvia Ltd.)
+    web: https://seal.run
+issued_time: 2026.12
+sources:
+  - name: GitHub CC0 CSV & JSON repository
+    access_url: https://github.com/opvia/fda-gxp-datasets
+  - name: Interactive explorers and live APIs
+    access_url: https://seal.run/tools
+references:
+  - title: 2026 State of FDA GxP Enforcement Report
+    reference: https://seal.run/tools/fda-enforcement-report-2026
