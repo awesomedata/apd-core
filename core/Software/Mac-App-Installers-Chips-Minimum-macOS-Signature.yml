@@ -1,0 +1,31 @@
+---
+title: Mac app installers - chips, minimum macOS and code signature
+homepage: https://github.com/macsoftpark/mac-app-data
+category: Software
+description: "What the current installer of each of about 650 Mac apps is built for, read from the installer file without running the app: architectures (Apple Silicon, Intel or both), the minimum macOS it declares, the kind of code signature, the name in the Developer ID certificate and whether Apple's ticket service holds a notarization ticket. One row per app, CSV and JSON, refreshed every night. Limits: only the main executable is read, only current releases, only apps the catalog lists. For apps whose installer cannot be fetched the chips rest on the developer's statement, and a flag in each row says whether the file confirmed them."
+version:
+keywords: macos, mac apps, apple silicon, intel, universal binary, minimum macos, code signing, notarization, csv, json
+image:
+temporal: current releases, refreshed daily
+spatial:
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification:
+data_quality: true
+data_dictionary: https://github.com/macsoftpark/mac-app-data#fields
+language: en
+license: CC BY 4.0
+publisher:
+  - name: MacSoftPark
+    web: https://github.com/macsoftpark
+organization:
+issued_time: 2026.12
+sources:
+  - name: All apps (CSV)
+    access_url: https://raw.githubusercontent.com/macsoftpark/mac-app-data/main/data/apps.csv
+  - name: All apps (JSON)
+    access_url: https://raw.githubusercontent.com/macsoftpark/mac-app-data/main/data/apps.json
+references:
+  - title: How the installers are read
+    reference: https://github.com/macsoftpark/mac-app-methodology
