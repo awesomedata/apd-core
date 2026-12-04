@@ -1,0 +1,17 @@
+---
+title: Blackjack Expected Values
+homepage: https://github.com/SlotDropApp/open-data
+category: Entertainment
+description: Expected value of hit, stand, double and split for all 340 blackjack situations (every player hand against every dealer upcard), computed exactly by recursion for a multi-deck shoe, dealer stands on soft 17, double after split allowed, no surrender. Each row gives the best move, the second-best move and the cost of choosing it. CSV and JSON.
+keywords: blackjack, expected value, basic strategy, probability, card games, game theory
+access_level: public
+license: CC BY 4.0
+language: en
+publisher:
+  - name: SlotDrop
+    web: https://slotdropapp.com
+sources:
+  - name: GitHub repository (CSV and JSON)
+    access_url: https://github.com/SlotDropApp/open-data
+  - name: Zenodo archive (DOI 10.5281/zenodo.24645901)
+    access_url: https://doi.org/10.5281/zenodo.24645901
