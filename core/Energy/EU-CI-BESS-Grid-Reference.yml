@@ -1,0 +1,23 @@
+---
+title: European C&I BESS Grid Compliance and EU CN 2026 Reference
+homepage: https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference
+category: Energy
+description: Machine-readable CSV reference tables covering German VDE-AR-N 4105 vs 4110 grid-connection thresholds, cross-border DACH and Denmark grid compliance boundaries (VDE, TOR Erzeuger, VSE NA/EEA-NE7, Energinet GPD), and EU CN 2026 customs tariff codes with ADR dangerous-goods classifications for commercial battery energy storage hardware.
+version: 2026.12.1
+keywords: energy storage, BESS, VDE-AR-N 4105, VDE-AR-N 4110, European power grid, customs HS codes, ADR UN 3480.
+temporal: 2025-2026
+spatial: Germany, Austria, Switzerland, Denmark, European Union
+access_level: public
+data_quality: true
+language: en
+license: CC-BY-4.0
+organization:
+  - name: Linker Technology GmbH
+    web: https://de-linker.com/eu-grid-compliance/
+issued_time: 2026.12
+sources:
+  - name: Zenodo Open Dataset (DOI 10.5281/zenodo.24770020)
+    access_url: https://doi.org/10.5281/zenodo.24770020
+references:
+  - title: EU Grid Compliance Engineering Reference
+    reference: https://de-linker.com/eu-grid-compliance/
