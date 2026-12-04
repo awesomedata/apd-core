@@ -1,0 +1,35 @@
+---
+title: Infra EOL and CISA KEV Directory
+homepage: https://github.com/AzureSkyProject/infra-eol-and-cisa-kev-directory
+category: CyberSecurity
+description: MIT-licensed JSON and CSV dataset of End-of-Life (EOL) schedules for 36 enterprise infrastructure software products spanning 190 release cycles across 10 categories (operating systems, databases, containers and cloud, web and proxy, virtualization and edge, network and firewalls, messaging and search, DevOps and IaC, languages and runtimes, security and crypto), paired with a 19-CVE CISA Known Exploited Vulnerabilities (KEV) baseline mapping affected release cycles, fixed-in versions, and ransomware exploitation indicators.
+version: 1.0.0
+keywords: cybersecurity, end-of-life, eol, cisa-kev, cve, vulnerability-management, software-lifecycle, infrastructure, json, csv
+image:
+temporal: 2005-2034
+spatial: global
+access_level: public
+copyrights: MIT
+accrual_periodicity: irregular
+specification: https://github.com/AzureSkyProject/infra-eol-and-cisa-kev-directory#machine-readable-datasets
+data_quality: true
+data_dictionary: https://github.com/AzureSkyProject/infra-eol-and-cisa-kev-directory#machine-readable-datasets
+language: en
+license: MIT
+publisher:
+  - name: AzureSkyProject
+    web: https://github.com/AzureSkyProject
+organization:
+issued_time: 2026.12
+sources:
+  - name: Complete structured directory with embedded cycles and CISA KEV baseline (JSON)
+    access_url: https://raw.githubusercontent.com/AzureSkyProject/infra-eol-and-cisa-kev-directory/main/data/infrastructure-eol-directory.json
+  - name: Product-level summary table of all 36 tracked infrastructure products (CSV)
+    access_url: https://raw.githubusercontent.com/AzureSkyProject/infra-eol-and-cisa-kev-directory/main/data/infrastructure-eol-directory.csv
+  - name: Flattened cycle-level EOL lookup table across 190 release branches (CSV)
+    access_url: https://raw.githubusercontent.com/AzureSkyProject/infra-eol-and-cisa-kev-directory/main/data/infrastructure-eol-cycles.csv
+  - name: Curated 19-CVE infrastructure CISA KEV baseline with affected cycles and patch versions (CSV)
+    access_url: https://raw.githubusercontent.com/AzureSkyProject/infra-eol-and-cisa-kev-directory/main/data/cisa-kev-baseline.csv
+references:
+  - title: Dataset README (schema overview, source attributions, and compliance mappings)
+    reference: https://github.com/AzureSkyProject/infra-eol-and-cisa-kev-directory/blob/main/README.md
