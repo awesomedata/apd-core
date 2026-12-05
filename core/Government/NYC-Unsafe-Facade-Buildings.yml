@@ -1,8 +1,8 @@
 ---
 title: NYC Buildings with an Open UNSAFE Facade Report
-homepage: https://firstlookfacade.com/data
+homepage: https://github.com/npierre85/nyc-unsafe-facades
 category: Government
-description: "Monthly CSV of New York City buildings whose newest Local Law 11 (FISP) facade inspection report, filed in the last 90 days, is UNSAFE. One row per building, built from DOB's facade filings by taking each building's newest filing (the dataset's current_status column lags behind amended reports) and dropping DOB test records. Joined to DOB NOW sidewalk shed permits. Columns: borough, address, BIN, BBL, block, lot, floors, status, filing date, filing type, cycle, sidewalk shed permit (yes/no) and a link to the DOB building profile. Direct download, no login: https://firstlookfacade.com/data/nyc-unsafe-facades-latest.csv"
+description: "Monthly CSV of New York City buildings whose newest Local Law 11 (FISP) facade inspection report, filed in the last 90 days, is UNSAFE. One row per building, built from DOB's facade filings by taking each building's newest filing (the dataset's current_status column lags behind amended reports) and dropping DOB test records. Joined to DOB NOW sidewalk shed permits. Columns: borough, address, BIN, BBL, block, lot, floors, status, filing date, filing type, cycle, sidewalk shed permit (yes/no) and a link to the DOB building profile. Direct download, no login: https://raw.githubusercontent.com/npierre85/nyc-unsafe-facades/main/nyc-unsafe-facades-latest.csv"
 version: 2026-12-05
 keywords: New York City, Local Law 11, FISP, facade inspection, building safety, sidewalk shed, housing
 temporal: rolling 90 days, refreshed monthly
@@ -12,7 +12,7 @@ copyrights:
 accrual_periodicity: monthly
 specification: CSV
 data_quality: false
-data_dictionary: https://firstlookfacade.com/data
+data_dictionary: https://github.com/npierre85/nyc-unsafe-facades#columns
 language: en
 license: CC BY 4.0
 publisher:
