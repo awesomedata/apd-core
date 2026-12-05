@@ -1,0 +1,32 @@
+---
+title: Chief Index Open Public-Company CEO Tenure Panel (2003 to 2026)
+homepage: https://chiefindex.com/research
+category: Finance
+description: Primary-filing-sourced open dataset of 37,784 deduplicated public-company CEO, Co-CEO, and Interim CEO tenures across 45,722 SEC-registered issuers (9,079 active public issuers and 36,643 historical/delisted issuers) covering 2003 through December 2026. Every row carries a persistent executive identifier (CIX), company SEC CIK and LEI crosswalk, tenure dates, departure metadata, and direct provenance URL to its source SEC EDGAR filing. Licensed CC BY 4.0 with no registration required.
+version: 2026.4
+keywords: CEO turnover, CEO tenure, corporate governance, executive succession, SEC EDGAR, Form 8-K, DEF 14A, public companies, finance.
+image:
+temporal: 2003-01-01/2026-12-05
+spatial: US, Global
+access_level: public
+copyrights:
+accrual_periodicity: quarterly
+specification:
+data_quality: true
+data_dictionary: https://github.com/amosWeiskopf/chiefindex-open-panel/blob/main/CODEBOOK.md
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Chief Index
+    web: https://chiefindex.com
+organization:
+  - name: Chief Index
+    web: https://chiefindex.com
+issued_time: 2026.12
+sources:
+  - name: Full Release Archive (CSV + Codebook)
+    access_url: https://github.com/amosWeiskopf/chiefindex-open-panel/releases/tag/v2026.4
+  - name: Live Open Panel CSV
+    access_url: https://chiefindex.com/data/open-academic-panel.csv
+  - name: GitHub Repository
+    access_url: https://github.com/amosWeiskopf/chiefindex-open-panel
