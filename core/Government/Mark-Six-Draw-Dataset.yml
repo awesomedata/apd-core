@@ -1,0 +1,49 @@
+---
+title: Mark Six Draw Dataset
+homepage: https://github.com/marksixdata/marksix-draws-dataset
+category: Government
+description: "Historical public draw records for Mark Six in Macau and Hong Kong: 3,266 draws (2,454 Macau draws from 7 March 2020 and 812 Hong Kong draws from 2 January 2020), each with issue, date, the six drawn numbers, the special number, and derived zodiac, colour-wave and five-element attributes. Provided as CSV and JSON (one file per region) with a documented schema, and updated after each draw. Historical public results for statistics, verification and reproducible analysis; no predictions."
+version: "1.0"
+keywords:
+  - Macau
+  - Hong Kong
+  - Mark Six
+  - draw results
+  - public records
+  - time series
+  - CSV
+  - JSON
+image:
+temporal: 2020-01-02 to present
+spatial: Macau and Hong Kong
+access_level: public
+copyrights: "Compilation (structure, cleaning, documentation) CC BY 4.0; underlying draw results are public facts."
+accrual_periodicity: After each draw (Macau nightly; Hong Kong on draw days)
+specification: https://marksixdata.github.io/marksix-draws-dataset/#data-format
+data_quality: true
+data_dictionary: https://marksixdata.github.io/marksix-draws-dataset/#data-format
+language: en, zh
+license: CC BY 4.0
+publisher:
+  - name: marksixdata
+    web: https://marksixdata.github.io/marksix-draws-dataset/
+organization:
+  - name: marksixdata
+    web: https://github.com/marksixdata
+issued_time: 2026.12
+sources:
+  - name: Macau draws CSV
+    access_url: https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/macau.csv
+  - name: Macau draws JSON
+    access_url: https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/macau.json
+  - name: Hong Kong draws CSV
+    access_url: https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/hkjc.csv
+  - name: Hong Kong draws JSON
+    access_url: https://raw.githubusercontent.com/marksixdata/marksix-draws-dataset/main/data/hkjc.json
+references:
+  - title: Dataset homepage
+    reference: https://marksixdata.github.io/marksix-draws-dataset/
+  - title: Statistics
+    reference: https://369777.cc/statistics.html
+  - title: Source records
+    reference: https://cyq369.com
