@@ -2,15 +2,15 @@
 title: AI Receptionist Pricing, Integrations and Emergency Call Handling Dataset
 homepage: https://github.com/founden-bot/ai-receptionist-pricing
 category: Economics
-description: Published monthly prices, per-minute overages, modeled monthly costs at 100, 300 and 1,000 calls, software integrations, named trades, and documented emergency call handling across 64 AI receptionist and answering service vendors (224 plans, 523 integration claims, 524 trade claims, and 48 emergency handling records). Every row records the vendor source URL, exact quote, and date checked; unstated fields are left blank rather than estimated.
-version: 1.0.0
+description: Published monthly prices, per-minute overages, modeled monthly costs at 100, 300 and 1,000 calls, software integrations, named trades, and documented emergency call handling across 65 AI receptionist and answering service vendors (228 plans, 526 integration claims, 527 trade claims, and 49 emergency handling records). Every row records the vendor source URL, exact quote, and date checked; unstated fields are left blank rather than estimated.
+version: 1.1.0
 keywords: AI receptionists, SaaS pricing, answering services, voice AI, small business software, price data, open data
 temporal: 2026
 spatial: global (prices in USD as published by vendors)
 access_level: public
 copyrights: CC BY 4.0
 accrual_periodicity: irregular
-specification:
+specification: https://aireceptionists.cc/openapi.json
 data_quality: true
 data_dictionary: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/README.md
 language: en
@@ -34,9 +34,9 @@ sources:
   - name: Hugging Face Dataset Mirror
     access_url: https://huggingface.co/datasets/aireceptionists/ai-receptionist-pricing
   - name: Zenodo Archive
-    access_url: https://zenodo.org/records/24715554
+    access_url: https://zenodo.org/records/24822283
 references:
-  - title: Dataset documentation and costing methodology
-    reference: https://github.com/founden-bot/ai-receptionist-pricing/blob/main/README.md
-  - title: Zenodo deposit (DOI 10.5281/zenodo.24715554)
-    reference: https://doi.org/10.5281/zenodo.24715554
+  - title: Dataset documentation and free JSON API
+    reference: https://aireceptionists.cc/data
+  - title: Zenodo deposit (DOI 10.5281/zenodo.24822283)
+    reference: https://doi.org/10.5281/zenodo.24822283
