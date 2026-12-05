@@ -1,0 +1,37 @@
+---
+title: Global Visa Sponsorship Hiring and Salary Benchmark Index (2026)
+homepage: https://github.com/fidaademirdag-lab/global-visa-sponsors-2026
+category: Economics
+description: An open empirical labor-market dataset aggregating 8,687,575 live direct-ATS job postings across 98 corporate ATS and official public job sources in 15 countries, cross-matched against 419,918 official government visa-sponsor registry records (US DOL/USCIS H-1B, UK Home Office, Netherlands IND, Canada LMIA, Australia 482, Ireland, and New Zealand AEWV). Includes a 15-country macro index (registered sponsor share, explicit visa mention rate, explicit no-sponsorship rejection clause rate, salary disclosure rate, and remote share), 1,664 active hiring employers across 10 countries, and 341 country-by-occupation P25-P75 disclosed salary and skill-requirement benchmarks. Available in CSV and JSON under CC-BY-4.0.
+version: 2026.12.05
+keywords: labor economics, job market, visa sponsorship, h1b, immigration, salaries, employment, ats, workforce, open data
+image:
+temporal: 2026
+spatial: Global (15 countries across North America, Europe, and Asia-Pacific)
+access_level: public
+copyrights: CC-BY-4.0
+accrual_periodicity: daily
+specification:
+data_quality: true
+data_dictionary: https://github.com/fidaademirdag-lab/global-visa-sponsors-2026#files-in-this-repository
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: VisaPath Research
+    web: https://visaspaths.com/
+organization:
+  - name: VisaPath Research
+    web: https://visaspaths.com/
+issued_time: 2026.12
+sources:
+  - name: 15-Country Visa Sponsorship Hiring Index (CSV)
+    access_url: https://raw.githubusercontent.com/fidaademirdag-lab/global-visa-sponsors-2026/main/global_visa_hiring_index_8m_2026.csv
+  - name: 15-Country Visa Sponsorship Hiring Index (JSON)
+    access_url: https://raw.githubusercontent.com/fidaademirdag-lab/global-visa-sponsors-2026/main/global_visa_hiring_index_8m_2026.json
+  - name: Active Registered Visa Sponsors Across 10 Countries (CSV)
+    access_url: https://raw.githubusercontent.com/fidaademirdag-lab/global-visa-sponsors-2026/main/active_registered_sponsors_2026.csv
+  - name: Country x Occupation P25-P75 Salary Benchmarks (CSV)
+    access_url: https://raw.githubusercontent.com/fidaademirdag-lab/global-visa-sponsors-2026/main/market_salary_benchmarks_2026.csv
+references:
+  - title: 2026 Global Visa Sponsorship Hiring & Hidden-Rejection Index Methodology
+    reference: https://visaspaths.com/guides/2026-global-visa-sponsorship-ghost-job-data-report/
