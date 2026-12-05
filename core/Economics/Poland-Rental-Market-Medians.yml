@@ -1,0 +1,39 @@
+---
+title: Poland Rental Market Medians
+homepage: https://github.com/thomasthinks/poland-rent-data
+category: Economics
+description: >-
+  Dated asking-rent aggregates for Poland by city, district and room count,
+  with fitted median monthly rent in PLN, lognormal dispersion and listing
+  sample size. The downloadable 2026-09-13 edition contains 470 aggregate
+  rows covering 49 cities and 96 districts, plus 621 monthly city-level rows
+  for June-September 2026. CSV and JSON, column definitions and a source-commit
+  and file-hash provenance manifest are available without registration.
+  Download editions are periodic, not nightly mirrors. Asking rents do not
+  establish signed rents, all-in fees, verified whole-flat status or availability;
+  district samples overlap city samples and the current history month is partial.
+version: '2026-09-13'
+keywords: rental prices, asking rents, Poland, housing, cities, districts, economics
+temporal: 2026-06 to 2026-09 (downloadable edition)
+spatial: Poland
+access_level: public
+copyrights: PolandRent, CC BY 4.0
+accrual_periodicity: periodic
+data_dictionary: https://github.com/thomasthinks/poland-rent-data#columns
+language: en
+license: CC BY 4.0
+publisher:
+  - name: PolandRent
+    web: https://polandrent.com
+sources:
+  - name: Dated aggregate CSV
+    access_url: https://raw.githubusercontent.com/thomasthinks/poland-rent-data/main/poland-rent-medians.csv
+  - name: Dated aggregate JSON
+    access_url: https://raw.githubusercontent.com/thomasthinks/poland-rent-data/main/poland-rent-medians.json
+  - name: Monthly city-level history CSV
+    access_url: https://raw.githubusercontent.com/thomasthinks/poland-rent-data/main/poland-rent-history.csv
+references:
+  - title: Edition provenance and file hashes
+    reference: https://github.com/thomasthinks/poland-rent-data/blob/main/provenance.json
+  - title: Collection method and correction history
+    reference: https://github.com/thomasthinks/poland-rent-data#method
