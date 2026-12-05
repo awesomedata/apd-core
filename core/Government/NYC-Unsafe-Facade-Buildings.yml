@@ -1,0 +1,32 @@
+---
+title: NYC Buildings with an Open UNSAFE Facade Report
+homepage: https://firstlookfacade.com/data
+category: Government
+description: "Monthly CSV of New York City buildings whose newest Local Law 11 (FISP) facade inspection report, filed in the last 90 days, is UNSAFE. One row per building, built from DOB's facade filings by taking each building's newest filing (the dataset's current_status column lags behind amended reports) and dropping DOB test records. Joined to DOB NOW sidewalk shed permits. Columns: borough, address, BIN, BBL, block, lot, floors, status, filing date, filing type, cycle, sidewalk shed permit (yes/no) and a link to the DOB building profile. Direct download, no login: https://firstlookfacade.com/data/nyc-unsafe-facades-latest.csv"
+version: 2026-12-05
+keywords: New York City, Local Law 11, FISP, facade inspection, building safety, sidewalk shed, housing
+temporal: rolling 90 days, refreshed monthly
+spatial: New York City
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification: CSV
+data_quality: false
+data_dictionary: https://firstlookfacade.com/data
+language: en
+license: CC BY 4.0
+publisher:
+  - name: FirstLook Facade
+    web: https://firstlookfacade.com
+organization:
+  - name: FirstLook Facade
+    web: https://firstlookfacade.com
+issued_time: 2026.12
+sources:
+  - name: "NYC Open Data: DOB NOW Safety - Facades Compliance Filings (xubg-57si)"
+    access_url: https://data.cityofnewyork.us/d/xubg-57si
+  - name: "NYC Open Data: DOB NOW Build - Approved Permits (rbx6-tga4)"
+    access_url: https://data.cityofnewyork.us/d/rbx6-tga4
+references:
+  - title:
+    reference:
