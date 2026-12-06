@@ -1,0 +1,31 @@
+---
+title: Leo Graded Sports Predictions 2026 (NFL, NBA, MLB)
+homepage: https://huggingface.co/datasets/flychico/leo-graded-predictions-2026
+category: Sports
+description: "Every pregame win probability a public forecasting model published for the 2026 NFL, NBA and MLB seasons, saved before the start and graded after the final, with no rows removed. 1,842 rows in four CSV files (NFL games, NBA games, MLB games and MLB pitcher strikeout calls). Each row has the time the forecast was saved and the scheduled start, so the timing can be checked, plus the projected margin and total, the final score and whether the model had the right winner. No betting market numbers appear in any column. Suited to calibration, Brier score and log loss benchmarks."
+version: 2026.12
+keywords: NFL, NBA, MLB, sports forecasting, win probability, calibration, Brier score, graded predictions
+image:
+temporal: 2026
+spatial: United States and Canada
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification:
+data_quality: true
+data_dictionary: https://huggingface.co/datasets/flychico/leo-graded-predictions-2026
+language: en
+license: CC BY 4.0
+publisher:
+  - name: New Dawn Horizon
+    web: https://huggingface.co/flychico
+organization:
+issued_time: 2026.12
+sources:
+  - name: Hugging Face dataset (CSV and Parquet, no login)
+    access_url: https://huggingface.co/datasets/flychico/leo-graded-predictions-2026
+  - name: Kaggle mirror
+    access_url: https://www.kaggle.com/datasets/lynoldrivera/leo-nfl-nba-and-mlb-predictions-graded-2026
+references:
+  - title: Source repository with the frozen pregame reads
+    reference: https://github.com/flychico/lydiaslab
