@@ -1,0 +1,39 @@
+---
+title: Toronto/GTA Emergency Plumbers and Electricians
+homepage: https://github.com/Hailtrades/toronto-emergency-trades-data
+category: Economics
+description: >-
+  7,723 residential plumbers and electricians serving Toronto and the Greater Toronto Area, one row each:
+  trade, service area, hours, 24/7 and emergency flags as published by the business, licence numbers as
+  published, free-quote flags, and dollar call-out and hourly fees where a business states them (1,010 fee
+  observations in fees.csv, each with source URL and date). Most businesses publish no price, so the fee
+  columns are sparse and empty means unknown, not no. Review text and star ratings are excluded because of
+  source terms. Data dictionary and caveats in the README.
+version: 2026.12.06
+keywords: Toronto, GTA, plumbers, electricians, home services, call-out fees, price transparency, licence numbers, local business, open data
+image:
+temporal: 2026-11-26 to 2026-12-05
+spatial: Toronto and the Greater Toronto Area, Ontario, Canada
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary: https://github.com/Hailtrades/toronto-emergency-trades-data#data-dictionary-providerscsv
+language: en
+license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+publisher:
+  - name: Hailtrades (Buzz Research Inc.)
+    web: https://hailtrades.com
+organization:
+  - name:
+    web:
+issued_time: 2026.11
+sources:
+  - name: providers.csv (GitHub, direct download)
+    access_url: https://raw.githubusercontent.com/Hailtrades/toronto-emergency-trades-data/main/data/providers.csv
+  - name: fees.csv (GitHub, direct download)
+    access_url: https://raw.githubusercontent.com/Hailtrades/toronto-emergency-trades-data/main/data/fees.csv
+references:
+  - title: Collection methodology
+    reference: https://hailtrades.com/methodology
