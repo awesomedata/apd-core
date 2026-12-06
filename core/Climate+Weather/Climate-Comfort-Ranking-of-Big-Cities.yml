@@ -1,0 +1,24 @@
+---
+title: Climate Comfort Ranking of Big Cities, 2015-2024
+homepage: https://doi.org/10.5281/zenodo.24889941
+category: Climate+Weather
+description: Share of daylight hours with comfortable weather, by month and for the whole year, in 491 cities with more than a million people. Each hour is scored 0-100 from hourly ERA5 temperature, dew point, wind and precipitation; values are the share of hours scoring 85 or more in 2015-2024. One CSV, column descriptions and method in the README, direct download without login.
+version: "1.0"
+keywords: climate, weather, ERA5, thermal comfort, cities, climate normals
+image:
+temporal: 2015-2024
+spatial: worldwide
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary: https://github.com/currentweather/climate-comfort-ranking#file
+language: en
+license: CC BY 4.0
+publisher: CurrentWeather
+organization:
+issued_time: 2026-12
+sources:
+  - name: ERA5 hourly data on single levels (Copernicus Climate Change Service)
+    access_url: https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries
