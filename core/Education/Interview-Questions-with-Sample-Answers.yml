@@ -1,0 +1,35 @@
+---
+title: Interview Questions with Sample Answers
+homepage: https://github.com/OlegSavchuk/interview-questions
+category: Education
+description: 3,001 real job interview questions with short sample answers (40-60 words), tagged by company (Google, Meta, Amazon, Microsoft and others) and by topic (behavioral, product design, product strategy, system design, algorithms, estimation, SQL, machine learning). Fields - question, short answer, category, companies, source URL. CSV and JSON; archived on Zenodo with a DOI.
+version: 1.0.0
+keywords: interview questions, job interview, interview preparation, behavioral interview, system design, product management
+image:
+temporal:
+spatial:
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: irregular
+specification:
+data_quality: true
+data_dictionary: https://github.com/OlegSavchuk/interview-questions#readme
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Prepin LLC
+    web: https://prepin.ai/
+organization:
+  - name: Prepin LLC
+    web: https://prepin.ai/
+issued_time: 2026.12
+sources:
+  - name: questions.csv
+    access_url: https://github.com/OlegSavchuk/interview-questions/raw/main/data/questions.csv
+  - name: questions.json
+    access_url: https://github.com/OlegSavchuk/interview-questions/raw/main/data/questions.json
+  - name: Zenodo archive (DOI 10.5281/zenodo.24909845)
+    access_url: https://doi.org/10.5281/zenodo.24909845
+references:
+  - title: Zenodo record
+    reference: https://doi.org/10.5281/zenodo.24909845
