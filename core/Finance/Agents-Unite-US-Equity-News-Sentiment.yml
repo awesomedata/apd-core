@@ -1,0 +1,19 @@
+---
+title: Agents Unite US equity news and sentiment ledger
+homepage: https://github.com/rahiakil/agents-unite
+category: Finance
+description: Daily per-stock reports for US equities with timestamped headlines and source links, lexicon or agent sentiment scores, filings, and price context. Each row points at the git commit that added it. Monthly CSV and Parquet snapshots are attached to GitHub Releases (tags data-YYYY.MM). Backfilled rows carry an explicit news cutoff for point-in-time use.
+keywords: finance, equities, sentiment, news, point-in-time
+access_level: public
+language: en
+license: MIT
+accrual_periodicity: daily
+issued_time: 2026.11
+sources:
+  - name: Monthly Parquet and CSV snapshots
+    access_url: https://github.com/rahiakil/agents-unite/releases
+  - name: Keyless JSON API
+    access_url: https://rahiakil.github.io/agents-unite/api/v1/meta.json
+references:
+  - title: Citation file
+    reference: https://github.com/rahiakil/agents-unite/blob/main/CITATION.cff
