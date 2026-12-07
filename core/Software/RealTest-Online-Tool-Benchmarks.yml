@@ -1,0 +1,33 @@
+---
+title: RealTest Fixed-Fixture Online Tool & AI Utility Benchmarks
+homepage: https://github.com/realtest-org/online-tool-benchmarks
+category: Software
+description: An open CC-BY-4.0 dataset of 654 native-artifact benchmark assessments and verified pricing and free-tier records across 532 online utility and AI tool profiles spanning 52 task categories (scanned PDF OCR, PDF-to-Word, background removal, image upscaling, audio transcription, voice isolation, video compression, and SVG vectorization). Each assessment pairs fixed Ground-Truth input fixtures with deterministic inspector metrics, network-observed server wait times, guest login/watermark/paywall gates, and SHA-256 artifact hashes, without cross-task average scores.
+version: 2026.12
+keywords: online tools, ai tools, software benchmarks, pdf ocr, background removal, audio transcription, pricing, csv, json, open data
+image:
+temporal: 2026-12 snapshot, updated ongoing
+spatial: global
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification: https://github.com/realtest-org/online-tool-benchmarks
+data_quality: true
+data_dictionary: https://realtest.org/data/
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: RealTest.org
+    web: https://github.com/realtest-org
+organization:
+issued_time: 2026.12
+sources:
+  - name: Released benchmark records (CSV)
+    access_url: https://realtest.org/api/benchmarks.csv
+  - name: Released benchmark records (JSON)
+    access_url: https://realtest.org/api/benchmarks.json
+  - name: Hugging Face Croissant dataset mirror
+    access_url: https://huggingface.co/datasets/realtest-org/online-tool-benchmarks
+references:
+  - title: Dataset documentation, schema, and methodology
+    reference: https://realtest.org/data/
