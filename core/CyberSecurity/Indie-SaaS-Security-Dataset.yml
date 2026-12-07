@@ -1,0 +1,33 @@
+---
+title: Indie & AI-Built SaaS Pre-Launch Security, DMARC & AI Search Dataset (N=100)
+homepage: https://github.com/shipbastion/indie-saas-security-dataset
+category: CyberSecurity
+description: Anonymized empirical dataset from passive, read-only audits of 100 newly launched standalone indie SaaS and AI-built web applications (2026-12). Measures HTTP security header adoption across hosting providers (Cloudflare, Vercel, GitHub Pages, Nginx), TLS and HSTS preload coverage, public JavaScript source map exposure, SPF/DKIM/DMARC enforcement, and AI crawler/llms.txt readiness. Distributed in JSON and CSV under CC BY 4.0 with a zero-dependency Node.js consistency verification script.
+version: 2026-12
+keywords: cybersecurity, web-security, dmarc, spf, http-headers, tls, hsts, saas, llms-txt, benchmark
+image:
+temporal: 2026-12
+spatial: worldwide
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity:
+specification:
+data_quality: true
+data_dictionary: https://github.com/shipbastion/indie-saas-security-dataset/blob/main/README.md
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: ShipBastion Research
+    web: https://shipbastion.com
+organization:
+  - name: ShipBastion
+    web: https://shipbastion.com
+issued_time: 2026.12
+sources:
+  - name: Summary JSON (GitHub)
+    access_url: https://raw.githubusercontent.com/shipbastion/indie-saas-security-dataset/main/data/indie_saas_n100_summary.json
+  - name: Summary CSV (GitHub)
+    access_url: https://raw.githubusercontent.com/shipbastion/indie-saas-security-dataset/main/data/indie_saas_n100_summary.csv
+references:
+  - title: Methodology & Benchmark Report
+    reference: https://shipbastion.com/benchmarks/100-indie-apps
