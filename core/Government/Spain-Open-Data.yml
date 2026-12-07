@@ -2,9 +2,9 @@
 title: Spain Open Data (Datos Abiertos de España)
 homepage: https://github.com/PabloTheBlink/datos-abiertos-espana
 category: Government
-description: "Daily-updated normalized CSV (UTF-8 BOM) and JSON datasets from four Spanish official public sources: MITECO fuel stations (~11,500 stations with prices and WGS84 coordinates), BOE public auctions, BDNS open grants and subsidies, and BOE public employment calls. Direct keyless raw downloads under CC BY 4.0."
+description: "Daily-updated normalized CSV (UTF-8 BOM) and JSON datasets from five Spanish official public sources: PLACSP open public tenders (~11,300 active procurements), MITECO fuel stations (~11,500 stations with prices and WGS84 coordinates), BOE public auctions, BDNS open grants and subsidies, and BOE public employment calls. Direct keyless raw downloads under CC BY 4.0."
 version: 1.0
-keywords: spain, open data, government, boe, bdns, miteco, fuel stations, public auctions, grants, public employment
+keywords: spain, open data, government, placsp, public procurement, tenders, boe, bdns, miteco, fuel stations, public auctions, grants, public employment
 image:
 temporal: 2026-present
 spatial: Spain
@@ -24,6 +24,8 @@ organization:
     web: https://github.com/PabloTheBlink/datos-abiertos-espana
 issued_time: 2026.11
 sources:
+  - name: Plataforma de Contratación del Sector Público (PLACSP)
+    access_url: https://contrataciondelestado.es/
   - name: MITECO Geoportal Gasolineras
     access_url: https://geoportalgasolineras.es/
   - name: Portal de Subastas del BOE
