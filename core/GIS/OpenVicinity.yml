@@ -1,0 +1,35 @@
+---
+title: OpenVicinity
+homepage: https://www.openvicinity.com/download
+category: GIS
+description: Every country, region, city, town and district of the world (5.9 million places in 248 countries) with several hundred fields each - monthly climate normals, natural hazards, environment, nature and outdoor features, demographics, economy, prices, safety, health, amenity counts from OpenStreetMap, transport, internet speeds, visas and 55 derived 0-100 scores. Built from OpenStreetMap, GeoNames, Wikidata, Copernicus, the World Bank and about 150 other open sources. One zstd-compressed JSON file per country plus a JSON Schema for every field; versioned editions with a changelog; latest edition at https://data.openvicinity.com/latest.json.
+version: openvicinity_20261202
+keywords: places, cities, countries, regions, climate, cost of living, safety, natural hazards, OpenStreetMap, GeoNames, Wikidata
+image: https://www.openvicinity.com/static/logos/og-image.png
+temporal: 2026
+spatial: Worldwide, 248 countries
+access_level: public
+copyrights: OpenStreetMap contributors, GeoNames, Wikidata and the sources listed at https://www.openvicinity.com/data/sources
+accrual_periodicity: Irregular (new editions as the sources update)
+specification: https://www.openvicinity.com/data/details
+data_quality: true
+data_dictionary: https://www.openvicinity.com/data/details
+language: en
+license: ODbL 1.0 (some fields come from sources that allow non-commercial use only; listed on the sources page)
+publisher:
+  - name: OpenVicinity
+    web: https://www.openvicinity.com
+organization:
+  - name: OpenVicinity
+    web: https://www.openvicinity.com
+issued_time: 2026.11
+sources:
+  - name: OpenStreetMap
+    access_url: https://planet.openstreetmap.org
+  - name: GeoNames
+    access_url: https://download.geonames.org/export/dump/
+  - name: Wikidata
+    access_url: https://dumps.wikimedia.org/wikidatawiki/entities/
+references:
+  - title: Changelog
+    reference: https://www.openvicinity.com/changelog
