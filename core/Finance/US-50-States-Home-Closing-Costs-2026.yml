@@ -1,0 +1,48 @@
+---
+title: U.S. 50-State + DC Home Closing Costs & International Stamp Duty Dataset (2026)
+homepage: https://github.com/WooodHead/us-50-states-home-closing-costs-2026-dataset
+category: Finance
+description: >
+  Structured 2026 residential real estate closing cost, transfer tax, mortgage
+  recording tax, mansion tax, title insurance, settlement fee, and effective
+  property tax benchmarks covering all 50 U.S. states plus Washington, DC (51
+  jurisdictions), paired with 2026 residential stamp duty and buyer closing-cost
+  schedules for the United Kingdom (England & Northern Ireland SDLT), Canada
+  (Ontario & Toronto LTT/MLTT), Spain (Valencia, Madrid, Andalusia, Catalonia
+  ITP/IVA/AJD), and the Netherlands (Overdrachtsbelasting, Startersvrijstelling,
+  and NHG). Published in RFC 4180 CSV and UTF-8 JSON with a zero-dependency
+  Python 3 estimator and self-test suite under the MIT license.
+version: '2026.1'
+keywords: real estate, closing costs, transfer tax, mortgage recording tax, mansion tax, stamp duty, property tax, United States, UK, Canada, Spain, Netherlands, csv, json
+image:
+temporal: '2026'
+spatial: United States, United Kingdom, Canada, Spain, Netherlands
+access_level: public
+copyrights: MIT License
+accrual_periodicity: annual
+specification: https://github.com/WooodHead/us-50-states-home-closing-costs-2026-dataset#data-dictionary
+data_quality: true
+data_dictionary: https://github.com/WooodHead/us-50-states-home-closing-costs-2026-dataset#data-dictionary
+language: en
+license: MIT
+publisher:
+  - name: WindSeed
+    web: https://github.com/WooodHead
+organization:
+issued_time: '2026.12'
+sources:
+  - name: U.S. 50-state + DC closing costs and transfer tax benchmarks (CSV)
+    access_url: https://raw.githubusercontent.com/WooodHead/us-50-states-home-closing-costs-2026-dataset/main/data/us-50-states-transfer-tax-and-closing-costs-2026.csv
+  - name: U.S. 50-state + DC closing costs and progressive statutory rules (JSON)
+    access_url: https://raw.githubusercontent.com/WooodHead/us-50-states-home-closing-costs-2026-dataset/main/data/us-50-states-transfer-tax-and-closing-costs-2026.json
+  - name: International residential stamp duty schedules for UK, Canada, Spain, and Netherlands (JSON)
+    access_url: https://raw.githubusercontent.com/WooodHead/us-50-states-home-closing-costs-2026-dataset/main/data/intl-stamp-duty-uk-ca-es-nl-2026.json
+references:
+  - title: Consumer Financial Protection Bureau (CFPB) Closing Disclosure Explainer
+    reference: https://www.consumerfinance.gov/owning-a-home/closing-disclosure/
+  - title: GOV.UK Stamp Duty Land Tax Residential Property Rates
+    reference: https://www.gov.uk/stamp-duty-land-tax/residential-property-rates
+  - title: Government of Ontario Land Transfer Tax Guide
+    reference: https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax
+  - title: Methodology and 2026 benchmark analysis
+    reference: https://closecost.windseed.app/guides/2026-home-closing-cost-benchmark-study
