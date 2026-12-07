@@ -1,0 +1,46 @@
+---
+title: Amazon US Best Sellers Price Volatility & Category Churn (Nov-Dec 2026)
+homepage: https://github.com/offx366/amazon-us-bestsellers-volatility-dataset
+category: Economics
+description: >-
+  Empirical 30-day measurement of storefront price volatility and Top-100 list
+  turnover across 197 qualified Amazon US Best Sellers categories and 22
+  departments from 2026-11-07 through 2026-12-06 (covering Black Friday and
+  Cyber Monday). Includes two CSV tables (22 department aggregates and 197
+  per-category rows), summary JSON, and reproducible SQLite SQL over 19,088
+  priced ASINs observed on at least 10 days. Across the cohort, 64.9% of
+  qualified Best Sellers swung >=10% between 30-day minimum and maximum
+  observed prices (17.7% median spread), ranging from 76.1% in home-garden
+  down to 40.4% (0.2% median) in pet-supplies; fashion averaged 374.6 unique
+  ASINs per 100-slot list vs 161.6 in grocery. Limits: observational US
+  storefront offer prices rather than transaction volume, daily snapshot
+  resolution misses intraday lightning deals, and the Nov-Dec window reflects
+  holiday promotional seasonality. Released under CC BY 4.0 with no login or
+  paywall.
+version: 1.0
+keywords: amazon, e-commerce, pricing, price volatility, retail, category churn, marketplace, csv, open data
+temporal: 2026-11-07/2026-12-06
+spatial: United States (amazon.com)
+access_level: public
+accrual_periodicity: irregular
+specification: https://github.com/offx366/amazon-us-bestsellers-volatility-dataset#methodology--stated-limitations
+data_quality: true
+data_dictionary: https://github.com/offx366/amazon-us-bestsellers-volatility-dataset#files--data-dictionary
+language: en
+license: CC BY 4.0
+publisher:
+  - name: ParseShelf Research
+    web: https://github.com/offx366/amazon-us-bestsellers-volatility-dataset
+issued_time: 2026.12
+sources:
+  - name: Category-level volatility and churn across 197 US lists (CSV)
+    access_url: https://raw.githubusercontent.com/offx366/amazon-us-bestsellers-volatility-dataset/main/data/category_197_volatility_churn_nov_dec_2026.csv
+  - name: Department-level volatility and churn across 22 US departments (CSV)
+    access_url: https://raw.githubusercontent.com/offx366/amazon-us-bestsellers-volatility-dataset/main/data/department_22_volatility_churn_nov_dec_2026.csv
+  - name: Summary metadata and extremes (JSON)
+    access_url: https://raw.githubusercontent.com/offx366/amazon-us-bestsellers-volatility-dataset/main/data/summary.json
+  - name: Reproducible SQLite aggregation query (SQL)
+    access_url: https://raw.githubusercontent.com/offx366/amazon-us-bestsellers-volatility-dataset/main/query.sql
+references:
+  - title: Companion methodology and analysis report
+    reference: https://parseshelf.com/research/amazon-price-volatility-and-brand-churn-dec-2026/
