@@ -1,0 +1,29 @@
+---
+title: Reference Source
+homepage: https://github.com/joelp22-maker/referencesource-data/blob/main/README.md
+category: InterDisciplinary
+description: 288 reference datasets, about 119,000 records, where every record carries the URL it was taken from and the verbatim sentence on that page that states the value, so any figure can be checked against its source without trusting the compiler. Mostly US and EU reference facts that are tedious to assemble by hand - state-by-state statutory comparisons, federal regulatory thresholds and deadlines, standards cross-references, software and hardware end-of-support dates, and AI model retirement dates from 24 provider lifecycle pages. One catalog.json plus a data.json per dataset. Where a source does not state a field it is omitted rather than guessed.
+version: '2026-12-06'
+keywords: reference data, provenance, source quotes, regulatory thresholds, statutes by state, standards cross-reference, end-of-life dates, AI model deprecation
+image:
+temporal:
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification:
+data_quality: true
+data_dictionary: https://github.com/joelp22-maker/referencesource-data#why-the-quote-matters
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Reference Source
+    web: https://github.com/joelp22-maker/referencesource-data
+organization:
+issued_time: 2026.08
+sources:
+  - name: catalog.json - every dataset with its record count and last-verified date
+    access_url: https://github.com/joelp22-maker/referencesource-data/blob/main/catalog.json
+references:
+  - title: Zenodo record (DOI)
+    reference: https://doi.org/10.5281/zenodo.22115966
