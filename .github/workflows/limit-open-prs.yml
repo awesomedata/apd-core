@@ -1,0 +1,98 @@
+# ---------------------------------------------------------------------------
+# limit-open-prs.yml
+#
+# Permanent backstop: caps non-maintainer users at ONE open (non-draft) pull
+# request at a time. Unlike close-prs.yml (a temporary measure while
+# contributions are paused), this workflow stays active after the pause ends
+# so a single user can never flood the queue with many simultaneous PRs.
+#
+# Behavior:
+#   - Maintainers (OWNER / MEMBER / COLLABORATOR) are exempt.
+#   - Draft PRs are excluded from the count.
+#   - If the author already has another open non-draft PR, the new one is
+#     closed with a polite explanation.
+# ---------------------------------------------------------------------------
+
+name: Limit non-maintainers to one open PR
+
+on:
+  pull_request_target:
+    types: [opened, ready_for_review]
+
+permissions:
+  pull-requests: write
+  issues: write
+
+jobs:
+  limit-open-prs:
+    runs-on: ubuntu-latest
+    # Skip for maintainers; drafts are handled on ready_for_review instead.
+    if: >-
+      !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'),
+                github.event.pull_request.author_association)
+
+    steps:
+      - name: Enforce single open PR per non-maintainer
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const pr = context.payload.pull_request;
+            const prNumber = pr.number;
+            const author = pr.user.login;
+
+            // Drafts don't count and shouldn't be closed on "opened".
+            if (pr.draft) {
+              core.info(`PR #${prNumber} is a draft; skipping.`);
+              return;
+            }
+
+            // List open PRs and count the author's other non-draft PRs.
+            const openPRs = await github.paginate(github.rest.pulls.list, {
+              owner,
+              repo,
+              state: 'open',
+              per_page: 100,
+            });
+
+            const others = openPRs.filter(
+              p => p.user.login === author && !p.draft && p.number !== prNumber
+            );
+
+            if (others.length === 0) {
+              core.info(`@${author} has no other open PRs; allowing PR #${prNumber}.`);
+              return;
+            }
+
+            const otherList = others
+              .map(p => `#${p.number}`)
+              .join(', ');
+
+            const message = [
+              `Hi @${author}, thanks for your interest in Awesome Data!`,
+              ``,
+              `> [!NOTE]`,
+              `> To keep the review queue manageable, each contributor may`,
+              `> have **one open pull request** at a time.`,
+              ``,
+              `You already have ${others.length > 1 ? 'these PRs open' : 'this PR open'}: ${otherList}.`,
+              `Please wait until ${others.length > 1 ? 'they are' : 'it is'} reviewed and merged`,
+              `before opening a new one. This pull request has been closed`,
+              `automatically — feel free to reopen it once your other PR is resolved.`,
+            ].join('\n');
+
+            await github.rest.issues.createComment({
+              owner,
+              repo,
+              issue_number: prNumber,
+              body: message,
+            });
+
+            await github.rest.pulls.update({
+              owner,
+              repo,
+              pull_number: prNumber,
+              state: 'closed',
+            });
+
+            core.info(`Closed PR #${prNumber} from @${author} (${others.length} other open PRs).`);

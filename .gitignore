@@ -4,3 +4,5 @@ deploy/index.rst
 deploy/deploy_key
 deploy/deploy_key.pub
 tools/check_urls.csv
+.soothe/
+.review/
