@@ -1,17 +1,17 @@
 ---
-title: US GLP-1 Cash Price Index (tirzepatide and semaglutide)
-homepage: https://doi.org/10.5281/zenodo.24523119
+title: US GLP-1 Cash Price Index & 2027 Coverage Dataset (tirzepatide and semaglutide)
+homepage: https://doi.org/10.5281/zenodo.24971995
 category: Healthcare
-description: What US providers charge patients paying cash for the GLP-1 medicines tirzepatide and semaglutide, compounded and brand-name (Zepbound, Mounjaro, Wegovy, Ozempic). One row per provider, product, plan and price, each read on the provider's own web page, with the price exactly as the page states it, the cost per 30 days where the page states a plan length or supply, the plan, any fee billed beside the price (a membership or a visit), the form (injection or tablet), the day it was read and the page's address. The December 2026 edition holds 1,243 prices from 517 providers, alongside 28 verified HSA/FSA-accepting clinics and active promo codes. Promotional, first-month and coupon prices are kept separate from ongoing prices. A new edition is published each month and never changed afterwards.
+description: Daily US cash-pay prices for compounded and brand-name GLP-1 medicines (tirzepatide, semaglutide, Zepbound cash vials, Wegovy, Ozempic, Mounjaro) across 500+ telehealth and pharmacy providers, paired with 89 primary-source 2027 US Medicaid, state-employee, and commercial PBM GLP-1 coverage policies with verbatim quotes, 50-state cash-pay floors, and 30 HSA/FSA-accepting clinics.
 version: "2026-12"
-keywords: GLP-1, tirzepatide, semaglutide, Zepbound, Wegovy, Ozempic, Mounjaro, compounded medication, drug prices, cash prices, HSA, FSA, telehealth, price transparency, United States, CSV
+keywords: GLP-1, tirzepatide, semaglutide, Zepbound, Wegovy, Ozempic, Mounjaro, Medicaid, insurance coverage, drug prices, cash prices, HSA, FSA, telehealth, price transparency, United States, CSV
 image:
 temporal: Monthly editions from November 2026 onward (current: December 2026 edition); live index re-read daily
 spatial: United States
 access_level: public
-copyrights: Prices as each provider publishes them on its own website; compiled by GLP1Prices.co
-accrual_periodicity: monthly editions under one concept DOI on Zenodo; the live index is re-read daily
-specification: CSV (UTF-8) with a README defining every column
+copyrights: Prices and coverage rules cited from primary provider, state Medicaid, and payer documents; compiled by GLP1Prices.co
+accrual_periodicity: Monthly editions on Zenodo; live index re-read daily
+specification: UTF-8 CSV files with README and CITATION.cff
 data_quality: true
 data_dictionary: https://github.com/founden-bot/glp1-price-index
 language: en
@@ -22,16 +22,16 @@ publisher:
 organization:
   - name: GLP1Prices.co
     web: https://glp1prices.co
-issued_time: "2026-12-01"
+issued_time: "2026-12-08"
 sources:
-  - name: Monthly editions on Zenodo (concept DOI, resolves to the newest)
-    access_url: https://doi.org/10.5281/zenodo.24523119
-  - name: December 2026 edition CSV (1,243 prices, 517 providers)
-    access_url: https://glp1prices.co/reports/december-2026/prices.csv
-  - name: Live JSON API (prices, deals, HSA/FSA clinics, re-read daily)
+  - name: December 2026 / Jan 2027 4-CSV Open Dataset on Zenodo (DOI)
+    access_url: https://doi.org/10.5281/zenodo.24971995
+  - name: 89-Plan 2027 US Coverage Policy CSV on GitHub
+    access_url: https://raw.githubusercontent.com/founden-bot/glp1-price-index/main/datasets/2026-12/2027-us-glp1-coverage-89-plans.csv
+  - name: Live Keyless JSON API
     access_url: https://glp1prices.co/api/v1/prices?medication=tirzepatide
 references:
-  - title: "GLP-1 Price Index: December 2026 (method, findings, and open CSV)"
-    reference: https://glp1prices.co/reports/december-2026
-  - title: "GLP-1 Providers Accepting HSA & FSA (December 2026)"
-    reference: https://glp1prices.co/prices/hsa-fsa
+  - title: "2027 US GLP-1 Insurance & Medicaid Coverage Index (89 Primary-Source Plans)"
+    reference: https://glp1prices.co/coverage
+  - title: "Zepbound Cash Vials vs Compounded Tirzepatide by Dose"
+    reference: https://glp1prices.co/zepbound-vials-vs-compounded-tirzepatide
