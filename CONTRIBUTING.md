@@ -1,3 +1,5 @@
+# Contributions to Awesome Data are temporarily closed. Please do not submit any PRs until this message disappears, hopefully in early 2027. 
+
 # CONTRIBUTING
 
 ## On AwesomeData community
