@@ -1,3 +1,13 @@
+---
+name: apd-core-review
+description: Reviews pull requests (especially AI-agent submissions) and existing production dataset entries in apd-core against CONTRIBUTING.md quality principles and .agents/rules/quality-control.md, producing an evidence-backed report in .review/<task>/report.md. Use when a PR adds or updates dataset entries under core/, when auditing production entries, or when a structured approve/reject verdict with external evidence is required.
+license: GPL-3.0
+compatibility: Requires git, gh (GitHub CLI), curl, and internet access to fetch dataset sites and APIs.
+metadata:
+  author: awesomedata
+  version: "1.0"
+---
+
 # apd-core-review
 
 Review pull requests (especially AI-agent submissions) and existing production
@@ -22,6 +32,7 @@ evidence for every conclusion**.
 | Structural validation | `tests/validate.py`, `tests/testing.sh` |
 | Link liveness | `.github/workflows/validate-links.yaml` (nightly) |
 | Entry template | `PULL_REQUEST_TEMPLATE.yml` |
+| Label taxonomy | [references/labels.md](references/labels.md) |
 
 ## Review procedure
 
@@ -92,7 +103,7 @@ For every `homepage` (and any `sources[].access_url`):
      the dataset site's "About/Team" page showing the same person/org, or
      the repo owner matching the submitter.
 2. Detect the **CashbackHunter/Dexpion pattern** (thin or scraped dataset
-     used as a vehicle to funnel visitors to a commercial site):
+   used as a vehicle to funnel visitors to a commercial site):
    - **External evidence**: page snapshot showing the dataset page is
      dominated by marketing copy, CTAs ("Try our tool", "Sign up"),
      affiliate/cashback links, or the dataset itself is a scrape of a
@@ -120,41 +131,16 @@ supporting evidence:
 
 ### Phase 5 — Report
 
-Write `.review/<task>/report.md` with this structure:
+Write `.review/<task>/report.md` following the template in
+[references/report-template.md](references/report-template.md).
 
-```markdown
-# Review report — <PR #id / production audit> — <date>
+Label the PR/issue per [references/labels.md](references/labels.md) — one
+`review/<rule>` label per FAIL/WARN/BLOCKED finding, plus exactly one
+verdict label (`review/reject` or `review/needs-changes`):
 
-## Verdict
-APPROVE | REJECT | REQUEST CHANGES
-
-## Summary
-<one paragraph: what was reviewed, key findings>
-
-## Findings by principle
-### <Principle / rule §N — name>
-- **Status**: PASS | FAIL | WARN
-- **Conclusion**: <one sentence>
-- **Evidence**:
-  - <URL> — <what was retrieved and what it shows>
-  - <evidence file path in task folder>
-- **Notes**: <optional context>
-
-## Structural validation
-- `./tests/testing.sh` result (log: `evidence/validate.log`)
-- Per-file YAML checks
-
-## Promotion analysis
-- Submitter vs dataset owner comparison
-- Ad-like language quotes (verbatim)
-
-## External evidence index
-| # | URL | Retrieved fact | Supports |
-|---|-----|----------------|----------|
-| 1 | ... | ... | §1 no-registration-wall |
-
-## Recommended action
-- <merge / close / request changes, with reason>
+```bash
+gh pr edit <id> --repo awesomedata/apd-core \
+  --add-label "review/<name>" --remove-label "review/blocked"
 ```
 
 Supporting materials layout inside the task folder:
@@ -182,17 +168,3 @@ Supporting materials layout inside the task folder:
 - If a site is unreachable from the review environment, record the
   attempt (command + error) and mark the check **BLOCKED** — do not guess.
 - Evidence should be **recent**: note retrieval timestamps.
-
-## Edge cases
-
-- **GitHub repo exists but has no data files**: §1 FAIL (not directly
-  downloadable) — cite the empty tree/release listing from the API.
-- **HF dataset "gated"** (`gated: true` in HF API): registration wall →
-  §1 FAIL, cite the API response field.
-- **Redirect chains**: classify by the *final* URL; record every hop.
-- **Existing production entries** (audit mode): same phases; dead links
-  found by the nightly workflow can be used as evidence via the workflow
-  run URL.
-- **Judgment calls** (e.g., "valuable for a domain"): cite the strongest
-  external reference found; if none exists, mark WARN with the documented
-  empty-search evidence rather than a hard FAIL.
