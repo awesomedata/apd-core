@@ -1,0 +1,99 @@
+# ---------------------------------------------------------------------------
+# close-prs.yml
+#
+# Automatically closes any new pull request opened by someone who is NOT a
+# maintainer, and leaves a polite comment explaining that contributions are
+# temporarily paused.
+#
+# To turn this off when contributions reopen: delete this file (or disable
+# the workflow under the repo's Actions tab).
+# ---------------------------------------------------------------------------
+
+# The name shown in the repo's "Actions" tab.
+name: Close PRs while contributions are paused
+
+on:
+  # "pull_request_target" (instead of plain "pull_request") runs in the
+  # context of YOUR repo, not the contributor's fork. That matters because
+  # PRs from forks normally get a read-only token, which can't close PRs or
+  # post comments. pull_request_target gets a token that can.
+  #
+  # SECURITY NOTE: pull_request_target is only risky if the workflow checks
+  # out and runs the PR's code. This workflow never does that. It only reads
+  # PR metadata (who opened it), so it's safe.
+  pull_request_target:
+    # Only react when a PR is first opened or reopened. Pushing new commits
+    # to an already-closed PR won't trigger it again.
+    types: [opened, reopened]
+
+# Give the built-in GITHUB_TOKEN only the permissions this job needs:
+# - pull-requests: write -> to close the PR
+# - issues: write        -> PR comments go through the Issues API on GitHub
+permissions:
+  pull-requests: write
+  issues: write
+
+jobs:
+  close-pr:
+    # A cheap, standard GitHub-hosted runner is plenty for this.
+    runs-on: ubuntu-latest
+
+    # Skip the job entirely for maintainers, so you and your co-maintainers
+    # can still open PRs. "author_association" describes the PR author's
+    # relationship to the repo:
+    #   OWNER        - owns the repo (or the org that owns it)
+    #   MEMBER       - member of the org that owns the repo
+    #   COLLABORATOR - has been given direct access to the repo
+    # Everyone else (CONTRIBUTOR, FIRST_TIME_CONTRIBUTOR, NONE, ...) gets
+    # their PR closed. Note that past contributors are also closed, which is
+    # what you want while submissions are paused.
+    if: >-
+      !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'),
+                github.event.pull_request.author_association)
+
+    steps:
+      # actions/github-script lets us call the GitHub API with a few lines of
+      # JavaScript, with no need to install anything.
+      - name: Comment on and close the PR
+        uses: actions/github-script@v7
+        with:
+          script: |
+            // Pull out the bits of the event we need.
+            // context.repo gives { owner, repo } for this repository.
+            const { owner, repo } = context.repo;
+            const prNumber = context.payload.pull_request.number;
+            const author = context.payload.pull_request.user.login;
+
+            // The message posted on the PR. Edit the wording here.
+            // Markdown works, including GitHub alert blocks.
+            const message = [
+              `Hi @${author}, thanks for your interest in Awesome Data!`,
+              ``,
+              `> [!WARNING]`,
+              `> Contributions to Awesome Data are temporarily closed.`,
+              `> Please do not submit any PRs until this notice is removed`,
+              `> from the "how to submit" page, hopefully in early 2027.`,
+              ``,
+              `This pull request has been closed automatically. Please feel`,
+              `free to resubmit once contributions reopen.`,
+            ].join('\n');
+
+            // 1. Post the comment first, so the author sees an explanation
+            //    rather than a PR that silently closed.
+            await github.rest.issues.createComment({
+              owner,
+              repo,
+              issue_number: prNumber,  // PRs share number space with issues
+              body: message,
+            });
+
+            // 2. Close the PR by setting its state to "closed".
+            await github.rest.pulls.update({
+              owner,
+              repo,
+              pull_number: prNumber,
+              state: 'closed',
+            });
+
+            // Write a line to the Actions log so you can see what happened.
+            core.info(`Closed PR #${prNumber} from @${author}`);
