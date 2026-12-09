@@ -2,7 +2,7 @@
 title: DriveClue open data (used-car reliability, NHTSA complaints by mileage and state, UK MOT failure rates)
 homepage: https://github.com/driveclue-data/open-data
 category: Transportation
-description: Four CSV datasets built from public vehicle-safety records. Used car reliability by model year (7,715 U.S. and Canadian model years with NHTSA owner complaints, recalls and crash ratings, Transport Canada recalls and EPA fuel economy); the mileage at which owners report engine, transmission and other problems, weighted for NHTSA collecting mileage far less often since 2021; NHTSA owner complaints by U.S. state, model and problem area; and 2025 UK MOT failure rates by make, model and year first used (DVSA). Each file documents its columns, method and limits. Monthly snapshots are archived on Zenodo with a DOI.
+description: Four CSV datasets built from public vehicle-safety records. Used car reliability by model year (7,296 U.S. and Canadian model years with NHTSA owner complaints, recalls and crash ratings, Transport Canada recalls and EPA fuel economy); the mileage at which owners report engine, transmission and other problems, weighted for NHTSA collecting mileage far less often since 2021; NHTSA owner complaints by U.S. state, model and problem area; and 2025 UK MOT failure rates by make, model and year first used (DVSA). Each file documents its columns, method and limits. Monthly snapshots are archived on Zenodo with a DOI.
 version: v2026.11.24
 keywords: cars,vehicles,used cars,reliability,NHTSA,recalls,owner complaints,MOT,automotive,United States,Canada,United Kingdom
 image:
