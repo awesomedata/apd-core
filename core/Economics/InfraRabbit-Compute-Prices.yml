@@ -1,0 +1,35 @@
+---
+title: InfraRabbit Compute Prices
+homepage: https://huggingface.co/datasets/InfraRabbit/compute-prices
+category: Economics
+description: Published list prices of VPS plans, GPU instance hours and LLM API tokens, read daily from each provider's own price page or API. One row per plan or model with provider, spec, price, currency, the time the price was last verified and the source URL; a price that could not be re-read is left empty, nothing is estimated. The public files hold the current prices of about 25,000 SKUs (5,529 VPS plans from 31 providers on 27 Nov 2026), every price point and a dated change log of the last 14 days, the daily index series and the ECB exchange rates used. List prices excluding VAT, not transacted prices. Each refresh replaces the previous files.
+version: 2026.11
+keywords: VPS, virtual private server, cloud computing, GPU, LLM, pricing, list prices, price index, time series, hosting
+image:
+temporal: 2026-10-19 to present (VPS)
+spatial: global
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification:
+data_quality: true
+data_dictionary: https://huggingface.co/datasets/InfraRabbit/compute-prices/blob/main/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: InfraRabbit
+    web: https://infrarabbit.com/
+organization:
+  - name: InfraRabbit
+    web: https://infrarabbit.com/
+issued_time: 2026.11
+sources:
+  - name: Hugging Face dataset repository (CSV and Parquet)
+    access_url: https://huggingface.co/datasets/InfraRabbit/compute-prices
+  - name: CSV downloads
+    access_url: https://infrarabbit.com/prices/data
+  - name: Read-only JSON API, no key
+    access_url: https://infrarabbit.com/api
+references:
+  - title: Methodology
+    reference: https://infrarabbit.com/methodology
