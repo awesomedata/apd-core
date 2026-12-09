@@ -1,12 +1,12 @@
 ---
-title: DriveClue open data (used-car reliability, NHTSA complaints by mileage and state, UK MOT failure rates)
+title: DriveClue open data (used-car reliability, NHTSA complaints by mileage and state, 2026 recalls, UK MOT failure rates)
 homepage: https://github.com/driveclue-data/open-data
 category: Transportation
-description: Four CSV datasets built from public vehicle-safety records. Used car reliability by model year (7,296 U.S. and Canadian model years with NHTSA owner complaints, recalls and crash ratings, Transport Canada recalls and EPA fuel economy); the mileage at which owners report engine, transmission and other problems, weighted for NHTSA collecting mileage far less often since 2021; NHTSA owner complaints by U.S. state, model and problem area; and 2025 UK MOT failure rates by make, model and year first used (DVSA). Each file documents its columns, method and limits. Monthly snapshots are archived on Zenodo with a DOI.
-version: v2026.11.24
+description: Five CSV datasets built from public vehicle-safety records. Used car reliability by model year (7,296 U.S. and Canadian model years with NHTSA owner complaints, recalls and crash ratings, Transport Canada recalls and EPA fuel economy); the mileage at which owners report engine, transmission and other problems, weighted for NHTSA collecting mileage far less often since 2021; NHTSA owner complaints by U.S. state, model and problem area; every NHTSA and Transport Canada recall of 2026 for the cars covered, by model; and 2025 UK MOT failure rates by make, model and year first used (DVSA). Each file documents its columns, method and limits. Monthly snapshots are archived on Zenodo with a DOI.
+version: v2026.12.08
 keywords: cars,vehicles,used cars,reliability,NHTSA,recalls,owner complaints,MOT,automotive,United States,Canada,United Kingdom
 image:
-temporal: 2003-present (model years); 2025 (MOT tests)
+temporal: 2003-present (model years); 2026 (recalls); 2025 (MOT tests)
 spatial: United States, Canada, Great Britain
 access_level: public
 copyrights:
