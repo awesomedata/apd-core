@@ -1,0 +1,31 @@
+---
+title: Open Blank World Maps (18 Printable Vector & Admin-1 Map Packs)
+homepage: https://github.com/world-geography/open-blank-world-maps
+category: GIS
+description: Open CC BY 4.0 cartographic dataset of 18 watermark-free blank political maps and zero-overlap numbered answer keys covering all 195 sovereign countries (world + 5 continents) and 12 national Admin-1 divisions (US, Canada, Mexico, Brazil, UK, Germany, France, Italy, Spain, China, Japan, India). Ships in 144 directly downloadable files (editable SVGs, 300 DPI US Letter & A4 vector PDFs, PNG previews) plus an RFC 4180 CSV catalog and JSON Schema manifest derived from Natural Earth.
+version: 1.0
+keywords: GIS, blank maps, vector maps, SVG, PDF, political boundaries, Natural Earth, Admin-1, cartography, education
+image: https://raw.githubusercontent.com/world-geography/open-blank-world-maps/main/previews/contact-sheet-world-continents.png
+temporal: 2026
+spatial: Global (195 sovereign countries + 12 national Admin-1 divisions)
+access_level: public
+copyrights: CC BY 4.0 (maps, catalog, metadata); Natural Earth (Public Domain boundary geometry)
+accrual_periodicity: irregular
+specification: https://raw.githubusercontent.com/world-geography/open-blank-world-maps/main/schema.json
+data_quality: true
+data_dictionary: https://raw.githubusercontent.com/world-geography/open-blank-world-maps/main/catalog.csv
+language: en
+license: CC BY 4.0
+publisher:
+  - name: World Geography Open Data
+    web: https://github.com/world-geography
+organization:
+  - name: World Geography Open Data
+    web: https://github.com/world-geography
+issued_time: 2026.12
+sources:
+  - name: Natural Earth
+    access_url: https://www.naturalearthdata.com/
+references:
+  - title: Open Blank World Maps Repository & Verification Suite
+    reference: https://github.com/world-geography/open-blank-world-maps
