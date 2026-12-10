@@ -1,0 +1,34 @@
+---
+title: CashbackHunter Cashback Rates
+homepage: https://github.com/cashbackhunter/cashback-rates
+category: Economics
+description: Cashback rates offered by cashback, coupon and miles sites at online stores in the United States, United Kingdom, Canada, Australia and New Zealand. For every store - the best rate, the three sites that pay the most, the number of sites compared and the median rate across sites; plus median rates by category, day-by-day changes of the best rate, a monthly cashback index and a list of closed or renamed cashback sites with sources. CSV, new version every month.
+version: 2026-12
+keywords: cashback, e-commerce, retail, affiliate marketing, consumer finance, prices, open data
+temporal: 2026-11 to present
+spatial: United States, United Kingdom, Canada, Australia, New Zealand
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://cashbackhunter.com/methodology/
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: CashbackHunter
+    web: https://cashbackhunter.com/open-data/
+organization:
+  - name: CashbackHunter
+    web: https://cashbackhunter.com/
+issued_time: 2026.12
+sources:
+  - name: GitHub repository (CSV + README)
+    access_url: https://github.com/cashbackhunter/cashback-rates
+  - name: Hugging Face dataset
+    access_url: https://huggingface.co/datasets/CashbackHunter/cashback-rates
+  - name: Kaggle dataset
+    access_url: https://www.kaggle.com/datasets/cashbackhunter/cashback-rates-by-store-and-site
+references:
+  - title: Methodology
+    reference: https://cashbackhunter.com/methodology/
