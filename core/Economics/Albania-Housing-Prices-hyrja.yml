@@ -1,0 +1,31 @@
+---
+title: Albania Housing Prices and Rents (hyrja.al monthly price index)
+homepage: https://github.com/dalsulaj1/albania-housing-prices
+category: Economics
+description: Monthly median asking prices per square metre, median asking rents, rent per square metre and estimated gross rental yields for apartments in Albanian cities (Tirana, Durres, Vlora, Saranda, Fier and others as data allows), overall and by layout (1+1, 2+1, 3+1), with the number of listings behind every figure. A median is published only when at least 5 listings are behind it. Calculated from live listings on hyrja.al, an Albanian property marketplace. These are asking prices, not transaction prices; the official quarterly series is the Bank of Albania house price index. Available as CSV, one file per month plus a combined file.
+version: 2026-12
+keywords: Albania, housing, real estate, house prices, rents, rental yield, Balkans, open data
+temporal: since 2026-10, monthly
+spatial: Albania (city level)
+access_level: public
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://github.com/dalsulaj1/albania-housing-prices/blob/main/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: hyrja.al
+    web: https://hyrja.al/en/market-report
+organization:
+  - name: hyrja.al, Albania
+    web: https://hyrja.al
+issued_time: 2026.10
+sources:
+  - name: Combined monthly CSV
+    access_url: https://raw.githubusercontent.com/dalsulaj1/albania-housing-prices/main/hyrja-albania-housing-prices-monthly.csv
+  - name: Latest month CSV
+    access_url: https://hyrja.al/en/market-report.csv
+references:
+  - title: Monthly market report and methodology
+    reference: https://hyrja.al/en/market-report
