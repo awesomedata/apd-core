@@ -1,0 +1,34 @@
+---
+title: POPS4 Filing Boards (US SEC 8-K events and company cards)
+homepage: https://www.pops4.com/boards
+category: Finance
+description: Every US SEC 8-K event sorted by item (officer changes, completed acquisitions, material agreements, cybersecurity incidents and more) and a company card for every filer built from its 10-K and 10-Q filings, each row linked to the original SEC document. JSON, CSV and a keyless MCP endpoint, refreshed each business day. No signup, CC BY 4.0. Mirrors on GitHub and Hugging Face; Zenodo DOI 10.5281/zenodo.23672509.
+version:
+keywords:
+  - sec
+  - edgar
+  - 8-k
+  - company filings
+  - fundamentals
+  - corporate events
+image:
+temporal:
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification: https://www.pops4.com/boards/openapi.json
+data_quality: false
+data_dictionary: https://github.com/HuangGoodmanAgency/filing-boards#columns
+language: en
+license: CC BY 4.0
+publisher: POPS4
+organization:
+issued_time:
+sources:
+  - name: Live JSON and CSV
+    access_url: https://www.pops4.com/boards
+  - name: GitHub (daily CSV and JSON)
+    access_url: https://github.com/HuangGoodmanAgency/filing-boards
+  - name: Hugging Face dataset
+    access_url: https://huggingface.co/datasets/jennyota/filing-boards
