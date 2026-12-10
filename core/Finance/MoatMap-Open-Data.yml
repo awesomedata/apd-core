@@ -1,0 +1,36 @@
+---
+title: MoatMap open data, stock score decile returns and monthly score lists
+homepage: https://github.com/gavintan777/moatmap-data
+category: Finance
+description: CSV files from a Quality, Value and Momentum score applied to about 25,000 listed companies in 38 markets. Each month the companies are split into ten deciles on each score, the deciles are frozen, and their forward total returns are recorded in local currency and US dollars, with losing months kept and no restatement. Also includes the 25 highest-scoring companies in each country each month since July 2026, and one row per covered company with its ticker, market, country and sector. Column definitions are in datapackage.json (Frictionless Data). Updated weekly. Research data, not investment advice.
+version: '2026-11-25'
+keywords: stock factors, quality, value, momentum, decile returns, out-of-sample, equities, global stock markets, CSV
+temporal: 2026-07 to present
+spatial: Global (38 stock markets)
+access_level: public
+copyrights: Compilation by MoatMap, licensed CC BY 4.0.
+accrual_periodicity: weekly
+specification: https://github.com/gavintan777/moatmap-data/blob/main/datapackage.json
+data_quality: false
+data_dictionary: https://github.com/gavintan777/moatmap-data/blob/main/datapackage.json
+language: en
+license: CC BY 4.0
+publisher:
+- name: MoatMap
+  web: https://github.com/gavintan777/moatmap-data
+organization:
+- name: MoatMap
+  web: https://moatmap.ai
+issued_time: '2026.11'
+sources:
+- name: Decile returns, investable universe (CSV)
+  access_url: https://raw.githubusercontent.com/gavintan777/moatmap-data/main/data/decile-tracker/deciles-investable.csv
+- name: Monthly top 25 by country (CSV)
+  access_url: https://raw.githubusercontent.com/gavintan777/moatmap-data/main/data/best-stocks/best-stocks.csv
+- name: Covered companies (CSV)
+  access_url: https://raw.githubusercontent.com/gavintan777/moatmap-data/main/data/companies/companies.csv
+references:
+- title: Zenodo archive (DOI 10.5281/zenodo.24649511)
+  reference: https://doi.org/10.5281/zenodo.24649511
+- title: Method
+  reference: https://moatmap.ai/methodology
