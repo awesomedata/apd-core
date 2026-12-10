@@ -1,0 +1,53 @@
+---
+title: EU Pay Transparency Tracker
+homepage: https://github.com/urbanodx/eu-pay-transparency-data
+category: Economics
+description: >-
+  Weekly open dataset measuring pay disclosure in new EU-27 job ads across all
+  27 member states ahead of and following national transposition of Directive
+  (EU) 2023/970 (EU Pay Transparency Directive). Built from a fixed panel of
+  2,758 employer career sites (55,971 new ads in the initial 4-week pool
+  2026-W45 to 2026-W48) using one frozen multilingual parser covering all 24
+  official EU languages. Includes weekly country series with 95% Wilson
+  confidence intervals, range shares and median range widths, before/after
+  national law cohorts (including Spain's 19 Nov 2026 decree), employer size
+  and NACE Rev. 2 sector composition, and a primary-source legal tracker for
+  all 27 member states. Direct CSV and keyless JSON downloads under CC BY 4.0.
+version: 1.0
+keywords: >-
+  eu pay transparency, pay transparency, salary data, directive 2023/970,
+  labour market, wages, Europe, EU-27, job postings, HR analytics, economics
+image: https://raw.githubusercontent.com/urbanodx/eu-pay-transparency-data/pro/charts/chart-eu-27.png
+temporal: 2026-W45 onward (weekly)
+spatial: European Union (EU-27)
+access_level: public
+copyrights: RoleFinder (jobsdato.com), CC BY 4.0
+accrual_periodicity: weekly
+specification: https://jobsdato.com/api/public/eu-pay-transparency
+data_quality: true
+data_dictionary: https://github.com/urbanodx/eu-pay-transparency-data#files-in-this-repository
+language: en
+license: CC BY 4.0
+publisher:
+  - name: RoleFinder (UrbanoDX)
+    web: https://jobsdato.com/data/eu-pay-transparency-tracker
+organization:
+  - name: UrbanoDX
+    web: https://jobsdato.com
+issued_time: 2026.12
+sources:
+  - name: GitHub dataset repository (weekly auto-updated CSVs, JSON, charts)
+    access_url: https://github.com/urbanodx/eu-pay-transparency-data
+  - name: Live JSON API (no key or login)
+    access_url: https://jobsdato.com/api/public/eu-pay-transparency
+  - name: Master tracker tables (CSV)
+    access_url: https://jobsdato.com/data/eu-pay-transparency-tracker.csv
+  - name: Weekly country time series (CSV)
+    access_url: https://jobsdato.com/data/eu-pay-transparency-tracker-weekly.csv
+  - name: Panel employer size and NACE Rev. 2 sector base (CSV)
+    access_url: https://jobsdato.com/data/eu-pay-transparency-tracker-employers.csv
+  - name: EU-27 national transposition law table (CSV)
+    access_url: https://jobsdato.com/data/eu-pay-transparency-tracker-national-laws.csv
+references:
+  - title: Interactive EU Pay Transparency Tracker and Methodology
+    reference: https://jobsdato.com/data/eu-pay-transparency-tracker
