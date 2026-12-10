@@ -1,0 +1,35 @@
+---
+title: RAOSCAFF Prediction Record
+homepage: https://doi.org/10.5281/zenodo.24599609
+category: Economics
+description: A public ledger of 360 dated economic and company forecasts across 47 countries, each locked before the outcome with the exact criterion it would be scored on, then scored against the primary source (company releases, statistics agencies, central banks). Each row carries the call, lock date, resolution date, status and the scored result with its basis note. Available as CSV and JSON and archived on Zenodo with a DOI.
+version: 2026.12
+keywords: forecasting, forecast evaluation, calibration, prediction, economics, earnings, central banks, macroeconomics, open data
+image:
+temporal: 2026-
+spatial: 47 countries
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: irregular
+specification:
+data_quality: true
+data_dictionary: https://raoscaff.com/intel/record-index.json
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: RAOSCAFF
+    web: https://raoscaff.com/
+organization:
+  - name: RAOSCAFF
+    web: https://raoscaff.com/
+issued_time: 2026.05
+sources:
+  - name: Prediction Record CSV
+    access_url: https://raoscaff.com/intel/record.csv
+  - name: Prediction Record JSON
+    access_url: https://raoscaff.com/intel/record-index.json
+references:
+  - title: The Prediction Record
+    reference: https://raoscaff.com/intel/track-record?src=bl-gh-apd
+  - title: Zenodo deposit (DOI 10.5281/zenodo.24599609)
+    reference: https://doi.org/10.5281/zenodo.24599609
