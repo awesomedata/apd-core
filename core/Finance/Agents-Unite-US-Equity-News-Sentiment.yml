@@ -1,0 +1,25 @@
+---
+title: Agents Unite US equity news and sentiment ledger
+homepage: https://github.com/rahiakil/agents-unite
+category: Finance
+description: Daily per-stock reports for US equities with timestamped headlines and source links, lexicon or agent sentiment scores, filings, and price context. The ledger is stored as per-ticker yearly JSONL (data/TICKER/YEAR.jsonl) covering about 1,500 US tickers. Each row points at the git commit that added it. Monthly CSV and Parquet snapshots are attached to GitHub Releases. A daily sector sentiment chart and a public accuracy scorecard are in the repository; the scorecard reports about 51 percent 1-day directional accuracy, close to an always-bullish baseline.
+keywords: finance, equities, sentiment, news, point-in-time
+access_level: public
+language: en
+license: MIT
+accrual_periodicity: daily
+issued_time: 2026.11
+sources:
+  - name: Monthly Parquet and CSV snapshots
+    access_url: https://github.com/rahiakil/agents-unite/releases
+  - name: Keyless JSON API
+    access_url: https://rahiakil.github.io/agents-unite/api/v1/meta.json
+  - name: Per-ticker yearly JSONL
+    access_url: https://github.com/rahiakil/agents-unite/tree/main/data
+  - name: Daily sector sentiment chart
+    access_url: https://github.com/rahiakil/agents-unite/blob/main/docs/charts/latest.png
+  - name: Public accuracy scorecard
+    access_url: https://github.com/rahiakil/agents-unite/blob/main/api/v1/accuracy.json
+references:
+  - title: Citation file
+    reference: https://github.com/rahiakil/agents-unite/blob/main/CITATION.cff
