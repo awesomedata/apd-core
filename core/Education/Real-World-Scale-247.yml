@@ -1,0 +1,31 @@
+---
+title: Real-World Metric Scale Dataset (269 Objects & 84 Equal-Area Countries)
+homepage: https://github.com/soler-yang/real-world-scale-247
+category: Education
+description: "Curated CC0 JSON/CSV dataset of 269 verified real-world metric dimensions (animals, dinosaurs, landmarks, ships, rockets, planets) sourced from NASA, USGS, Smithsonian, and Guinness records, paired with 84 Lambert azimuthal equal-area country polygons."
+version: 1.0
+keywords: real-world scale, physical dimensions, size comparison, dinosaurs, planets, equal-area countries, education
+image:
+temporal: 2026
+spatial: Global
+access_level: public
+copyrights: CC0-1.0
+accrual_periodicity: irregular
+specification:
+data_quality: false
+data_dictionary: https://github.com/soler-yang/real-world-scale-247#dataset-schema
+language: en
+license: CC0-1.0
+publisher:
+  - name: Play Size Comparison
+    web: https://playsizecomparison.com/
+organization:
+  - name: Play Size Comparison
+    web: https://playsizecomparison.com/
+issued_time: 2026.11
+sources:
+  - name: NASA, USGS, Smithsonian, and Play Size Comparison 1:1 Scale Lab
+    access_url: https://github.com/soler-yang/real-world-scale-247
+references:
+  - title:
+    reference:
