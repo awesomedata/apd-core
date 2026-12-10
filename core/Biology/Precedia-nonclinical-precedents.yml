@@ -1,0 +1,27 @@
+---
+title: "Precedia: nonclinical precedents from FDA and EMA reviews"
+homepage: https://huggingface.co/datasets/AtlasBio/atlas-nonclinical-precedents
+category: Biology
+description: CC BY 4.0 dataset of nonclinical toxicology precedent extracted from public FDA and EMA reviews of 455 approved products. Every value is a verbatim quote with its source document and page number, covering species choice, study length, skipped studies, first-in-human dose and related fields. The data can be downloaded without a login as JSON, and as CSV and JSON on Hugging Face. Updated monthly.
+version: 2026-11-06
+keywords: toxicology, nonclinical, FDA, EMA, drug development, regulatory reviews, pharmacology, open data
+access_level: public
+accrual_periodicity: monthly
+data_quality: true
+data_dictionary: https://precedia.bio/methodology
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Precedia
+    web: https://precedia.bio
+issued_time: 2026.11
+sources:
+  - name: Hugging Face dataset (CSV and JSON)
+    access_url: https://huggingface.co/datasets/AtlasBio/atlas-nonclinical-precedents
+  - name: JSON download (no login)
+    access_url: https://precedia.bio/data/atlas.json
+references:
+  - title: Sources and verification
+    reference: https://precedia.bio/methodology
+  - title: License (CC BY 4.0)
+    reference: https://creativecommons.org/licenses/by/4.0/
