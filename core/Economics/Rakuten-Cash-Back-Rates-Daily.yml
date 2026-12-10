@@ -1,0 +1,29 @@
+---
+title: Rakuten Cash Back Rates by Store, Daily Readings
+homepage: https://github.com/DPWonder/rakuten-cash-back-rates
+category: Economics
+description: A daily time series of the headline cash back rate that the shopping portal Rakuten displays for US retailers. A script opens each store's public page on rakuten.com once a morning and records the rate in the page title, so nothing is entered by hand. One row per store per day with three columns (date, store, rate). The rate is kept as shown, for example "20%", "Up to 6%" (the top category; most items earn less), a dollar amount, or "None" when no cash back was offered that day. Coverage grew over time and is documented in the README (70 stores from 2026-11-24, 170 from 2026-11-29, about 500 from 2026-12-03); a store absent on a day means its page could not be read. The series includes Black Friday and Cyber Monday 2026. Portals do not publish their past rates, so the file lets one study how often affiliate cash back rates move, by how much, and around which retail events. Limits are stated in the README - rates can change within a day and can differ between members, and highs or lows are only relative to the first reading.
+version: 2026.12.05
+keywords: cash back, affiliate marketing, shopping portal, rakuten, retail promotions, e-commerce, consumer rewards, price promotions, time series, csv
+image:
+temporal: 2026-11-24 to present
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification: https://github.com/DPWonder/rakuten-cash-back-rates#how-it-is-read
+data_quality: true
+data_dictionary: https://github.com/DPWonder/rakuten-cash-back-rates#what-a-row-means
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Worth the Fee
+    web: https://itsworththefee.com
+organization:
+issued_time: 2026.11
+sources:
+  - name: Daily readings, one row per store and date (CSV)
+    access_url: https://raw.githubusercontent.com/DPWonder/rakuten-cash-back-rates/main/rakuten-rates.csv
+references:
+  - title:
+    reference:
