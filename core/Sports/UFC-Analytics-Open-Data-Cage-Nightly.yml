@@ -1,0 +1,35 @@
+---
+title: UFC Analytics Open Data (Cage Nightly)
+homepage: https://github.com/nightlydata-official/ufc-analytics-open-data
+category: Sports
+description: "Weekly UFC analytics derived by Cage Nightly from public fight results: per-minute career rates for active fighters, Elo-style ratings by division, division trends since 2005, judge and referee tendencies, age curves, venue and era oddities, and the fight model's logged pre-fight predictions with backtest and calibration. 40 CSV tables with a datapackage.json data dictionary. Ratings and predictions are model outputs, not official statistics."
+version:
+keywords: UFC, MMA, mixed martial arts, combat sports, Elo, judges, sports analytics
+image:
+temporal: 2005-
+spatial: Worldwide
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification: https://github.com/nightlydata-official/ufc-analytics-open-data#tables
+data_quality: true
+data_dictionary: https://github.com/nightlydata-official/ufc-analytics-open-data/blob/main/datapackage.json
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Cage Nightly
+    web: https://cagenightly.com
+organization:
+issued_time: 2026.11
+sources:
+  - name: GitHub repository (CSV, weekly)
+    access_url: https://github.com/nightlydata-official/ufc-analytics-open-data
+  - name: Zenodo, monthly DOI-versioned archive
+    access_url: https://doi.org/10.5281/zenodo.24786143
+  - name: Hugging Face mirror
+    access_url: https://huggingface.co/datasets/nightlydata/ufc-analytics-open-data
+  - name: Kaggle mirror
+    access_url: https://www.kaggle.com/datasets/nightlydata/ufc-analytics-open-data
+references:
+  - title: Methods and license
+    reference: https://cagenightly.com/data-license
