@@ -1,0 +1,37 @@
+---
+title: Buffio record of scientific discoveries made by AI systems
+homepage: https://doi.org/10.5281/zenodo.24802897
+category: InterDisciplinary
+description: The 4 December 2026 release contains 140 sourced entries recording scientific discoveries in which an AI system was the researcher. Each entry lists the field, the AI system, the institution, the dates and the primary source. JSON and CSV downloads, no login. License CC BY 4.0.
+version: "2026-12-04"
+keywords: scientific discoveries, AI-made discoveries, biology, chemistry, mathematics, physics, medicine, climate, astronomy, computing
+image:
+temporal:
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality:
+data_dictionary:
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Buffio
+    web: https://buffio.com
+organization:
+issued_time: 2026.12
+sources:
+  - name: Buffio data page
+    access_url: https://buffio.com/data
+  - name: CSV download
+    access_url: https://buffio.com/data/discoveries.csv
+  - name: JSON download
+    access_url: https://buffio.com/data/discoveries.json
+  - name: Hugging Face dataset
+    access_url: https://huggingface.co/datasets/2XP/buffio-discoveries
+references:
+  - title: Zenodo concept DOI (latest version)
+    reference: https://doi.org/10.5281/zenodo.24802897
+  - title: Zenodo version DOI (2026-12-04)
+    reference: https://doi.org/10.5281/zenodo.24848440
