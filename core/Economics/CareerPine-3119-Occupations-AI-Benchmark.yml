@@ -1,0 +1,35 @@
+---
+title: CareerPine 3,119 Occupations AI Exposure & Labor Benchmark
+homepage: https://github.com/wizgenerator/careerpine-3119-occupations-benchmark
+category: Economics
+description: An open CC BY 4.0 benchmark dataset covering 3,119 standardized occupations with AI automation exposure scores, 2025-2035 employment growth outlook, median wage tiers, and education requirements synthesized from O*NET, BLS, OECD, Eurostat, and ILOSTAT public labor data. Includes CSV data, full data dictionary, CITATION.cff, and zero-dependency Python analysis scripts.
+version: 1.1
+keywords: artificial intelligence, labor economics, automation, occupational risk, workforce, future of work, O*NET, BLS, career assessment
+image:
+temporal: 2025-2035
+spatial: Global, US, UK, EU
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: quarterly
+specification:
+data_quality: true
+data_dictionary: https://github.com/wizgenerator/careerpine-3119-occupations-benchmark/blob/main/DATA_DICTIONARY.md
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: CareerPine
+    web: https://careerpine.com/
+organization:
+  - name: CareerPine
+    web: https://careerpine.com/
+issued_time: 2026.12
+sources:
+  - name: CareerPine 3,119 Occupations Benchmark (GitHub CSV)
+    access_url: https://github.com/wizgenerator/careerpine-3119-occupations-benchmark
+  - name: CareerPine 3,119 Occupations Benchmark (Zenodo DOI)
+    access_url: https://zenodo.org/records/24862943
+  - name: CareerPine Global Occupational AI Benchmark (Hugging Face)
+    access_url: https://huggingface.co/datasets/careerpine/global-occupational-ai-benchmark
+references:
+  - title: CareerPine Methodology & Labor Data Sources
+    reference: https://careerpine.com/methodology
