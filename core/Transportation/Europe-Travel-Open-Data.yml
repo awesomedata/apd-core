@@ -1,0 +1,39 @@
+---
+title: Europe Travel Open Data (Airport Transit, Cabin Baggage & Weekend Budgets)
+homepage: https://github.com/Giovanui323/europe-travel-open-data
+category: Transportation
+description: CC BY 4.0 CSV and JSON datasets compiling public transit airport-to-city connections across 58 European cities (fares, transit modes, travel times, IATA codes), cabin baggage dimensions and weights across 7 European airlines, a 25-city European weekend budget index, and 10 secondary low-cost airport transfer comparisons (December 2026 verified snapshot).
+version: 2026.12
+keywords: Europe, Airports, Public Transit, Airlines, Cabin Baggage, Travel, Transportation
+image:
+temporal: 2026-2027
+spatial: Europe
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: periodic snapshot updates
+specification: https://github.com/Giovanui323/europe-travel-open-data/blob/main/README.md
+data_quality: https://github.com/Giovanui323/europe-travel-open-data/blob/main/README.md
+data_dictionary: https://github.com/Giovanui323/europe-travel-open-data/blob/main/README.md
+language: it, en
+license: CC BY 4.0
+publisher:
+  - name: Modalità Aereo
+    web: https://modalitaereo.it
+organization:
+  - name: Modalità Aereo
+    web: https://modalitaereo.it
+issued_time: 2026.12
+sources:
+  - name: aeroporti-europa-58-scali.csv (Airport to city center transit, 58 EU cities)
+    access_url: https://raw.githubusercontent.com/Giovanui323/europe-travel-open-data/main/data/aeroporti-europa-58-scali.csv
+  - name: aeroporti-europa-58-scali.json (Airport to city center transit, JSON)
+    access_url: https://raw.githubusercontent.com/Giovanui323/europe-travel-open-data/main/data/aeroporti-europa-58-scali.json
+  - name: bagaglio-a-mano-lowcost-2026-2027.csv (Carry-on dimensions & weights, 7 EU carriers)
+    access_url: https://raw.githubusercontent.com/Giovanui323/europe-travel-open-data/main/data/bagaglio-a-mano-lowcost-2026-2027.csv
+  - name: indice-weekend-europa-2026-2027.csv (25-city European weekend budget index)
+    access_url: https://raw.githubusercontent.com/Giovanui323/europe-travel-open-data/main/data/indice-weekend-europa-2026-2027.csv
+  - name: aeroporti-low-cost-secondari-2026-2027.csv (10 secondary low-cost airport comparisons)
+    access_url: https://raw.githubusercontent.com/Giovanui323/europe-travel-open-data/main/data/aeroporti-low-cost-secondari-2026-2027.csv
+references:
+  - title: Europe Travel Open Data Repository & Schemas
+    reference: https://github.com/Giovanui323/europe-travel-open-data
