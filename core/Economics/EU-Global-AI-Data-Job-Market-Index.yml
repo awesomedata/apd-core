@@ -1,0 +1,35 @@
+---
+title: EU & Global AI/Data Job Market Index
+homepage: https://github.com/antoninkucera/eu-data-ai-job-market-index
+category: Economics
+description: Aggregated summary dataset tracking enterprise demand across 21 canonical AI, ML, Data Science, BI, and Data Engineering roles, cloud platforms, and 30+ countries (including EU TOP 25 enterprise employers, US, UK, CH, CA). Includes role demand shares, seniority ratios, remote shares, and technology penetration percentages compiled from corporate ATS portals. Available as CSV.
+version: 1.0
+keywords: labor market, artificial intelligence, data engineering, job market, employment, remote work, tech stack, europe
+image:
+temporal: 2026-11
+spatial: Global, Europe, North America
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://github.com/antoninkucera/eu-data-ai-job-market-index/blob/main/README.md
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Antonin Kucera
+    web: https://github.com/antoninkucera/eu-data-ai-job-market-index
+organization:
+  - name: Vector87
+    web: https://vector87.com/
+issued_time: 2026.12
+sources:
+  - name: Canonical Roles Demand Summary (CSV)
+    access_url: https://raw.githubusercontent.com/antoninkucera/eu-data-ai-job-market-index/main/data/roles_demand_summary.csv
+  - name: Tech Stack Penetration (CSV)
+    access_url: https://raw.githubusercontent.com/antoninkucera/eu-data-ai-job-market-index/main/data/tech_stack_penetration.csv
+  - name: Country Job Counts (CSV)
+    access_url: https://raw.githubusercontent.com/antoninkucera/eu-data-ai-job-market-index/main/data/country_job_counts.csv
+references:
+  - title: Dataset Repository and Methodology
+    reference: https://github.com/antoninkucera/eu-data-ai-job-market-index
