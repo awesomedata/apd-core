@@ -1,0 +1,38 @@
+---
+title: TradingLookup Open Financial Datasets (Retail CFD Loss Rates, Prop Firms, CFTC COT & Market Calendars)
+homepage: https://tradinglookup.com/data/
+category: Finance
+description: Primary-source, dated financial datasets covering regulator-mandated retail CFD account loss rates (2018-2026), prop firm pricing and rule ledgers across 150+ firms, CFTC COT small-trader positioning since 2006, global exchange holiday calendars, and central bank schedules. Direct CSV and JSON downloads, no signup, CC BY 4.0. Mirrors on GitHub, Zenodo, Hugging Face, and Kaggle.
+version: "2026.12.0"
+keywords:
+  - finance
+  - trading
+  - cfd loss rates
+  - prop firms
+  - cftc cot
+  - market holidays
+  - economic calendar
+  - open data
+image:
+temporal: 2006 to present
+spatial: global
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification:
+data_quality: false
+data_dictionary: https://tradinglookup.github.io/codebook.html
+language: en
+license: CC BY 4.0
+publisher: TradingLookup
+organization: TradingLookup
+issued_time: "2026-10-14"
+sources:
+  - name: TradingLookup Open Data Catalog (CSV, JSON, Frictionless Data Packages)
+    access_url: https://tradinglookup.com/data/
+  - name: GitHub Data Mirror (v2026.12.0)
+    access_url: https://github.com/tradinglookup/data
+  - name: Hugging Face Datasets
+    access_url: https://huggingface.co/TradingLookup
+  - name: Kaggle Datasets
+    access_url: https://www.kaggle.com/tradinglookup
