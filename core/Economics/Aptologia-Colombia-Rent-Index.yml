@@ -1,0 +1,31 @@
+---
+title: Aptología Colombia Rent Index
+homepage: https://huggingface.co/datasets/aptologia/indice-aptologia-de-arriendo-colombia-2026-11
+category: Economics
+description: Monthly and weekly median asking rent and rent per square metre (COP) for Colombia, each city and neighborhood, built from deduplicated listings of Colombian real-estate portals collected daily (Oct-Nov 2026). Includes a constant-mix index per m2 and the number of listings behind every row. Asking prices, not closing prices. CSV files with downloadable data, no login required.
+version: 1.0
+keywords: housing, rent, real estate, Colombia, Latin America, price index, affordability
+image:
+temporal: 2026-10/2026-11
+spatial: Colombia
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://huggingface.co/datasets/aptologia/indice-aptologia-de-arriendo-colombia-2026-11
+language: es
+license: CC BY 4.0
+publisher:
+  - name: Aptología
+    web: https://www.aptologia.com
+organization:
+  - name: Aptología
+    web: https://www.aptologia.com
+issued_time: 2026.11
+sources:
+  - name: Aptología Colombia Rent Index (Hugging Face, CSV)
+    access_url: https://huggingface.co/datasets/aptologia/indice-aptologia-de-arriendo-colombia-2026-11
+references:
+  - title: Methodology
+    reference: https://www.aptologia.com/datos/metodologia
