@@ -1,0 +1,31 @@
+---
+title: AEMET OpenData - Spain's Official Meteorological API
+homepage: https://opendata.aemet.es/centrodedescargas/inicio
+category: Climate+Weather
+description: Official, documented REST API from Agencia Estatal de Meteorologia (AEMET), Spain's national meteorological agency. Provides current observations from every active weather station, the full station catalog, and historical daily climatology. Free to use with a registered API key.
+version: 1.0
+keywords: Spain, weather, climate, meteorology, AEMET, station observations, climatology
+image:
+temporal:
+spatial: Spain (all active weather stations)
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification:
+data_quality: false
+data_dictionary:
+language: es, en
+license:
+publisher:
+  - name: Agencia Estatal de Meteorologia (AEMET)
+    web: https://www.aemet.es
+organization:
+  - name: Government of Spain
+    web: https://www.aemet.es
+issued_time:
+sources:
+  - name: AEMET OpenData
+    access_url: https://opendata.aemet.es/centrodedescargas/inicio
+references:
+  - title:
+    reference:
