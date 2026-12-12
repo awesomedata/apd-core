@@ -1,0 +1,13 @@
+---
+title: Dexpion New DEX Token Outcomes
+homepage: https://huggingface.co/datasets/Dexpion/dexpion-new-token-outcomes
+category: Finance
+description: Weekly CSV of measured 4h / 24h / 72h price and liquidity outcomes of new DEX tokens on Solana, BSC, Base and ETH, without token names or addresses (CC BY 4.0). Each row is one measurement of a token with at least 5,000 USD liquidity, with its outcome 4, 24 and 72 hours later. Updated weekly since November 2026.
+keywords: cryptocurrency, DEX, DeFi, memecoins, rug pull, Solana, BSC, Base, Ethereum, time series
+access_level: public
+language: en
+license: CC BY 4.0
+accrual_periodicity: weekly
+publisher:
+  - name: Dexpion
+    web: https://dexpion.com
