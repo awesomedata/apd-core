@@ -1,0 +1,41 @@
+---
+title: PlainError Error Codes Dataset
+homepage: https://github.com/bayardo-ship-it/error-codes
+category: Software
+description: Open dataset of the error guides published on PlainError (plainerror.com), one row per published, search-indexable guide (58 rows as of 2026-12-07; 41 Windows/PC, 13 coding, 4 PC games). Covers Windows blue-screen (BSOD) stop codes with their official hex bug-check numbers, Windows Update error codes, Windows Event Viewer event IDs with event source and log, other Windows/PC errors, PC game errors and coding errors (npm, Node.js, pip, Python, PostgreSQL, git, browser fetch, TLS). Columns - code, code type, error name, category, short plain-English meaning, likely causes with a likelihood label, first safe fix, event source, event log, link to the full guide and the date the guide was last checked. Three subset files mirror the site's blue-screen, Windows Update and Event ID code tables. Exported from the site's content database by a script in the PlainError repository; thin pages marked noindex, merged duplicates and unverified drafts are excluded, and no user-submitted text is included. CSV and JSON.
+version: 2026.12.07
+keywords: error codes, windows, blue screen, bsod, stop codes, windows update, event viewer, event ids, troubleshooting, npm, node.js, csv, json, open data
+image:
+temporal: 2026-10 to present
+spatial: global
+access_level: public
+copyrights:
+accrual_periodicity: irregular (updated as guides are added or expanded)
+specification: https://github.com/bayardo-ship-it/error-codes#schema
+data_quality: true
+data_dictionary: https://github.com/bayardo-ship-it/error-codes#schema
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: PlainError
+    web: https://plainerror.com
+organization:
+issued_time: 2026.12
+sources:
+  - name: All error guides (CSV)
+    access_url: https://raw.githubusercontent.com/bayardo-ship-it/error-codes/main/data/error-codes.csv
+  - name: All error guides (JSON)
+    access_url: https://raw.githubusercontent.com/bayardo-ship-it/error-codes/main/data/error-codes.json
+  - name: Windows blue-screen stop codes (CSV)
+    access_url: https://raw.githubusercontent.com/bayardo-ship-it/error-codes/main/data/windows-blue-screen-stop-codes.csv
+  - name: Windows Update error codes (CSV)
+    access_url: https://raw.githubusercontent.com/bayardo-ship-it/error-codes/main/data/windows-update-error-codes.csv
+  - name: Windows Event IDs (CSV)
+    access_url: https://raw.githubusercontent.com/bayardo-ship-it/error-codes/main/data/windows-event-ids.csv
+references:
+  - title: Dataset README (schema, inclusion rule, license)
+    reference: https://github.com/bayardo-ship-it/error-codes#readme
+  - title: PlainError blue-screen stop codes table
+    reference: https://plainerror.com/blue-screen-stop-codes
+  - title: PlainError Windows Event IDs table
+    reference: https://plainerror.com/windows-event-ids
