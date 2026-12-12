@@ -1,0 +1,24 @@
+---
+title: Men's World Cup match scorelines, 2010–2026
+homepage: https://github.com/JacobiusMakes/parlayapi-notebooks/tree/main/labs/world-cup-scorelines
+category: Sports
+description: >-
+  Match results for all 360 games across five men's World Cups. Separate
+  columns record the score after regulation, the score after extra time when
+  played, and shoot-out goals. Each match retains its tournament and row
+  number in the source OpenFootball JSON. The CSV and SQLite editions
+  include group and knockout matches.
+keywords: football, soccer, FIFA World Cup, match results, penalty shoot-outs
+temporal: 2010, 2014, 2018, 2022, 2026
+access_level: public
+language: en
+license: CC0 1.0 (OpenFootball match records), MIT (rebuild code)
+data_dictionary: https://github.com/JacobiusMakes/parlayapi-notebooks/blob/main/labs/world-cup-scorelines/datapackage.json
+sources:
+  - name: Match table (CSV)
+    access_url: https://github.com/JacobiusMakes/parlayapi-notebooks/releases/download/world-cup-scorelines-v1/matches.csv
+  - name: Matches and source file digests (SQLite)
+    access_url: https://github.com/JacobiusMakes/parlayapi-notebooks/releases/download/world-cup-scorelines-v1/worldcup.db
+references:
+  - title: Original OpenFootball tournament records
+    reference: https://github.com/openfootball/worldcup.json/tree/516d3825c3bd23fdc298c4014e84bde78f2d4965
