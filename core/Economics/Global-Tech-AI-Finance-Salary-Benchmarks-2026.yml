@@ -1,0 +1,35 @@
+---
+title: Global Tech, AI & Finance Stated-Salary Benchmarks (2026)
+homepage: https://github.com/tivrin/global-salary-benchmarks-2026
+category: Economics
+description: Open weekly-refreshed labor-market compensation dataset capturing employer-stated annual salary medians and 25th-75th percentile bands across Software Engineering, AI/ML, Data Science, DevOps, Product Management, Finance, Audit, Accounting, and Management Consulting. Includes national market cohorts, major city hubs, and experience-band pay progression (fresher, 1-3, 3-7, and 7+ years). Capped at 3 postings per employer per cohort to prevent single-company skew; contains strictly aggregated statistics with zero PII. Available as direct-download CSV and JSON under CC-BY-4.0.
+version: 1.0
+keywords: salaries, compensation, labor economics, tech salaries, ai salaries, finance salaries, benchmarks, workforce, 2026
+image:
+temporal: 2026
+spatial: Global
+access_level: public
+copyrights: CC-BY-4.0
+accrual_periodicity: weekly
+specification:
+data_quality: true
+data_dictionary: https://github.com/tivrin/global-salary-benchmarks-2026/blob/main/DATASET_CARD.md
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Tivrin
+    web: https://tivrin.com
+organization:
+  - name: Tivrin
+    web: https://tivrin.com
+issued_time: 2026.12
+sources:
+  - name: Role x Market & City Stated-Salary Benchmarks (CSV)
+    access_url: https://raw.githubusercontent.com/tivrin/global-salary-benchmarks-2026/main/data/global_salary_benchmarks_2026.csv
+  - name: Role x Market & City Stated-Salary Benchmarks (JSON)
+    access_url: https://raw.githubusercontent.com/tivrin/global-salary-benchmarks-2026/main/data/global_salary_benchmarks_2026.json
+  - name: Experience-Band Stated-Salary Progression (CSV)
+    access_url: https://raw.githubusercontent.com/tivrin/global-salary-benchmarks-2026/main/data/experience_band_salaries_2026.csv
+references:
+  - title: Dataset Card & Methodology
+    reference: https://github.com/tivrin/global-salary-benchmarks-2026/blob/main/DATASET_CARD.md
