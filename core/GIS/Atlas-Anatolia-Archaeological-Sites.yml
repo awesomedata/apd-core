@@ -1,0 +1,33 @@
+---
+title: Atlas Anatolia Archaeological Sites
+homepage: https://atlasanatolia.com/open-data
+category: GIS
+description: Machine-readable dataset of 312 excavated ancient and prehistoric archaeological sites worldwide (10500 BCE to 1550 CE) with WGS84 coordinates, Pleiades Gazetteer identifiers, ISO country codes, UNESCO World Heritage flags, era and civilization taxonomies, and evidence/bibliography counts. Direct zero-login RFC 7946 GeoJSON and UTF-8 CSV exports licensed under CC BY-SA 4.0, supporting optional ?country=ISO2 and ?unesco=1 API filtering.
+version: "2026.12"
+keywords: archaeology, ancient sites, historical gis, geojson, csv, pleiades, gazetteer, unesco, cultural heritage
+image:
+temporal: 10500 BCE to 1550 CE
+spatial: worldwide
+access_level: public
+copyrights: CC BY-SA 4.0
+accrual_periodicity: irregular
+specification: RFC 7946 GeoJSON / RFC 4180 CSV
+data_quality: false
+data_dictionary: https://atlasanatolia.com/open-data
+language: en
+license: CC BY-SA 4.0
+publisher:
+  - name: Atlas Anatolia
+    web: https://atlasanatolia.com
+organization:
+  - name: Atlas Anatolia
+    web: https://atlasanatolia.com
+issued_time: "2026.12"
+sources:
+  - name: Direct RFC 7946 GeoJSON download (312 sites)
+    access_url: https://atlasanatolia.com/api/open-data/sites?format=geojson
+  - name: Direct UTF-8 CSV download (312 sites)
+    access_url: https://atlasanatolia.com/api/open-data/sites?format=csv
+references:
+  - title: Open Data Portal and Citation Guide
+    reference: https://atlasanatolia.com/open-data
