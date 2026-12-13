@@ -1,0 +1,33 @@
+---
+title: UK Bakery Chains with Two or More Shops (2026)
+homepage: https://github.com/marql-one/uk-bakery-chains-2026
+category: Economics
+description: Count of every bakery chain in the United Kingdom with two or more shops as of 3 December 2026 (585 chains, 6,944 shops). Each chain's shop count was checked by hand against the brand's own shop list and the Food Standards Agency food hygiene register. Three CSV files - one row per chain with five or more shops (shops, type, main region, confidence, FSA premises matched, source URL); chains and shops by size band; chains and shops per 100,000 people by UK nation and English region.
+version: 1.0
+keywords: bakery, retail, chain stores, high street, United Kingdom, food hygiene register
+image:
+temporal: 2026-12-03
+spatial: United Kingdom
+access_level: public
+copyrights: Contains public sector information licensed under the Open Government Licence v3.0
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary: https://github.com/marql-one/uk-bakery-chains-2026#files
+language: en
+license: CC BY 4.0
+publisher:
+- name: marql
+  web: https://marql.one
+organization:
+- name: marql
+  web: https://marql.one
+issued_time: 2026.12
+sources:
+- name: Food Standards Agency, Food Hygiene Rating Scheme open data
+  access_url: https://ratings.food.gov.uk/open-data
+- name: ONS mid-2025 population estimates (Nomis)
+  access_url: https://www.nomisweb.co.uk/
+references:
+- title: Archived version with DOI (Zenodo)
+  reference: https://doi.org/10.5281/zenodo.24858288
