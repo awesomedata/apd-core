@@ -1,0 +1,33 @@
+---
+title: US State LLC and C-Corp Filing and Annual Fees (All 50 States + DC)
+homepage: https://github.com/founden-bot/us-state-llc-fees
+category: Government
+description: Official US state filing fees, annual or biennial report fees, and mandatory minimum franchise or entity taxes for LLCs and C-corporations across all 50 US states and the District of Columbia. Every figure is extracted directly from each state's Secretary of State, Division of Corporations, or tax department page with verbatim quotes, source URLs, and verification dates. Unconfirmed fees are stored as null rather than estimated. Distributed as CSV and JSON under CC BY 4.0, no login required.
+version: 1.0
+keywords: government fees, US states, LLC, C-corporation, business formation, secretary of state, franchise tax, annual report, public finance
+image:
+temporal: 2026-11-30
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://github.com/founden-bot/us-state-llc-fees#files
+language: en
+license: CC BY 4.0
+publisher:
+  - name: LLCformation.cc
+    web: https://llcformation.cc/
+organization:
+  - name: LLCformation.cc
+    web: https://llcformation.cc/
+issued_time: 2026.12
+sources:
+  - name: State fees CSV (GitHub)
+    access_url: https://raw.githubusercontent.com/founden-bot/us-state-llc-fees/main/state-fees.csv
+  - name: State fees JSON with verbatim official quotes (GitHub)
+    access_url: https://raw.githubusercontent.com/founden-bot/us-state-llc-fees/main/state-fees.json
+references:
+  - title: Browsable state-by-state fee breakdown and methodology
+    reference: https://llcformation.cc/states
