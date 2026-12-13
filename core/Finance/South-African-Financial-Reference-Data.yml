@@ -1,0 +1,35 @@
+---
+title: South African Financial, Tax and Market Reference Data
+homepage: https://github.com/tradeanswers/south-africa-financial-data
+category: Finance
+description: 74 datasets and 242 tables on South African tax, interest rates, inflation, GDP, the rand, the JSE, payments and financial regulation, compiled from official sources such as SARS, the South African Reserve Bank, the FSCA, National Treasury, Statistics South Africa and the JSE. Every table names its source page and the date its figures were last checked. CSV and JSON, rebuilt nightly, archived on Zenodo with a DOI.
+version: 1.1
+keywords: south africa, sars, tax tables, reserve bank, repo rate, inflation, cpi, gdp, rand, jse, fsca, exchange control
+image:
+temporal: 2000 to present
+spatial: South Africa
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification: Frictionless Data Package (datapackage.json)
+data_quality: true
+data_dictionary: https://github.com/tradeanswers/south-africa-financial-data/blob/main/CATALOG.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: TradeAnswers
+    web: https://www.tradeanswers.co.za
+organization:
+  - name: TradeAnswers
+    web: https://www.tradeanswers.co.za
+issued_time: 2026.11
+sources:
+  - name: GitHub repository (CSV and JSON)
+    access_url: https://github.com/tradeanswers/south-africa-financial-data
+  - name: Zenodo archive (DOI 10.5281/zenodo.24361561)
+    access_url: https://doi.org/10.5281/zenodo.24361561
+  - name: Open Data API index
+    access_url: https://www.tradeanswers.co.za/api/v1/index.json
+references:
+  - title: Catalogue of all tables
+    reference: https://github.com/tradeanswers/south-africa-financial-data/blob/main/CATALOG.md
