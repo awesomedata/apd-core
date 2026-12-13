@@ -1,0 +1,39 @@
+---
+title: U.S. Window Replacement and Installation Labor Costs by State and Metro Area (2026)
+homepage: https://doi.org/10.5281/zenodo.24686275
+category: Economics
+description: Estimated installed cost to replace windows in every U.S. state, the District of Columbia and the 50 largest metropolitan areas, plus the labor cost to install one replacement window in all 51 states and 384 BLS metro areas. Per window and for 10 windows, independent installer and full-service company, with median glazier wage, billed labor rate, labor per window for insert and full-frame installs, ENERGY STAR climate zone, annual energy savings and payback years. Labor is built from BLS OEWS May 2025 wages (SOC 47-2121 Glaziers); installed prices come from a published pricing model for a standard mid-range vinyl double-hung window. Budgeting estimates, not quotes. Four CSVs with a column guide.
+version: 2026-11-30
+keywords: United States, housing, home improvement, windows, construction labor, labor costs, BLS OEWS, energy efficiency, metro areas, states, open data
+image:
+temporal: 2026
+spatial: United States (50 states, District of Columbia, 384 metropolitan areas)
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: annual
+specification:
+data_quality: true
+data_dictionary: https://github.com/ziratechnologies/window-installation-labor-costs#columns
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: WindowTally
+    web: https://windowtally.com/
+organization:
+  - name: WindowTally
+    web: https://windowtally.com/
+issued_time: 2026.11
+sources:
+  - name: Zenodo deposit (4 CSVs and 2 charts, DOI 10.5281/zenodo.24686275)
+    access_url: https://doi.org/10.5281/zenodo.24686275
+  - name: GitHub
+    access_url: https://github.com/ziratechnologies/window-installation-labor-costs
+  - name: Hugging Face
+    access_url: https://huggingface.co/datasets/Window-Tally/us-window-replacement-costs-2026
+  - name: Kaggle
+    access_url: https://www.kaggle.com/datasets/windowtally/u-s-window-installation-labor-cost-by-state-2026
+references:
+  - title: Ranking, method and interactive tables by state
+    reference: https://windowtally.com/window-replacement-cost-by-state/
+  - title: 50 largest metro areas ranked
+    reference: https://windowtally.com/window-replacement-cost-by-metro/
