@@ -1,0 +1,34 @@
+---
+title: Invoice Requirements (VAT/GST) by Country
+homepage: https://github.com/IntajShop/invoice-requirements-dataset
+category: Government
+description: Invoice requirements for 19 countries plus a generic EU entry, in JSON and CSV. For each country it gives the currency, the label of the seller tax ID (for example TRN, ABN, USt-IdNr., T-number), the default and other VAT/GST rates, and whether a national e-invoicing mandate applies, with a short note on it. Every value cites its source URL, the kind of source (official or secondary) and the date it was checked. Countries are AE, AU, BE, BR, CA, DE, EG, ES, FR, GB, IT, JO, JP, KR, MA, NL, PL, PT, US. Not tax or legal advice; verify each value with the cited source.
+version: 1.4.0
+keywords: invoice, vat, gst, sales tax, e-invoicing, tax id, tax rates
+temporal: 2026
+spatial: 19 countries + EU
+access_level: public
+copyrights: Intaj
+accrual_periodicity: irregular (CHANGELOG lists each release)
+specification: JSON (presets.json) and CSV (invoice-requirements.csv)
+data_quality: false
+data_dictionary: https://github.com/IntajShop/invoice-requirements-dataset#readme
+language: en
+license: CC BY 4.0
+publisher:
+- name: Intaj
+  web: https://intaj.shop
+organization:
+- name: Intaj
+  web: https://intaj.shop
+issued_time: 2026-11-21
+sources:
+- name: GitHub
+  access_url: https://github.com/IntajShop/invoice-requirements-dataset
+- name: Hugging Face Datasets
+  access_url: https://huggingface.co/datasets/intajstudio/invoice-requirements
+- name: Zenodo (DOI)
+  access_url: https://doi.org/10.5281/zenodo.24657281
+references:
+- title: Zenodo record (concept DOI, all versions)
+  reference: https://doi.org/10.5281/zenodo.24657281
