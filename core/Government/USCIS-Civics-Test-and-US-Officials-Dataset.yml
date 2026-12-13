@@ -1,0 +1,49 @@
+---
+title: USCIS Naturalization Civics Test (2025 & 2008), Live U.S. Officials & ZIP-to-District Dataset
+homepage: https://github.com/ByKite/uscis-civics-test-dataset
+category: Government
+description: >
+  Schema-validated CC0-1.0 open dataset combining the 2025 (128-question, Form M-1778)
+  and 2008 (100-question, rev. 08/21) USCIS naturalization civics tests, live U.S.
+  federal/state/D.C./territorial/119th Congress officeholders, 33,791 U.S. Census
+  2020 ZCTA5-to-congressional-district mappings (with split-district ordering and
+  sub-1% GIS boundary sliver filtering), official Reading and Writing vocabulary lists,
+  50 vocabulary-verified practice sentences, and 40 plain-English N-400 legal terms.
+  Distributed in JSON, RFC 4180 CSV, and JSONL with JSON Schemas, Frictionless
+  datapackage manifests, SHA-256 checksums, and weekly automated sync.
+version: 2026.12.1
+keywords: uscis, citizenship test, civics test, naturalization, n-400, us congress, zcta5, congressional districts, us officials, United States, public domain, open data
+image:
+temporal: 2025-2026
+spatial: United States
+access_level: public
+copyrights: Public Domain (17 U.S.C. 105) / CC0-1.0
+accrual_periodicity: weekly
+specification: https://github.com/ByKite/uscis-civics-test-dataset/blob/main/SOURCES.md
+data_quality: true
+data_dictionary: https://github.com/ByKite/uscis-civics-test-dataset/blob/main/datapackage.json
+language: en
+license: CC0-1.0
+publisher:
+  - name: CivicsTutor Open Data Maintainers
+    web: https://github.com/ByKite/uscis-civics-test-dataset
+organization:
+  - name: CivicsTutor Open Data Maintainers
+    web: https://civicstutor.com
+issued_time: 2026.12
+sources:
+  - name: GitHub Open Dataset Repository
+    access_url: https://github.com/ByKite/uscis-civics-test-dataset
+  - name: USCIS Form M-1778 (2025 Civics Test)
+    access_url: https://www.uscis.gov/citizenship
+  - name: U.S. Census Bureau 2020 ZCTA5 to 119th Congressional District Relationship File
+    access_url: https://www2.census.gov/geo/docs/maps-data/data/rel2020/cd-sld/tab20_cd11920_zcta520_natl.txt
+references:
+  - title: 2025 Civics Test 128 Questions CSV
+    reference: https://raw.githubusercontent.com/ByKite/uscis-civics-test-dataset/main/data/csv/uscis-2025-128.csv
+  - title: 2008 Civics Test 100 Questions CSV
+    reference: https://raw.githubusercontent.com/ByKite/uscis-civics-test-dataset/main/data/csv/uscis-2008-100.csv
+  - title: Live U.S. Officials JSON
+    reference: https://raw.githubusercontent.com/ByKite/uscis-civics-test-dataset/main/data/json/us-officials.json
+  - title: 33,791 ZCTA5-to-District CSV
+    reference: https://raw.githubusercontent.com/ByKite/uscis-civics-test-dataset/main/data/csv/us-zip-districts.csv
