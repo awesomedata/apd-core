@@ -1,0 +1,14 @@
+---
+title: WorldRelat International Relations Dataset
+homepage: https://doi.org/10.5281/zenodo.24571444
+category: SocialSciences
+description: Algorithmically derived bilateral relationship scores (0 to 10) for about 4,500 country pairs, with monthly values since January 2022 and a country influence ranking. Scores combine the current-relations sections of Wikipedia bilateral-relations articles with structural indicators (alliances, trade, territorial disputes, sanctions). CSV files with ISO 3166-1 alpha-3 codes; methodology documented in the record.
+version: 2026-11
+keywords: international relations, geopolitics, diplomacy, bilateral relations, countries
+temporal: 2022-01/2026-11
+spatial: World
+access_level: public
+accrual_periodicity: monthly
+language: en
+license: CC BY 4.0
+issued_time: 2026.11
