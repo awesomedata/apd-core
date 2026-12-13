@@ -1,0 +1,44 @@
+---
+title: U.S. Real Estate Cost Segregation Benchmarks (45 Property Types, 51 States, 900 ROI Scenarios)
+homepage: https://freecostseg.com/resources/cost-segregation-benchmarks/
+category: Economics
+description: Open CC BY 4.0 reference datasets for U.S. federal and state real estate cost segregation and MACRS depreciation analysis. Includes engineering-calibrated 5-year, 7-year, and 15-year allocation benchmarks across 45 commercial and residential property types, 50-state plus DC bonus depreciation conformity and top tax-rate schedules, 40 IRS Cost Segregation Audit Techniques Guide MACRS component authorities with installed cost planning ranges, 900 statutory Year-1 savings and Section 1245/1250 recapture scenarios, and de-identified empirical quartile benchmarks across 1,000+ completed studies. Available in JSON and CSV with a public MCP server and Hugging Face mirror.
+version: 2026.2.0
+keywords: real estate, cost segregation, MACRS, bonus depreciation, IRS tax, commercial real estate, depreciation recapture, open data
+temporal: 2026 statutory rules and blind-pool empirical benchmarks
+spatial: United States (all 50 states and Washington, D.C.)
+access_level: public
+copyrights:
+accrual_periodicity: annual (and upon federal or state tax law changes)
+specification: https://freecostseg.com/resources/cost-segregation-benchmarks/methodology/
+data_quality: true
+data_dictionary: https://github.com/OverlineIQ/cost-segregation-benchmarks/blob/main/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: FreeCostSeg
+    web: https://freecostseg.com/resources/cost-segregation-benchmarks/
+organization:
+  - name: FreeCostSeg
+    web: https://freecostseg.com
+issued_time: 2026.12
+sources:
+  - name: 45 Property Types Allocation Benchmarks (CSV)
+    access_url: https://freecostseg.com/data/cost-segregation-benchmarks/property-types.csv
+  - name: 51-State Bonus Depreciation Conformity (CSV)
+    access_url: https://freecostseg.com/data/cost-segregation-benchmarks/state-bonus-conformity.csv
+  - name: 900 ROI and Depreciation Recapture Scenarios (CSV)
+    access_url: https://freecostseg.com/data/cost-segregation-benchmarks/roi-recapture-scenarios.csv
+  - name: 40 MACRS Component Authorities (CSV)
+    access_url: https://freecostseg.com/data/cost-segregation-benchmarks/macrs-component-authorities.csv
+  - name: Blind-Pool Empirical Quartile Benchmarks (CSV)
+    access_url: https://freecostseg.com/data/cost-segregation-benchmarks/blind-pool-empirical-benchmarks.csv
+  - name: GitHub Repository (JSON and CSV)
+    access_url: https://github.com/OverlineIQ/cost-segregation-benchmarks
+  - name: Hugging Face Dataset Mirror
+    access_url: https://huggingface.co/datasets/LevelCFO/cost-segregation-benchmarks
+references:
+  - title: Benchmark Methodology and Statutory Sources
+    reference: https://freecostseg.com/resources/cost-segregation-benchmarks/methodology/
+  - title: Component-Level MACRS Guide
+    reference: https://freecostseg.com/resources/cost-segregation-components/
