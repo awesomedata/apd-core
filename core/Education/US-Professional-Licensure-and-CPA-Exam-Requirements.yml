@@ -1,0 +1,31 @@
+---
+title: U.S. Professional Licensure & CPA Exam Requirements Dataset
+homepage: https://github.com/rob637/us-licensure-open-data
+category: Education
+description: "Open-access CSV and JSON datasets covering 30 major U.S. professional licensure and certification exams (CPA, EA, CMA, CFE, CPP, CGFM, CFP, FINRA SIE/Series 6/7/24/57/63/65/66/79/99, CFA Level I, FRM Part I, CISA, CIA, CRISC, CISM, CISSP, CCSP, Security+, CIPP/US, SHRM-CP, PHR, CBLE) alongside state-by-state CPA sitting hours, 120/150-hour pathway reform status, and CPE renewal rules across all 55 U.S. jurisdictions. CC BY 4.0."
+version: 1
+keywords: CPA licensure, professional certification, exam fees, continuing professional education, FINRA, cybersecurity certifications
+image:
+temporal: 2026-2027
+spatial: United States
+access_level: public
+copyrights: VoraPrep
+accrual_periodicity: quarterly
+specification:
+data_quality: true
+data_dictionary: https://github.com/rob637/us-licensure-open-data#included-datasets
+language: en
+license: CC BY 4.0
+publisher:
+  - name: VoraPrep
+    web: https://voraprep.com/
+organization:
+  - name: VoraPrep
+    web: https://voraprep.com/
+issued_time: 2026.12
+sources:
+  - name: Official state boards of accountancy, NASBA, AICPA, IRS, FINRA, ISACA, ISC2, SHRM, and CBP exam specifications
+    access_url: https://voraprep.com/licensure-directory
+references:
+  - title: CERN Zenodo Permanent Archive (DOI 10.5281/zenodo.24847985)
+    reference: https://doi.org/10.5281/zenodo.24847985
