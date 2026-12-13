@@ -1,0 +1,35 @@
+---
+title: Slippage Index Cross-Border Payout Fee & FX Spread Dataset
+homepage: https://slippageindex.com/api/
+category: Finance
+description: Daily machine-readable dataset measuring what lands in a local bank account from a USD 1,000 cross-border freelancer payment after stated fees and foreign-exchange spread. Covers 216 countries and territories (80 countries with exact ranked landed figures across 207 country-channel rows, plus published-fee bounds and availability statuses across global rails and local providers including Wise, PayPal, Payoneer, Stripe, Skrill, Airwallex, Skydo, Razorpay, Husky, Cleva, Grey, Raenest, and nsave). Every figure carries the official provider source URL and verification date; rows whose official source wording changes are held rather than published stale. Direct unauthenticated JSON download, updated daily at 02:00 UTC.
+version: 1.0
+keywords: cross-border payments, FX spread, payout fees, remittance, freelancer payments, Wise, PayPal, Payoneer, fintech, exchange rates.
+image:
+temporal: 2026
+spatial: global (216 countries and territories)
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification: https://slippageindex.com/api/
+data_quality: true
+data_dictionary: https://slippageindex.com/api/
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Slippage Index
+    web: https://slippageindex.com/method/
+organization:
+  - name: Slippage Index
+    web: https://slippageindex.com/
+issued_time: 2026.11
+sources:
+  - name: Index and metadata (JSON)
+    access_url: https://slippageindex.com/api/v1/index.json
+  - name: Complete landed dataset — 216 countries and territories (JSON)
+    access_url: https://slippageindex.com/api/v1/landed.json
+  - name: Per-country JSON endpoint example (India)
+    access_url: https://slippageindex.com/api/v1/countries/in.json
+references:
+  - title: Methodology and source-verification rules
+    reference: https://slippageindex.com/method/
