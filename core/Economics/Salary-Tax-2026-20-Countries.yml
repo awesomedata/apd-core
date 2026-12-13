@@ -1,0 +1,33 @@
+---
+title: Salary tax in 20 countries, 2026
+homepage: https://github.com/Borbur14/salary-tax-2026
+category: Economics
+description: Share of a gross salary that an employee keeps after income tax and social security in 20 countries under 2026 rules (Spain, Portugal, France, Germany, Italy, Netherlands, Belgium, Ireland, UK, Switzerland, Sweden, Poland, US, Canada, Mexico, UAE, Singapore, Japan, Russia, China), at 30,000, 60,000 and 120,000 euros a year for a single employee with no children. Includes income tax, employee and employer contributions, total employer cost, the OECD-definition tax wedge, the marginal rate and purchasing-power-adjusted figures. 60 rows, CSV and JSON.
+version: 2026.11
+keywords: income tax, social security, tax wedge, take-home pay, labour cost, payroll, PPP, OECD
+image:
+temporal: 2026
+spatial: 20 countries
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: annual
+specification:
+data_quality: true
+data_dictionary: https://github.com/Borbur14/salary-tax-2026#files
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Borja Burguillos
+    web: https://github.com/Borbur14
+organization:
+  - name: Borja Burguillos
+    web: https://github.com/Borbur14
+issued_time: 2026.11
+sources:
+  - name: salary-tax-2026 (CSV)
+    access_url: https://github.com/Borbur14/salary-tax-2026/blob/main/salary-tax-2026.csv
+  - name: salary-tax-2026 (JSON)
+    access_url: https://github.com/Borbur14/salary-tax-2026/blob/main/salary-tax-2026.json
+references:
+  - title: Method and sources per country
+    reference: https://borbur.net/topics/salary-tax-2026-20-countries/
