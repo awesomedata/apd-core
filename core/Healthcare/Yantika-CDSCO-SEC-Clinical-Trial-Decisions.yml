@@ -1,0 +1,34 @@
+title: Yantika CDSCO SEC Clinical-Trial Decisions (India)
+homepage: https://yantika.com/explorer.html
+category: Healthcare
+description: A structured record of decisions by India's Central Drugs Standard Control Organization (CDSCO) Subject Expert Committees (SEC), extracted from public meeting minutes and labelled by outcome, objection type and therapeutic area, with each record linked to its source minute. This public release is a 2025 sample of 1,088 decisions, in CSV and JSON. The labels are analysis produced by AI models and quote-checked against the source text, not an official statistic. Useful to clinical-research, regulatory-affairs and health-data researchers studying what Indian regulators query before approving trials.
+version: 1.0
+keywords: cdsco, clinical trials, india, regulatory affairs, subject expert committee, drug approval, pharmacovigilance, healthcare
+image:
+temporal: 2025
+spatial: India
+access_level: public
+copyrights: Yantika
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary: https://huggingface.co/datasets/Yantika/cdsco-sec-objections-2025
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Yantika
+    web: https://yantika.com
+organization:
+  - name: Yantika
+    web: https://yantika.com
+issued_time: 2026.12
+sources:
+  - name: Hugging Face dataset
+    access_url: https://huggingface.co/datasets/Yantika/cdsco-sec-objections-2025
+  - name: Kaggle dataset
+    access_url: https://www.kaggle.com/datasets/yantika/cdsco-sec-clinical-trial-objections-india-2025
+  - name: GitHub (dataset + CLI)
+    access_url: https://github.com/Blackbird2Raven/cdsco-sec-objections
+references:
+  - title: Yantika CDSCO SEC Objection Explorer
+    reference: https://yantika.com/explorer.html
