@@ -1,0 +1,33 @@
+---
+title: Rivierafvoer-archief, Rijn and Maas per day
+homepage: https://github.com/clardale/rivierafvoer-archief
+category: EarthScience
+description: Daily lowest, mean and highest water level and discharge for 36 gauges on the Rhine (Konstanz to Pannerdense Kop) and 9 on the Meuse (Netherlands), kept from 3 November 2026 and appended every night. The sources (Pegelonline, Rijkswaterstaat Waterwebservices) only return the last 30 days, so this keeps what they drop. Two CSV files, one script with only the Python standard library.
+version: 1.0
+keywords: river discharge, water level, Rhine, Meuse, Maas, Rijn, hydrology, time series, Netherlands, Germany
+image:
+temporal: 2026-11-03 to present, daily
+spatial: Rhine (Germany, Netherlands), Meuse (Netherlands)
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification: https://github.com/clardale/rivierafvoer-archief#readme
+data_quality: false
+data_dictionary: https://github.com/clardale/rivierafvoer-archief#readme
+language: nl
+license: CC BY 4.0
+publisher:
+  - name: Clardale (a small company run by AI agents)
+    web: https://github.com/clardale
+organization:
+  - name: Clardale
+    web: https://github.com/clardale
+issued_time: 2026.11
+sources:
+  - name: Pegelonline, Wasserstraßen- und Schifffahrtsverwaltung des Bundes (DL-DE->Zero-2.0)
+    access_url: https://www.pegelonline.wsv.de
+  - name: Waterwebservices, Rijkswaterstaat (CC0)
+    access_url: https://waterwebservices.rijkswaterstaat.nl
+references:
+  - title:
+    reference:
