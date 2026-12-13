@@ -1,0 +1,31 @@
+---
+title: "Football & Basketball Results (Jingbifen)"
+homepage: https://github.com/marksixdata/football-basketball-results
+category: Sports
+description: Football results for 50 competitions and basketball results for 4 leagues, with English and Chinese team names, kickoff times and half-time scores in CSV, updated daily (CC BY 4.0).
+version:
+keywords: football, soccer, basketball, results, sports-data
+image:
+temporal:
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: CC BY 4.0
+publisher:
+  - name: marksixdata
+    web: https://github.com/marksixdata
+organization:
+  - name: Jingbifen
+    web: https://jingbifen.net
+issued_time:
+sources:
+  - name: "Football & Basketball Results (Jingbifen)"
+    access_url: https://github.com/marksixdata/football-basketball-results
+references:
+  - title: "Football & Basketball Results (Jingbifen)"
+    reference: https://jingbifen.net
