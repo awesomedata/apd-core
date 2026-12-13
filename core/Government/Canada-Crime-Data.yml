@@ -1,0 +1,39 @@
+---
+title: Canada Crime Data - Crime Severity Index and homicides by city, province and metro area
+homepage: https://github.com/crimecanada/canada-crime-data
+category: Government
+description: Police-reported crime in Canada compiled from Statistics Canada tables into three tidy CSV datasets. Crime Severity Index (overall, violent, non-violent), crime rate and year-over-year change for 457 police services in 2025; Crime Severity Index, youth index and weighted clearance rate for Canada, the 13 provinces and territories and 40 census metropolitan areas, 1998-2025; homicide victims and rates for Canada and the provinces (1961-2025) and metro areas (1981-2025). Each dataset has a data dictionary and an example notebook, and a Zenodo DOI.
+version: 2025
+keywords: crime, Canada, Crime Severity Index, homicide, police, public safety, Statistics Canada, open government data, cities, provinces
+image:
+temporal: 1961-2025
+spatial: Canada (national, provinces and territories, 40 census metropolitan areas, 457 police services)
+access_level: public
+copyrights:
+accrual_periodicity: annual
+specification: CSV
+data_quality: true
+data_dictionary: https://github.com/crimecanada/canada-crime-data#datasets
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Crime Canada
+    web: https://statistics.crimecanada.ca
+organization:
+  - name: Crime Canada
+    web: https://github.com/crimecanada
+issued_time: 2026.11
+sources:
+  - name: Statistics Canada, Table 35-10-0026-01 (Crime severity index and weighted clearance rates)
+    access_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601
+  - name: Statistics Canada, Table 35-10-0068-01 (Homicide victims by province)
+    access_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510006801
+  - name: Statistics Canada, Table 35-10-0071-01 (Homicide victims by census metropolitan area)
+    access_url: https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510007101
+references:
+  - title: Crime Severity Index by police service, Canada 2025 (Zenodo)
+    reference: https://doi.org/10.5281/zenodo.23989366
+  - title: Crime Severity Index by province and metro area, 1998-2025 (Zenodo)
+    reference: https://doi.org/10.5281/zenodo.23990054
+  - title: Homicides in Canada by province and metro area, 1961-2025 (Zenodo)
+    reference: https://doi.org/10.5281/zenodo.23990213
