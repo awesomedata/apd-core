@@ -1,0 +1,30 @@
+---
+title: TossMap US household drop-off listings (sample)
+homepage: https://tossmap.com/data/
+category: Government
+description: >
+  Verified US household drop-off data (source URL and last-checked date on
+  every record). Free sample at https://tossmap.com/data/. Agents pay per call
+  via x402 with no account: https://api.tossmap.com/llms.txt
+keywords: household hazardous waste, recycling drop-off, e-waste, paint, tires, batteries, motor oil, United States
+spatial: United States
+access_level: public
+language: en
+license: CC BY 4.0 (10-row public sample); full dataset is paid, see https://tossmap.com/data/license/
+publisher:
+  - name: TossMap
+    web: https://tossmap.com/
+organization:
+  - name: Omni Development Partners
+    web: https://tossmap.com/
+issued_time: 2026.11
+sources:
+  - name: Free 10-row sample (JSON)
+    access_url: https://tossmap.com/data/sample.json
+  - name: Free 10-row sample (CSV)
+    access_url: https://tossmap.com/data/sample.csv
+  - name: Dataset page
+    access_url: https://tossmap.com/data/
+references:
+  - title: TossMap Data License v1.0
+    reference: https://tossmap.com/data/license/
