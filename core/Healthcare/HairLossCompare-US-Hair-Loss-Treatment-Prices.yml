@@ -1,0 +1,38 @@
+title: US Hair Loss Treatment & Transplant Cash Prices (HairLossCompare)
+homepage: https://hairlosscompare.com/data
+category: Healthcare
+description: Dated US self-pay prices for prescription and over-the-counter hair-loss treatments (finasteride, oral and topical minoxidil, combination formulas, dutasteride, spironolactone), 12-month plan and refill costs, and US/UK/Turkey hair transplant prices across online clinics, pharmacies and stores. Every row quotes the provider's own price wording, supply period, check date (ISO 8601) and source URL. Companion JSON API (/openapi.json) and Streamable HTTP MCP server (/api/mcp) serve the same records live.
+version: 2026-12-04
+keywords: healthcare prices, telehealth, hair loss, finasteride, minoxidil, dutasteride, spironolactone, hair transplant, cash pay, pricing transparency, hsa, fsa
+image:
+temporal: 2026
+spatial: USA
+access_level: public
+copyrights: HairLossCompare
+accrual_periodicity: daily
+specification: https://hairlosscompare.com/openapi.json
+data_quality: false
+data_dictionary: https://hairlosscompare.com/data
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: HairLossCompare
+    web: https://hairlosscompare.com
+organization:
+  - name: HairLossCompare
+    web: https://hairlosscompare.com
+issued_time: 2026.11
+sources:
+  - name: US hair-loss treatment prices (CSV)
+    access_url: https://hairlosscompare.com/data/hair-loss-prices.csv
+  - name: US hair-loss treatment prices (JSON)
+    access_url: https://hairlosscompare.com/data/hair-loss-prices.json
+  - name: First-order, refill and 12-month plan costs (CSV)
+    access_url: https://hairlosscompare.com/data/hair-loss-plan-costs.csv
+  - name: US, UK and Turkey hair transplant clinic prices (CSV)
+    access_url: https://hairlosscompare.com/data/hair-transplant-prices.csv
+references:
+  - title: "HairLossCompare Open Data & Methodology"
+    reference: https://hairlosscompare.com/methodology
+  - title: "Hugging Face Dataset Mirror (hairlosscompare/hair-loss-prices)"
+    reference: https://huggingface.co/datasets/hairlosscompare/hair-loss-prices
