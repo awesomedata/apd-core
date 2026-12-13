@@ -1,0 +1,37 @@
+---
+title: California Independent Medical Review Outcomes by Drug and Treatment
+homepage: https://github.com/Wildfront/california-imr-outcomes
+category: Healthcare
+description: Every decision from California's Independent Medical Review (IMR) program from 2001 to 2026, 42,710 cases where a patient appealed a health plan's denial of a treatment to an independent physician reviewer. Each row has the year, diagnosis and treatment categories, case type (medical necessity, experimental/investigational, urgent care), patient age range and gender, review timing, whether the denial was overturned, and the reviewer's written findings. The release adds the specific treatment requested, extracted from the findings text, and matches cases to 61 named drugs and treatments, with summary win rates by treatment and by year. Source data is published by the California Department of Managed Health Care on the CalHHS Open Data Portal.
+version: 1.0
+keywords: health insurance, insurance appeals, independent medical review, external review, claim denials, prior authorization, california, dmhc, glp-1
+image:
+temporal: 2001-2026
+spatial: California, USA
+access_level: public
+copyrights: California Department of Managed Health Care (source data); Open Appeals (derived columns)
+accrual_periodicity: irregular
+specification:
+data_quality: false
+data_dictionary: https://github.com/Wildfront/california-imr-outcomes#columns-in-imr_decisionscsvgz
+language: en
+license: CalHHS Open Data Portal Terms of Use (source data); CC-BY-4.0 (derived columns)
+publisher:
+  - name: Open Appeals
+    web: https://github.com/Wildfront/california-imr-outcomes
+organization:
+  - name: California Department of Managed Health Care
+    web: https://www.dmhc.ca.gov
+issued_time: 2026.12
+sources:
+  - name: Decisions (CSV, gzip)
+    access_url: https://github.com/Wildfront/california-imr-outcomes/raw/main/data/imr_decisions.csv.gz
+  - name: Win rates by treatment (CSV)
+    access_url: https://github.com/Wildfront/california-imr-outcomes/raw/main/data/win_rates_by_treatment.csv
+  - name: Hugging Face mirror
+    access_url: https://huggingface.co/datasets/theery/california-imr-outcomes
+  - name: Original source (CalHHS Open Data Portal)
+    access_url: https://data.chhs.ca.gov/dataset/independent-medical-review-imr-determinations-trend
+references:
+  - title: Independent Medical Review (IMR) Determinations, Trend
+    reference: https://data.chhs.ca.gov/dataset/independent-medical-review-imr-determinations-trend
