@@ -1,0 +1,39 @@
+---
+title: Signal Lab Catalog - free data sources for finance and research
+homepage: https://github.com/quantumdatatechnologies/signal-lab-catalog
+category: Finance
+description: >-
+  A catalog of free and free-to-start data sources for finance and research, updated daily. Each entry records the
+  provider link, the source's own licence or terms (with the fine print summarised), whether a key or sign-up is
+  needed, and the result of a daily reachability check. Snapshot published as CSV and JSON, plus an awesome-style
+  list by topic. The catalog compilation is CC BY 4.0; every listed source keeps its own licence and terms.
+version: 2026.12
+keywords: data catalog, free data sources, finance, economics, macro, market data, open data, licences, MCP
+image:
+temporal: 2026
+spatial: global
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification:
+data_quality: false
+data_dictionary: https://github.com/quantumdatatechnologies/signal-lab-catalog#download-the-data
+language: en
+license: Creative Commons Attribution 4.0 International (CC BY 4.0), per-entry licences apply to listed sources
+publisher:
+  - name: Quantum Data Technologies Ltd (Signal Lab)
+    web: https://signal-lab.qdt.ai
+organization:
+  - name: Quantum Data Technologies Ltd
+    web: https://www.qdt.ai
+issued_time: 2026.11
+sources:
+  - name: CSV on GitHub (direct download)
+    access_url: https://raw.githubusercontent.com/quantumdatatechnologies/signal-lab-catalog/main/data/catalog.csv
+  - name: JSON on GitHub (direct download)
+    access_url: https://raw.githubusercontent.com/quantumdatatechnologies/signal-lab-catalog/main/data/catalog.json
+  - name: Zenodo archive (DOI 10.5281/zenodo.24401248)
+    access_url: https://doi.org/10.5281/zenodo.24401248
+references:
+  - title: Methodology (daily checks and measured score)
+    reference: https://github.com/quantumdatatechnologies/signal-lab-catalog/blob/main/methodology/README.md
