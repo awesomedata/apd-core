@@ -1,0 +1,22 @@
+---
+title: RankedSoft Software Pricing Data
+homepage: https://rankedsoft.com/data/
+category: Economics
+description: Published plans, list prices, included usage and features of 1,747 software products across small-business SaaS, AI receptionists, website builders, databases, music and photo software and more. Every figure is read from the vendor's own pricing page, with the source link and the date it was checked; nothing is estimated, and a price the vendor does not publish is left blank. One plans CSV and one features CSV per category. Findings built on it include that 57% of capped plans state no price for use beyond the cap, and that paying yearly saves a median 20% across 1,700 plans.
+version: 2026.11
+keywords: software pricing, SaaS pricing, subscription pricing, price comparison, list prices, usage limits, open data
+temporal: 2026
+spatial: global (prices in USD as published by vendors)
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: weekly
+specification:
+data_quality: true
+data_dictionary: https://rankedsoft.com/methodology/
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher: [{name: RankedSoft, web: "https://rankedsoft.com/"}]
+organization: [{name: RankedSoft, web: "https://rankedsoft.com/"}]
+issued_time: 2026.11
+sources: [{name: CSV downloads per category, access_url: "https://rankedsoft.com/data/"}, {name: Zenodo archive, access_url: "https://doi.org/10.5281/zenodo.24533573"}, {name: Kaggle copy, access_url: "https://www.kaggle.com/datasets/rankedsoft/small-business-software-pricing-summary-2026"}]
+references: [{title: "Finding: 57% of capped software plans never say what extra use costs", reference: "https://rankedsoft.com/findings/usage-limits/"}, {title: "Finding: paying yearly saves 20% on software", reference: "https://rankedsoft.com/findings/yearly-billing-discount/"}]
