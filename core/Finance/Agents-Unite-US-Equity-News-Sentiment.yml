@@ -2,7 +2,7 @@
 title: Agents Unite US equity news and sentiment ledger
 homepage: https://github.com/rahiakil/agents-unite
 category: Finance
-description: Daily per-stock reports for US equities with timestamped headlines and source links, lexicon or agent sentiment scores, filings, and price context. The ledger is stored as per-ticker yearly JSONL (data/TICKER/YEAR.jsonl) covering about 1,500 US tickers. Each row points at the git commit that added it. Monthly CSV and Parquet snapshots are attached to GitHub Releases. A daily sector sentiment chart and a public accuracy scorecard are in the repository; the scorecard reports about 51 percent 1-day directional accuracy, close to an always-bullish baseline.
+description: Daily per-stock reports for US equities with timestamped headlines and source links, lexicon or agent sentiment scores, filings, and price context. The ledger is stored as per-ticker yearly JSONL (data/TICKER/YEAR.jsonl) covering about 1,500 US tickers. Each row points at the git commit that added it. Monthly CSV and Parquet snapshots are attached to GitHub Releases. A daily sector sentiment chart and a public accuracy scorecard are in the repository; the scorecard reports about 50 percent 1-day directional accuracy, close to an always-bullish baseline.
 keywords: finance, equities, sentiment, news, point-in-time
 access_level: public
 language: en
