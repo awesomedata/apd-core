@@ -1,0 +1,35 @@
+---
+title: NHL Analytics Open Data (Puck Nightly)
+homepage: https://github.com/nightlydata-official/nhl-analytics-open-data
+category: Sports
+description: "Weekly NHL analytics derived by Puck Nightly: every shot of the season with location and an expected-goals (xG) value from its own model, game-level xG, team, skater and goalie xG tables (goals saved above expected), playoff odds from simulated seasons and upcoming milestones. 7 CSV tables (about 39,000 rows) with a datapackage.json data dictionary. xG and odds are model outputs, not official statistics."
+version:
+keywords: NHL, ice hockey, expected goals, xG, goalies, sports analytics, playoff odds
+image:
+temporal: 2025-
+spatial: United States, Canada
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification: https://github.com/nightlydata-official/nhl-analytics-open-data#tables
+data_quality: true
+data_dictionary: https://github.com/nightlydata-official/nhl-analytics-open-data/blob/main/datapackage.json
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Puck Nightly
+    web: https://pucknightly.com
+organization:
+issued_time: 2026.11
+sources:
+  - name: GitHub repository (CSV, weekly)
+    access_url: https://github.com/nightlydata-official/nhl-analytics-open-data
+  - name: Zenodo, monthly DOI-versioned archive
+    access_url: https://doi.org/10.5281/zenodo.24786156
+  - name: Hugging Face mirror
+    access_url: https://huggingface.co/datasets/nightlydata/nhl-analytics-open-data
+  - name: Kaggle mirror
+    access_url: https://www.kaggle.com/datasets/nightlydata/nhl-analytics-open-data
+references:
+  - title: Methods and license
+    reference: https://pucknightly.com/data-license

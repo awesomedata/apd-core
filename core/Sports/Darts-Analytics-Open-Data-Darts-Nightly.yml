@@ -1,0 +1,35 @@
+---
+title: Darts Analytics Open Data (Darts Nightly)
+homepage: https://github.com/nightlydata-official/darts-analytics-open-data
+category: Sports
+description: "Weekly professional darts (PDC) analytics derived by Darts Nightly from the leg-by-leg and dart-by-dart record: hold and break of throw, deciding legs, darts per leg won, doubles hit by target and in deciding legs, scoring bands, checkout conversion from every score left (2-170), league-wide throw advantage, tournament and series aggregates since 1992, a month-by-month reconstruction of the two-year Order of Merit since 1995, and pre-match win probabilities with walk-forward backtest, calibration and tournament simulations. 29 CSV tables (about 200,000 rows) with a datapackage.json data dictionary. Derived numbers and model outputs only, not official statistics."
+version:
+keywords: darts, PDC, checkout, doubles, Order of Merit, sports analytics, win probability
+image:
+temporal: 1992-
+spatial: World
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification: https://github.com/nightlydata-official/darts-analytics-open-data#tables
+data_quality: true
+data_dictionary: https://github.com/nightlydata-official/darts-analytics-open-data/blob/main/datapackage.json
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Darts Nightly
+    web: https://dartsnightly.com
+organization:
+issued_time: 2026.12
+sources:
+  - name: GitHub repository (CSV, weekly)
+    access_url: https://github.com/nightlydata-official/darts-analytics-open-data
+  - name: Zenodo, monthly DOI-versioned archive
+    access_url: https://doi.org/10.5281/zenodo.25319077
+  - name: Hugging Face mirror
+    access_url: https://huggingface.co/datasets/nightlydata/darts-analytics-open-data
+  - name: Kaggle mirror
+    access_url: https://www.kaggle.com/datasets/nightlydata/darts-analytics-open-data
+references:
+  - title: Methods and license
+    reference: https://dartsnightly.com/data-license

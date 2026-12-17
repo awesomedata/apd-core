@@ -1,0 +1,35 @@
+---
+title: NBA Analytics Open Data (Hoops Nightly)
+homepage: https://github.com/nightlydata-official/nba-analytics-open-data
+category: Sports
+description: "Weekly NBA analytics tables derived by Hoops Nightly from public box-score data: player on-off splits, the estimated impact of injured players, team injury load, defense against each position, rest and travel effects, a season simulator, final-margin distributions and upcoming career milestones. 13 CSV tables with a datapackage.json data dictionary. Ratings and simulations are model outputs, not official statistics."
+version:
+keywords: NBA, basketball, sports analytics, on-off, injuries, rest and travel, season simulation
+image:
+temporal: 
+spatial: United States, Canada
+access_level: public
+copyrights:
+accrual_periodicity: weekly
+specification: https://github.com/nightlydata-official/nba-analytics-open-data#tables
+data_quality: true
+data_dictionary: https://github.com/nightlydata-official/nba-analytics-open-data/blob/main/datapackage.json
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Hoops Nightly
+    web: https://hoopsnightly.com
+organization:
+issued_time: 2026.11
+sources:
+  - name: GitHub repository (CSV, weekly)
+    access_url: https://github.com/nightlydata-official/nba-analytics-open-data
+  - name: Zenodo, monthly DOI-versioned archive
+    access_url: https://doi.org/10.5281/zenodo.24786127
+  - name: Hugging Face mirror
+    access_url: https://huggingface.co/datasets/nightlydata/nba-analytics-open-data
+  - name: Kaggle mirror
+    access_url: https://www.kaggle.com/datasets/nightlydata/nba-analytics-open-data
+references:
+  - title: Methods and license
+    reference: https://hoopsnightly.com/data-license
