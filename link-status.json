@@ -1,731 +1,791 @@
 {
  "Agriculture/Furrow-Farmland-Price-Index.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.22212366",
   "reason": "http_403"
  },
  "Agriculture/Hyperspectral-Benchmark-Dataset-On-Soil-Moisture.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.1227837",
   "reason": "http_403"
  },
  "Biology/ENCODE-project.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.encodeproject.org",
   "reason": "http_405"
  },
- "Biology/Electron-Microscopy-Pilot-Image-Archive-EMPIAR.yml": {
+ "Biology/Stanford-Microarray-Data.yml": {
   "fail_streak": 1,
-  "homepage": "http://www.ebi.ac.uk/pdbe/emdb/empiar/",
-  "reason": "request_exception: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Max retries exceeded with url: /empiar/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=10)\"))"
+  "homepage": "http://smd.princeton.edu/",
+  "reason": "timeout"
  },
  "Biology/Stowers-Institute-Original-Data-Repository.yml": {
-  "fail_streak": 4,
+  "fail_streak": 5,
   "homepage": "https://www.stowers.org/stowers-odr",
   "reason": "http_403"
  },
  "Biology/Systems-Science-of-Biological-Dynamics-SSBD-Database.yml": {
-  "fail_streak": 10,
+  "fail_streak": 11,
   "homepage": "http://ssbd.qbic.riken.jp",
   "reason": "timeout"
  },
+ "Biology/UCSC-Public-Data.yml": {
+  "fail_streak": 1,
+  "homepage": "http://hgdownload.soe.ucsc.edu/downloads.html",
+  "reason": "timeout"
+ },
  "Chemistry/moleculefinder-molecules-in-everyday-products.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23605767",
   "reason": "http_403"
  },
  "Climate+Weather/Brazilian-Weather.yml": {
-  "fail_streak": 1,
+  "fail_streak": 2,
   "homepage": "https://data.sinda.coene.inpe.br/",
   "reason": "http_403"
  },
  "Climate+Weather/CCPI.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5683/SP3/SFYABX",
   "reason": "http_403"
  },
- "Climate+Weather/Climate-Data-from-UEA-updated-monthly.yml": {
-  "fail_streak": 4,
-  "homepage": "https://www.uea.ac.uk/groups-and-centres/climatic-research-unit/data",
-  "reason": "http_405"
+ "Climate+Weather/Global-Climate-Data-Since-1929.yml": {
+  "fail_streak": 1,
+  "homepage": "https://en.tutiempo.net/climate/",
+  "reason": "timeout"
  },
- "Climate+Weather/NASA-Global-Imagery-Browse-Services.yml": {
-  "fail_streak": 4,
-  "homepage": "https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api",
+ "Climate+Weather/NOAA-Climate-Datasets.yml": {
+  "fail_streak": 1,
+  "homepage": "http://www.ncdc.noaa.gov/data-access/quick-links",
+  "reason": "timeout"
+ },
+ "Climate+Weather/NOAA-Realtime-Weather-Models.yml": {
+  "fail_streak": 1,
+  "homepage": "https://www.ncei.noaa.gov/products/weather-climate-models/numerical-weather-prediction",
+  "reason": "ssl_error"
+ },
+ "Climate+Weather/The-World-Bank-Open-Data-Resources-for-Climate-Change.yml": {
+  "fail_streak": 1,
+  "homepage": "http://data.worldbank.org/developers/climate-data-api",
   "reason": "http_403"
  },
  "Climate+Weather/kanari-wildfire-ignitions.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://kanari.io/opendata/feux.csv",
   "reason": "request_exception: HTTPSConnectionPool(host='kanari.io', port=443): Max retries exceeded with url: /opendata/feux.csv (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='kanari.io', port=443): Read timed out. (read timeout=10)\"))"
  },
  "ComplexNetworks/Small-Network-Data.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://websites.umich.edu/~mejn/netdata/",
   "reason": "http_403"
  },
+ "ComputerNetworks/ClueWeb09.yml": {
+  "fail_streak": 1,
+  "homepage": "http://lemurproject.org/clueweb09/",
+  "reason": "timeout"
+ },
+ "ComputerNetworks/ClueWeb12.yml": {
+  "fail_streak": 1,
+  "homepage": "http://lemurproject.org/clueweb12/",
+  "reason": "timeout"
+ },
  "ComputerNetworks/GL-MT6000-WiFi-CSI.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23434789",
   "reason": "http_403"
  },
+ "ComputerNetworks/MIRAGE-2019.yml": {
+  "fail_streak": 1,
+  "homepage": "http://traffic.comics.unina.it/mirage/",
+  "reason": "timeout"
+ },
  "ComputerNetworks/Merklemap-DNS-Records-dataset.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.merklemap.com/dns-records-database",
   "reason": "http_404"
  },
  "DataChallenges/TravisTorrent-Dataset.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://travistorrent.testroots.org/",
   "reason": "request_exception: HTTPSConnectionPool(host='bantenlogin.id', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='bantenlogin.id', port=443): Failed to resolve 'bantenlogin.id' ([Errno -2] Name or service not known)\"))"
  },
  "EarthScience/AQUASTAT.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "http://www.fao.org/nr/water/aquastat/data/query/index.html?lang=en",
   "reason": "request_exception: Exceeded 5 redirects."
  },
- "EarthScience/EOSDIS.yml": {
-  "fail_streak": 4,
-  "homepage": "https://www.earthdata.nasa.gov/about/esdis/eosdis",
-  "reason": "http_403"
+ "EarthScience/Earth-Models.yml": {
+  "fail_streak": 1,
+  "homepage": "https://www.earthmodels.org/",
+  "reason": "request_exception: HTTPSConnectionPool(host='www.earthmodels.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.earthmodels.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
  },
  "EarthScience/Integrated-Marine-Observing-System-IMOS.yml": {
-  "fail_streak": 25,
+  "fail_streak": 26,
   "homepage": "https://imos.aodn.org.au",
   "reason": "ssl_error"
  },
  "EarthScience/Smithsonian-Institution-Global-Volcano-and-Eruption-Database.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://volcano.si.edu/",
   "reason": "http_403"
  },
  "EarthScience/US-Hard-Water-and-Water-Quality-Statistics.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23534609",
   "reason": "http_403"
  },
- "Economics/ASEAN Stats.yml": {
-  "fail_streak": 4,
-  "homepage": "https://data.aseanstats.org/",
-  "reason": "request_exception: HTTPSConnectionPool(host='data.aseanstats.org', port=443): Max retries exceeded with url: / (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
- },
- "Economics/CEPII Database.yml": {
-  "fail_streak": 1,
-  "homepage": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele.asp",
-  "reason": "http_403"
- },
  "Economics/China-Aluminum-Daily-Prices.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.aluminium-china.com/api/prices/today.csv",
   "reason": "http_503"
  },
  "Economics/Cloud-GPU-Price-Index.yml": {
-  "fail_streak": 18,
+  "fail_streak": 19,
   "homepage": "https://gpucloudcompare.com/data/",
   "reason": "request_exception: HTTPSConnectionPool(host='gpucloudcompare.com', port=443): Max retries exceeded with url: /data/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='gpucloudcompare.com', port=443): Read timed out. (read timeout=10)\"))"
  },
  "Economics/Cyprus-Home-Asking-Prices-Monthly.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.24132080",
   "reason": "http_403"
  },
  "Economics/Factory-Census-US-Manufacturing.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.22774984",
   "reason": "http_403"
  },
  "Economics/Humanoid-Robots-Prices-and-Specs.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://humanoidstore.co/data",
   "reason": "http_429"
  },
+ "Economics/International-Trade-Statistics.yml": {
+  "fail_streak": 1,
+  "homepage": "https://data.worldbank.org/topic/21",
+  "reason": "http_403"
+ },
  "Economics/Open-Jobs.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://backend.dehnbostele.workers.dev/data/",
   "reason": "http_500"
  },
  "Economics/Penn World Table.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.rug.nl/ggdc/productivity/pwt/?lang=en/",
   "reason": "http_400"
  },
  "Economics/Polymarket-Kalshi-Price-Gaps.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://github.com/softdevfz/polymarket-kalshi-price-gaps",
   "reason": "http_404"
  },
  "Economics/Say-on-Pay-Vote-Results-US-Public-Companies.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.22650198",
   "reason": "http_403"
  },
  "Economics/SupPrice-Index-German-Supplement-Prices.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.22017250",
   "reason": "http_403"
  },
  "Economics/TechRole-Index-Russian-IT-Labor-Market.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://techrole.ru/open-data-daily",
   "reason": "ssl_error"
  },
+ "Economics/The-Center-for-International-Data.yml": {
+  "fail_streak": 1,
+  "homepage": "https://cid.ucdavis.edu/data",
+  "reason": "http_403"
+ },
  "Economics/The-Observatory-of-Economic-Complexity.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "http://atlas.media.mit.edu/en/",
   "reason": "request_exception: HTTPConnectionPool(host='atlas.media.mit.edu', port=80): Max retries exceeded with url: /en/ (Caused by NameResolutionError(\"HTTPConnection(host='atlas.media.mit.edu', port=80): Failed to resolve 'atlas.media.mit.edu' ([Errno -2] Name or service not known)\"))"
  },
  "Economics/World KLEMS.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.worldklems.net/wkanalytical",
   "reason": "http_404"
  },
  "Economics/besteor-global-employment-dataset.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://besteor.co/data",
   "reason": "http_429"
  },
  "Education/BackPR-US-Youth-Program-Data.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23577823",
   "reason": "http_403"
  },
  "Education/Cert-Atlas.yml": {
-  "fail_streak": 42,
+  "fail_streak": 43,
   "homepage": "https://atlas.quizforge.ai/",
   "reason": "http_403"
  },
- "Education/College-Scorecard-Data.yml": {
-  "fail_streak": 4,
-  "homepage": "https://collegescorecard.ed.gov/data/",
-  "reason": "http_403"
- },
- "Education/Make-Data-Count.yml": {
-  "fail_streak": 4,
-  "homepage": "https://makedatacount.org/data-citation/",
-  "reason": "request_exception: HTTPSConnectionPool(host='makedatacount.org', port=443): Max retries exceeded with url: /data-citation/ (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
- },
  "Education/PISA.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.oecd.org/pisa/",
   "reason": "http_403"
  },
  "Energy/ECO.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "http://www.vs.inf.ethz.ch/res/show.html?what=eco-data",
   "reason": "http_500"
  },
  "Energy/EIA.yml": {
-  "fail_streak": 1,
+  "fail_streak": 2,
   "homepage": "https://www.eia.gov/electricity/data/eia923/",
   "reason": "http_403"
  },
  "Energy/UDEC.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://ukrstat.gov.ua/operativ/menu/menu_e/energ.htm",
-  "reason": "ssl_error"
+  "reason": "timeout"
  },
  "Energy/US-Power-Outage-Burden-by-State.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23548861",
   "reason": "http_403"
  },
  "Entertainment/Deckaura-Tarot-Card-Meanings.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.19475329",
   "reason": "http_403"
  },
  "Entertainment/LyricsWeb-Song-Title-Originality-and-Reuse.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23559663",
   "reason": "http_403"
  },
  "Entertainment/PC-Game-System-Requirements-FPS.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23162308",
   "reason": "http_403"
  },
  "Finance/FOMC-Rate-Decisions-Register-1990-2026.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.24128716",
   "reason": "http_403"
  },
  "Finance/SEC-EDGAR.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.sec.gov/edgar/about",
   "reason": "http_403"
  },
  "Finance/St-Louis-Federal.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://fred.stlouisfed.org/",
   "reason": "request_exception: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=10)\"))"
  },
  "GIS/Geo-Wiki-Project.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "http://geo-wiki.org/",
   "reason": "http_404"
  },
+ "GIS/GeoFabrik.yml": {
+  "fail_streak": 1,
+  "homepage": "https://download.geofabrik.de/",
+  "reason": "request_exception: HTTPSConnectionPool(host='download.geofabrik.de', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='download.geofabrik.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+ },
+ "Government/Alberta-Province-of-Canada.yml": {
+  "fail_streak": 1,
+  "homepage": "https://open.alberta.ca/opendata",
+  "reason": "http_500"
+ },
  "Government/Antwerp-Belgium.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.antwerpen.be/open-data",
   "reason": "http_403"
  },
  "Government/Argentina-non-official.yml": {
-  "fail_streak": 1,
+  "fail_streak": 2,
   "homepage": "http://datos.gob.ar",
   "reason": "request_exception: HTTPSConnectionPool(host='datos.gob.ar', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='datos.gob.ar', port=443): Read timed out. (read timeout=10)\"))"
  },
  "Government/Argentina.yml": {
-  "fail_streak": 23,
+  "fail_streak": 24,
   "homepage": "http://datos.gob.ar/",
   "reason": "request_exception: HTTPSConnectionPool(host='datos.gob.ar', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='datos.gob.ar', port=443): Read timed out. (read timeout=10)\"))"
  },
  "Government/Brazil-Consumer-Complaints-per-100k-Customers.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.22940647",
   "reason": "http_403"
  },
  "Government/Crime-Brasil-Brazil.yml": {
-  "fail_streak": 11,
+  "fail_streak": 12,
   "homepage": "https://crimebrasil.com.br",
   "reason": "http_403"
  },
+ "Government/FedStats.yml": {
+  "fail_streak": 1,
+  "homepage": "https://nces.ed.gov/FCSM/index.asp",
+  "reason": "request_exception: HTTPSConnectionPool(host='nces.ed.gov', port=443): Max retries exceeded with url: /FCSM/index.asp (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='nces.ed.gov', port=443): Read timed out. (read timeout=10)\"))"
+ },
  "Government/Finland.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.opendata.fi/en",
   "reason": "http_403"
  },
  "Government/Greece-Public-Procurement-OCDS.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://diavgis.gr",
   "reason": "http_403"
  },
  "Government/Guardian-world-governments.yml": {
-  "fail_streak": 26,
+  "fail_streak": 27,
   "homepage": "http://www.guardian.co.uk/world-government-data",
   "reason": "http_403"
  },
  "Government/Helsinki-Region-Finland.yml": {
-  "fail_streak": 29,
+  "fail_streak": 30,
   "homepage": "https://hri.fi/en_gb/",
   "reason": "http_403"
  },
+ "Government/Indonesian-Data-Portal.yml": {
+  "fail_streak": 1,
+  "homepage": "http://data.go.id/",
+  "reason": "timeout"
+ },
  "Government/Istanbul-Municipality-Open-Data.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://data.ibb.gov.tr",
   "reason": "timeout"
  },
- "Government/Italy.yml": {
-  "fail_streak": 4,
-  "homepage": "https://www.dati.gov.it/",
-  "reason": "http_403"
- },
  "Government/Jail-deaths-in-America.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.reuters.com/investigates/special-report/usa-jails-graphic/",
   "reason": "http_401"
  },
- "Government/Japan.yml": {
-  "fail_streak": 1,
-  "homepage": "http://www.e-stat.go.jp/SG1/estat/eStatTopPortalE.do",
-  "reason": "request_exception: HTTPSConnectionPool(host='www.e-stat.go.jp', port=443): Max retries exceeded with url: /en/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.e-stat.go.jp', port=443): Read timed out. (read timeout=10)\"))"
- },
- "Government/Laval-QC-Canada.yml": {
-  "fail_streak": 30,
-  "homepage": "https://www.laval.ca/organisation-municipale/politiques-plans-daction/",
-  "reason": "http_403"
- },
  "Government/Lithuania-Repeat-Sales-House-Price-Index-PSBKI.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.lb.lt/lt/pasikartojanciu-sandoriu-busto-kainu-indeksas",
   "reason": "http_403"
  },
  "Government/MassGIS-Massachusetts-U.S..yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.mass.gov/orgs/massgis-bureau-of-geographic-information",
   "reason": "http_403"
  },
  "Government/Metropolitain-Transportation-Commission-MTC-California-US.yml": {
-  "fail_streak": 39,
+  "fail_streak": 40,
   "homepage": "http://mtc.ca.gov/tools-resources/data-tools/open-data-library",
   "reason": "http_403"
  },
  "Government/OECD.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://data.oecd.org/",
   "reason": "http_403"
  },
  "Government/Open-Data-for-Africa.yml": {
-  "fail_streak": 35,
+  "fail_streak": 36,
   "homepage": "https://dataportal.opendataforafrica.org/",
   "reason": "http_403"
  },
  "Government/OpenDataSofts-list-of-1600-open-data.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.opendatasoft.com/blog/2015/11/02/how-we-put-together-a-list-of-1600-open-data-portals-around-the-world-to-help-open-data-community",
   "reason": "http_404"
  },
+ "Government/OpenMercantil-Spanish-public-company-data.yml": {
+  "fail_streak": 1,
+  "homepage": "https://openmercantil.es/descargas",
+  "reason": "timeout"
+ },
  "Government/Pass2port-CBI-RBI-Programmes.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23689530",
   "reason": "http_403"
  },
  "Government/ProductGuru-Consumer-Product-Recalls-by-Barcode.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.22685727",
   "reason": "http_403"
  },
  "Government/Romania.yml": {
-  "fail_streak": 1,
+  "fail_streak": 2,
   "homepage": "https://data.gov.ro/",
   "reason": "timeout"
  },
  "Government/State-of-Utah-US.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.utah.gov/government/data.html",
   "reason": "http_404"
  },
  "Government/Syria-Official-Gazette-Records.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.24122383",
   "reason": "http_403"
  },
+ "Government/Tel-Aviv.yml": {
+  "fail_streak": 1,
+  "homepage": "https://opendata.tel-aviv.gov.il/en/Pages/home.aspx",
+  "reason": "http_503"
+ },
  "Government/Tunisia.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.data.gov.tn/fr/",
   "reason": "ssl_error"
  },
  "Government/U.S.-CDC-Public-Health-datasets.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.cdc.gov/nchs/data_access/ftp_data.htm",
   "reason": "http_403"
  },
- "Government/Uruguay.yml": {
-  "fail_streak": 1,
-  "homepage": "https://catalogodatos.gub.uy/",
-  "reason": "request_exception: HTTPSConnectionPool(host='catalogodatos.gub.uy', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='catalogodatos.gub.uy', port=443): Read timed out. (read timeout=10)\"))"
- },
  "Healthcare/COVID-19-Reported-Patient-Impact-and-Hospital-Capacity-by-Facility.yml": {
-  "fail_streak": 10,
+  "fail_streak": 11,
   "homepage": "https://healthdata.gov/Hospital/COVID-19-Reported-Patient-Impact-and-Hospital-Capa/anag-cw7u/data_preview",
   "reason": "http_404"
  },
  "Healthcare/Dietly-Food-Nutrition-Database.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.getdietly.com/api",
   "reason": "http_525"
  },
  "Healthcare/ENCLAI-Disease-Surveillance.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.21855170",
   "reason": "http_403"
  },
  "Healthcare/OpenPaymentsData-Healthcare-financial-relationship-data.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://openpaymentsdata.cms.gov",
   "reason": "http_403"
  },
+ "Healthcare/PhysioBank-Databases.yml": {
+  "fail_streak": 1,
+  "homepage": "https://www.physionet.org/physiobank/database/",
+  "reason": "timeout"
+ },
  "Healthcare/SuplerMed-Supplement-Drug-Interactions.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.21532404",
   "reason": "http_403"
  },
  "Healthcare/wayfinder-atlas.yml": {
-  "fail_streak": 15,
+  "fail_streak": 16,
   "homepage": "https://www.thewayfinder.health/atlas",
-  "reason": "timeout"
+  "reason": "http_403"
  },
  "ImageProcessing/CCAgT.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.17632/wg4bpm33hj.2",
   "reason": "http_403"
  },
- "ImageProcessing/DAVID.yml": {
-  "fail_streak": 6,
-  "homepage": "https://mediatum.ub.tum.de/1596437",
-  "reason": "http_429"
- },
  "ImageProcessing/ETH_Entomological_Collection_Fine_Grained_Butterfly_Images.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.3929/ethz-b-000365379",
   "reason": "http_403"
  },
  "ImageProcessing/ImageNet.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "http://www.image-net.org/",
-  "reason": "timeout"
+  "reason": "request_exception: HTTPConnectionPool(host='www.image-net.org', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(host='www.image-net.org', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))"
  },
  "ImageProcessing/Long-duration-stitched-and-unstitched-8K-30-fps-stereoscopic-360deg-videos.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://dx.doi.org/10.21227/6htp-py25",
   "reason": "http_403"
  },
- "ImageProcessing/MV-ROI.yml": {
-  "fail_streak": 6,
-  "homepage": "https://mediatum.ub.tum.de/1548761",
-  "reason": "http_429"
+ "ImageProcessing/Massive-Visual-Memory-Stimuli-MIT.yml": {
+  "fail_streak": 1,
+  "homepage": "http://olivalab.mit.edu/MM/stimuli.html",
+  "reason": "timeout"
  },
  "ImageProcessing/SVIRO.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://sviro.kl.dfki.de",
   "reason": "ssl_error"
  },
- "InterDisciplinary/Reference-Source.yml": {
-  "fail_streak": 2,
-  "homepage": "https://github.com/joelp22-maker/referencesource-data/blob/main/README.md",
-  "reason": "http_429"
+ "MachineLearning/Fluorescent-Neuronal-Cells.yml": {
+  "fail_streak": 1,
+  "homepage": "http://amsacta.unibo.it/id/eprint/6706",
+  "reason": "timeout"
  },
- "MachineLearning/Discogs-Monthly-Data.yml": {
-  "fail_streak": 4,
-  "homepage": "https://data.discogs.com/",
-  "reason": "http_403"
+ "MachineLearning/Keel-Repository-for-classification-regression-and-time-series.yml": {
+  "fail_streak": 1,
+  "homepage": "http://sci2s.ugr.es/keel/datasets.php",
+  "reason": "timeout"
  },
  "MachineLearning/Registered-Meteorites-on-Earth.yml": {
-  "fail_streak": 43,
+  "fail_streak": 44,
   "homepage": "http://publichealthintelligence.org/content/registered-meteorites-has-impacted-earth-visualized",
   "reason": "http_403"
  },
  "Museums/CultureTechLens-Black-Cultural-Knowledge-Graph.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23403147",
   "reason": "http_403"
  },
  "Museums/Natural-History-Museum-London-Data-Portal.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://data.nhm.ac.uk/",
   "reason": "http_403"
  },
- "NaturalLanguage/Making-Sense-of-Microposts-2013.yml": {
-  "fail_streak": 1,
-  "homepage": "https://web.archive.org/web/20170325004450/https://oak.dcs.shef.ac.uk/msm2013/challenge.html",
-  "reason": "http_429"
- },
- "NaturalLanguage/Noisy-Speech.yml": {
-  "fail_streak": 1,
-  "homepage": "https://datashare.is.ed.ac.uk/handle/10283/2791",
-  "reason": "request_exception: HTTPSConnectionPool(host='datashare.ed.ac.uk', port=443): Max retries exceeded with url: /handle/10283/2791 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
- },
  "NaturalLanguage/WordNet-databases-and-tools.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://wordnet.princeton.edu/download",
   "reason": "http_403"
  },
+ "NaturalLanguage/Worldtree-Explanation-Corpus.yml": {
+  "fail_streak": 1,
+  "homepage": "http://www.cognitiveai.org/explanationbank",
+  "reason": "timeout"
+ },
  "Neuroscience/Study-Forrest.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "http://studyforrest.org",
   "reason": "http_404"
  },
  "Physics/CERN-Open-Data-Portal.yml": {
-  "fail_streak": 1,
+  "fail_streak": 2,
   "homepage": "http://opendata.cern.ch/",
   "reason": "request_exception: HTTPConnectionPool(host='opendata.cern.ch', port=80): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPConnectionPool(host='opendata.cern.ch', port=80): Read timed out. (read timeout=10)\"))"
  },
  "Physics/Crystallography-Open-Database.yml": {
-  "fail_streak": 2,
+  "fail_streak": 3,
   "homepage": "http://www.crystallography.net/",
   "reason": "request_exception: HTTPConnectionPool(host='www.crystallography.net', port=80): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPConnectionPool(host='www.crystallography.net', port=80): Read timed out. (read timeout=10)\"))"
  },
+ "Physics/LIGO-Open-Science-Center.yml": {
+  "fail_streak": 1,
+  "homepage": "https://losc.ligo.org",
+  "reason": "timeout"
+ },
  "Physics/Launches-and-Satellites-Since-Sputnik.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23184904",
   "reason": "http_403"
  },
- "ProstateCancer/PLCO-Prostate.yml": {
-  "fail_streak": 1,
-  "homepage": "https://biometry.nci.nih.gov/cdas/plco/",
-  "reason": "request_exception: HTTPSConnectionPool(host='biometry.nci.nih.gov', port=443): Max retries exceeded with url: /cdas/plco/ (Caused by NewConnectionError(\"HTTPSConnection(host='biometry.nci.nih.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
- },
- "ProstateCancer/Seer_cancer.yml": {
-  "fail_streak": 1,
-  "homepage": "https://seer.cancer.gov/statistics/",
-  "reason": "request_exception: HTTPSConnectionPool(host='seer.cancer.gov', port=443): Max retries exceeded with url: /statistics/ (Caused by NewConnectionError(\"HTTPSConnection(host='seer.cancer.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
- },
  "ProstateCancer/US_cancer_statistics_public_use_database.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.cdc.gov/cancer/uscs/public-use",
   "reason": "http_403"
  },
+ "PublicDomains/CMU-JASA-data-archive.yml": {
+  "fail_streak": 1,
+  "homepage": "https://lib.stat.cmu.edu/jasadata/",
+  "reason": "timeout"
+ },
+ "PublicDomains/CMU-StatLab-collections.yml": {
+  "fail_streak": 1,
+  "homepage": "https://lib.stat.cmu.edu/datasets/",
+  "reason": "timeout"
+ },
+ "PublicDomains/Google.yml": {
+  "fail_streak": 1,
+  "homepage": "http://www.google.com/publicdata/directory",
+  "reason": "http_403"
+ },
  "PublicDomains/GrandComics.yml": {
-  "fail_streak": 18,
+  "fail_streak": 19,
   "homepage": "https://www.comics.org",
   "reason": "http_403"
  },
+ "PublicDomains/Microsoft-Azure-Data-Market-Free-DataSets.yml": {
+  "fail_streak": 1,
+  "homepage": "https://azuremarketplace.microsoft.com/en-us/marketplace/apps?source=datamarket&filters=pricing-free&page=1",
+  "reason": "http_403"
+ },
  "PublicDomains/Reddit-Datasets.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.reddit.com/r/datasets",
   "reason": "http_403"
  },
  "PublicDomains/UFO-Reports.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://nuforc.org/databank/",
   "reason": "http_403"
  },
+ "SearchEngines/Institute-of-Education-Sciences.yml": {
+  "fail_streak": 1,
+  "homepage": "https://eric.ed.gov/",
+  "reason": "request_exception: HTTPSConnectionPool(host='eric.ed.gov', port=443): Max retries exceeded with url: / (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+ },
  "SearchEngines/OpenDataNetwork.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "http://www.opendatanetwork.com/",
   "reason": "request_exception: HTTPSConnectionPool(host='www.opendatanetwork.com', port=443): Max retries exceeded with url: / (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.opendatanetwork.com', port=443): Read timed out. (read timeout=10)\"))"
  },
  "SocialNetworks/CMU-Enron-Email-of-150-users.yml": {
-  "fail_streak": 1,
+  "fail_streak": 2,
   "homepage": "http://www.cs.cmu.edu/~enron/",
   "reason": "timeout"
  },
  "SocialNetworks/China-Biographical-Database.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://projects.iq.harvard.edu/cbdb",
   "reason": "http_403"
  },
  "SocialNetworks/EDRM-Enron-EMail-of-151-users-hosted-on-S3.yml": {
-  "fail_streak": 1,
+  "fail_streak": 2,
   "homepage": "https://www.cs.cmu.edu/~enron/",
   "reason": "timeout"
  },
- "SocialNetworks/Google-Scholar-citation-relations.yml": {
+ "SocialNetworks/Twitter-Data-for-Online-Reputation-Management.yml": {
   "fail_streak": 1,
-  "homepage": "https://web.archive.org/web/20190522043016/http://www3.cs.stonybrook.edu/~leman/data/gscholar.db",
-  "reason": "http_429"
+  "homepage": "http://nlp.uned.es/replab2013/",
+  "reason": "timeout"
  },
  "SocialSciences/Banned-Books-Open-Censorship-Core.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.banned-books.org/dataset",
   "reason": "http_403"
  },
  "SocialSciences/BookRank-Open-Data.yml": {
-  "fail_streak": 3,
+  "fail_streak": 4,
   "homepage": "https://openbookrank.com/en/open-data",
   "reason": "request_exception: HTTPSConnectionPool(host='openbookrank.com', port=443): Max retries exceeded with url: /en/open-data (Caused by NameResolutionError(\"HTTPSConnection(host='openbookrank.com', port=443): Failed to resolve 'openbookrank.com' ([Errno -5] No address associated with hostname)\"))"
  },
  "SocialSciences/Brightcast-Global-Hope-Index.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.brightcast.news/open-data",
   "reason": "http_404"
  },
  "SocialSciences/Canadian-Legal-Information-Institute.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.canlii.org/en/index.php",
   "reason": "http_403"
  },
  "SocialSciences/Cryptome-Conspiracy-Theory-Items.yml": {
-  "fail_streak": 23,
+  "fail_streak": 24,
   "homepage": "https://cryptome.org/",
   "reason": "http_403"
  },
  "SocialSciences/German-Social-Survey.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.gesis.org/en/home",
   "reason": "http_403"
  },
  "SocialSciences/Institute-for-Demographic-Studies.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "http://www.ined.fr/en/",
   "reason": "timeout"
  },
  "SocialSciences/International-Networks-Archive.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "http://www.princeton.edu/~ina/",
   "reason": "http_403"
  },
+ "SocialSciences/MIT-Reality-Mining-Dataset.yml": {
+  "fail_streak": 1,
+  "homepage": "http://realitycommons.media.mit.edu/realitymining.html",
+  "reason": "timeout"
+ },
  "SocialSciences/Measured-World.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://measuredworld.com",
   "reason": "http_403"
  },
- "SocialSciences/PewResearch-Internet-Survey-Project.yml": {
-  "fail_streak": 1,
-  "homepage": "http://www.pewinternet.org/?post_type=dataset",
-  "reason": "http_403"
- },
- "SocialSciences/PewResearch-Society-Data-Collection.yml": {
-  "fail_streak": 1,
-  "homepage": "http://www.pewresearch.org/data/download-datasets/",
-  "reason": "http_403"
- },
  "SocialSciences/StackExchange-Data-Explorer.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://data.stackexchange.com/help",
   "reason": "http_403"
  },
+ "SocialSciences/Texas-Inmates-Executed-Since-1984.yml": {
+  "fail_streak": 1,
+  "homepage": "https://www.tdcj.texas.gov/death_row/executed_inmates.html",
+  "reason": "request_exception: HTTPSConnectionPool(host='www.tdcj.texas.gov', port=443): Max retries exceeded with url: /death_row/executed_inmates.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.tdcj.texas.gov', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+ },
  "SocialSciences/UN-Civil-Society-Database.yml": {
-  "fail_streak": 7,
+  "fail_streak": 8,
   "homepage": "http://esango.un.org/civilsociety/",
   "reason": "http_404"
  },
+ "SocialSciences/World-Bank-Open-Data.yml": {
+  "fail_streak": 1,
+  "homepage": "http://data.worldbank.org/",
+  "reason": "http_403"
+ },
  "SocialSciences/joshua-project-data.yaml": {
-  "fail_streak": 17,
+  "fail_streak": 18,
   "homepage": "https://github.com/lukeslp/joshua-project-data",
   "reason": "http_404"
  },
  "Software/AI-Tools-Radar.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.22730450",
   "reason": "http_403"
  },
  "Software/Libraries.io-Open-Source-Repository-and-Dependency-Metadata.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.1068916",
   "reason": "http_403"
  },
  "Software/free-remote-mcp-servers-tested-weekly.yml": {
-  "fail_streak": 21,
+  "fail_streak": 22,
   "homepage": "https://github.com/diegobruegger-prog/free-remote-mcp-servers",
   "reason": "http_404"
  },
+ "Software/source{d}-commit-messages.yml": {
+  "fail_streak": 1,
+  "homepage": "https://github.com/src-d/datasets/blob/master/CommitMessages",
+  "reason": "http_429"
+ },
  "Sports/BetBetter-AFL-Player-Match-Statistics.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.21612783",
   "reason": "http_403"
  },
  "Sports/Padel-Snipe-World-Padel-Clubs-Atlas.yml": {
-  "fail_streak": 44,
+  "fail_streak": 45,
   "homepage": "https://padelsnipe.com/fr/world",
   "reason": "http_429"
  },
+ "TimeSeries/Heart-Rate-Time-Series-from-MIT.yml": {
+  "fail_streak": 1,
+  "homepage": "https://physionet.org/content/mitdb/1.0.0/",
+  "reason": "timeout"
+ },
  "Transportation/Airlines-OD-Data-1987~2008.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.7910/DVN/HG7NV7",
   "reason": "http_403"
  },
  "Transportation/FAA-Wildlife-Strikes-Aggregated-1990-2026.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.21347859",
   "reason": "http_403"
  },
  "Transportation/Flight-Fare-History.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23290391",
   "reason": "http_403"
  },
  "Transportation/Hubway-Million-Rides-in-MA.yml": {
-  "fail_streak": 33,
+  "fail_streak": 34,
   "homepage": "http://hubwaydatachallenge.org/trip-history-data/",
   "reason": "http_404"
  },
  "Transportation/Praticidade-Index.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23850105",
   "reason": "http_403"
  },
  "Transportation/Transport-for-London-TFL.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://tfl.gov.uk/info-for/open-data-users/our-open-data",
   "reason": "http_403"
  },
  "Transportation/U.S.-Bureau-of-Transportation-Statistics-BTS.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.bts.gov/browse-statistical-products-and-data",
   "reason": "http_403"
  },
  "Transportation/U.S.-Freight-Analysis-Framework.yml": {
-  "fail_streak": 7,
+  "fail_streak": 8,
   "homepage": "https://ops.fhwa.dot.gov/freight/freight_analysis/faf/index.htm",
   "reason": "timeout"
  },
  "Transportation/U.S.-National-Highway-Traffic-Safety-Administation-Fatalities-since-1975.yml": {
-  "fail_streak": 47,
+  "fail_streak": 48,
   "homepage": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars",
   "reason": "http_403"
  },
  "Transportation/US-Vehicle-Owner-Complaints-by-Model-Component-2010-2025.yml": {
-  "fail_streak": 32,
+  "fail_streak": 33,
   "homepage": "https://doi.org/10.5281/zenodo.23662820",
   "reason": "http_403"
  }
