@@ -1,0 +1,30 @@
+---
+title: U.S. Insurance Outreach Rules (Agent Desk)
+homepage: https://github.com/yellowstake/agent-desk/tree/main/rules
+category: Government
+description: >-
+  Three public JSON files document selected U.S. insurance-outreach rules at
+  federal and state levels. The state file covers the 50 states and DC and
+  records local calling windows, time zones, and selected restrictions. The
+  federal and insurance files cover separate rule groups. Records cite statutes,
+  regulations or named secondary sources, and the files include a checked date.
+  The collection supports comparison and outreach planning. It contains no lead
+  or consent records and does not cover every applicable rule.
+keywords: United States, insurance, telemarketing, calling hours, statutes, citations
+spatial: United States (50 states and District of Columbia)
+access_level: public
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Yellow Stake
+    web: https://github.com/yellowstake/agent-desk/tree/main/rules
+sources:
+  - name: State rules JSON
+    access_url: https://raw.githubusercontent.com/yellowstake/agent-desk/main/rules/states.json
+  - name: Federal rules JSON
+    access_url: https://raw.githubusercontent.com/yellowstake/agent-desk/main/rules/federal.json
+  - name: Insurance rules JSON
+    access_url: https://raw.githubusercontent.com/yellowstake/agent-desk/main/rules/insurance.json
+references:
+  - title: License and attribution instructions
+    reference: https://github.com/yellowstake/agent-desk/blob/main/rules/LICENSE
