@@ -1,0 +1,33 @@
+---
+title: Latin America Software Engineer Salary and Nearshore Cost Dataset (2026)
+homepage: https://github.com/ParseForge/latam-software-engineer-salary-dataset-2026
+category: Economics
+description: Open 2026 compensation dataset covering software engineer total compensation (25th, median, 75th, and 90th percentiles) across 8 Latin American markets (Brazil, Mexico, Argentina, Colombia, Chile, Peru, Uruguay, and Costa Rica) alongside U.S. BLS OES May 2025 occupational wage baselines and Silicon Valley and New York City Levels.fyi benchmarks (38 structured rows in CSV and JSON).
+version: 1.0
+keywords: salary, compensation, software engineering, latin america, nearshore, labor economics, BLS, wages
+image:
+temporal: 2025-2026
+spatial: Latin America, United States
+access_level: public
+copyrights: CC-BY-4.0
+accrual_periodicity: annual
+specification:
+data_quality: true
+data_dictionary: https://github.com/ParseForge/latam-software-engineer-salary-dataset-2026#files-included
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Opus
+    web: https://hireopus.com
+organization:
+  - name: Opus
+    web: https://hireopus.com
+issued_time: 2026.11
+sources:
+  - name: LatAm Software Engineer Salaries 2026 (CSV)
+    access_url: https://raw.githubusercontent.com/ParseForge/latam-software-engineer-salary-dataset-2026/main/data/latam-software-engineer-salaries-2026.csv
+  - name: LatAm Software Engineer Salaries 2026 (JSON)
+    access_url: https://raw.githubusercontent.com/ParseForge/latam-software-engineer-salary-dataset-2026/main/data/latam-software-engineer-salaries-2026.json
+references:
+  - title: U.S. Bureau of Labor Statistics Occupational Employment and Wage Statistics
+    reference: https://www.bls.gov/oes/
