@@ -1,0 +1,33 @@
+---
+title: Prepin Tech Hiring Index
+homepage: https://github.com/OlegSavchuk/tech-hiring-index
+category: Economics
+description: Monthly count of open software and data engineering roles in the United States, by role family (backend, DevOps/SRE, machine learning and AI, security and others) and by company, with the share of remote roles and roles posted in the previous 30 days. Built from a job catalogue of public listings re-checked for liveness daily, deduplicated by company, title and location. First edition (2026-11) counts 41,566 open roles at 5,213 companies. CSV with a documented method; archived on Zenodo with a DOI.
+version: 2026-11
+keywords: labor market, tech hiring, job postings, software engineering, remote work, United States
+image:
+temporal: 2026-
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://doi.org/10.5281/zenodo.24909689
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Prepin LLC
+    web: https://prepin.ai/
+organization:
+  - name: Prepin LLC
+    web: https://prepin.ai/
+issued_time: 2026.11
+sources:
+  - name: Tech Hiring Index (CSV, GitHub)
+    access_url: https://github.com/OlegSavchuk/tech-hiring-index/tree/main/data
+  - name: Tech Hiring Index (Zenodo, DOI 10.5281/zenodo.24909689)
+    access_url: https://doi.org/10.5281/zenodo.24909689
+references:
+  - title: Method and charts
+    reference: https://prepin.ai/hiring-index/
