@@ -1,0 +1,33 @@
+---
+title: E-Commerce & Social Platform Image Specification and WebP/JPEG Compression Benchmark
+homepage: https://zenodo.org/records/24742732
+category: ImageProcessing
+description: "A structured CC BY 4.0 dataset combining 25 documented 2026 image dimension, aspect-ratio, file-size, and format specifications across major e-commerce marketplaces (Shopify, Amazon, Etsy, eBay, WooCommerce) and social platforms (Instagram, YouTube, Pinterest, TikTok, X, LinkedIn, Facebook, Open Graph) alongside 18 deterministic WebP vs. JPEG PSNR compression benchmark measurements across quality levels 60-90. Includes CSV/JSON tables and a reproducible Python/Pillow benchmark script."
+version: "1.0.0"
+keywords: image compression, webp, jpeg, psnr benchmark, ecommerce image specs, social media dimensions
+image:
+temporal: false
+spatial: false
+access_level: public
+copyrights: CC-BY-4.0
+accrual_periodicity: annual
+specification: https://github.com/hongcsd/ecommerce-image-specs-dataset
+data_quality: true
+data_dictionary: https://github.com/hongcsd/ecommerce-image-specs-dataset#schema-overview
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: PicReady Research
+    web: https://github.com/hongcsd/ecommerce-image-specs-dataset
+organization:
+  - name: PicReady Research
+    web: https://github.com/hongcsd/ecommerce-image-specs-dataset
+issued_time: 2026.12
+sources:
+  - name: Official platform image documentation (linked per row in CSV/JSON)
+    access_url: https://github.com/hongcsd/ecommerce-image-specs-dataset
+  - name: Zenodo open-access archive (v1.0.0)
+    access_url: https://zenodo.org/records/24742732
+references:
+  - title: "2026 E-Commerce & Social Platform Image Specification and WebP/JPEG Compression Benchmark Dataset (Zenodo DOI)"
+    reference: https://doi.org/10.5281/zenodo.24742732
