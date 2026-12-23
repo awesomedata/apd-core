@@ -1,0 +1,39 @@
+---
+title: 'Written in Bitcoin open data: quantum-exposed bitcoin, data written into blocks, on-chain puzzles'
+homepage: https://github.com/SpdVpr/written-in-bitcoin-data
+category: Finance
+description: 'Weekly CSV tables computed from a full Bitcoin Core node. quantum-by-type and quantum-by-year: the unspent bitcoin whose public key is already visible on the chain, by output type and by the year the coins were created (1,940,837 BTC, 9.65 % of all unspent bitcoin, at block 976,981). written-by-year: for every calendar year since 2009, the bytes of all blocks and the bytes of data written into them, split by channel (coinbase messages, OP_RETURN, data hidden in multisig keys and scripts, Counterparty, Ordinals, Stamps, Atomicals, Runes and other envelopes); 47.6 GB of 786.0 GB, 6.06 %, at block 977,629. puzzles: 55 Bitcoin puzzles and bounties, their state on the node, the prize still waiting and the transactions that set them up. Every weekly version is kept under snapshots/. Direct download, no signup, CC BY 4.0.'
+version: weekly
+keywords: Bitcoin, blockchain, UTXO set, quantum computing, public key exposure, P2PK, Taproot, OP_RETURN, Ordinals, block space, time series
+temporal: 2009 to present
+spatial: global
+access_level: public
+copyrights: CC BY 4.0. Credit Written in Bitcoin with a link to the page the data comes from.
+accrual_periodicity: weekly
+specification: CSV; column dictionary in the README, data/manifest.json gives the block and date each file describes, datapackage.json (Frictionless Data), CITATION.cff.
+data_dictionary: https://github.com/SpdVpr/written-in-bitcoin-data#columns
+language: en
+license: CC BY 4.0
+publisher:
+- name: Written in Bitcoin
+  web: https://writteninbitcoin.com
+organization:
+- name: Written in Bitcoin
+  web: https://writteninbitcoin.com
+issued_time: '2026.11'
+sources:
+- name: quantum-by-type.csv
+  access_url: https://raw.githubusercontent.com/SpdVpr/written-in-bitcoin-data/main/data/quantum-by-type.csv
+- name: quantum-by-year.csv
+  access_url: https://raw.githubusercontent.com/SpdVpr/written-in-bitcoin-data/main/data/quantum-by-year.csv
+- name: written-by-year.csv
+  access_url: https://raw.githubusercontent.com/SpdVpr/written-in-bitcoin-data/main/data/written-by-year.csv
+- name: puzzles.csv
+  access_url: https://raw.githubusercontent.com/SpdVpr/written-in-bitcoin-data/main/data/puzzles.csv
+references:
+- title: Method and charts, quantum-exposed bitcoin
+  reference: https://writteninbitcoin.com/en/quantum
+- title: Method and charts, data written into blocks
+  reference: https://writteninbitcoin.com/en/block-space
+- title: Bitcoin puzzles and bounties, checked on the node
+  reference: https://writteninbitcoin.com/en/puzzles
