@@ -24,10 +24,24 @@ Per `CONTRIBUTING.md`: **No advertisement! No Spam! No reputation promotion!**
 
 - If the dataset appears to exist primarily to **send traffic to the
   submitter's website, tool, or service**, reject it as promotion.
-- This pattern is common with agent-created datasets. Known examples from
-  the PR queue: the **CashbackHunter / Dexpion** style of submission, where
-  a thin or scraped dataset is used as a vehicle to funnel visitors to a
+- This pattern is common with agent-created datasets. Past examples: the
+  **CashbackHunter / Dexpion** style of submission
+  ([#1410](https://github.com/awesomedata/apd-core/pull/1410),
+  [#1423](https://github.com/awesomedata/apd-core/pull/1423)), where a thin
+  or scraped dataset is used as a vehicle to funnel visitors to a
   commercial site. Treat this pattern as an automatic reject.
+- For less obvious cases, ask two questions:
+  1. **If the publisher's site vanished tomorrow, would this still be a
+     dataset worth listing?** If not, reject it. Typical failures: tiny
+     tables, samples of data kept elsewhere, and price lists that go stale
+     without the publisher. For data hosted only on the publisher's own
+     site, judge whether the data has value of its own.
+  2. **Does the entry lead to a site that has the data but also promotes
+     products or services for purchase?** This includes paid plans and
+     affiliate or referral offers; ordinary display ads alone do not count.
+     Treat it as a strong sign that the entry exists to bring in customers,
+     and reject it unless the dataset is clearly valuable in its own right.
+     Borderline cases go to a maintainer.
 - Watch for: datasets whose `homepage` is a commercial blog/landing page
   rather than the data itself; entries whose titles or descriptions read
   like ads; submitters linking their own tooling around the dataset instead
@@ -74,6 +88,7 @@ For each PR adding/updating a dataset entry:
 3. [ ] Dataset is directly downloadable — no login, registration, or
        purchase required.
 4. [ ] No advertisement / spam / traffic-farming intent (reject
-       CashbackHunter/Dexpion-style submissions on sight).
+       CashbackHunter/Dexpion-style submissions on sight); passes both
+       promotion questions in §2.
 5. [ ] Links resolve (spot-check; nightly workflow catches the rest).
 6. [ ] Local test suite passes: `./tests/testing.sh`.
