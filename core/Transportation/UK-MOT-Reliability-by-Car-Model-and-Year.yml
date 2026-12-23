@@ -1,0 +1,41 @@
+---
+title: UK MOT Reliability by Car Model and Year 2022-2024
+homepage: https://doi.org/10.5281/zenodo.24449105
+category: Transportation
+description: First-time MOT fail rates for 553 car and van models in Great Britain by year of first registration, compared with vehicles of the same age and mileage band, with median mileage at test. Built from over 100 million DVSA anonymised MOT test results (2022 to 2024), retests excluded. Companion tables from the same tests give fail areas and top fail reasons by model, mileage by age, and first MOT fail rates. Direct CSV download, no login.
+version: 2022-2024
+keywords: MOT, DVSA, vehicle inspection, car reliability, fail rates, mileage, United Kingdom, open data
+image:
+temporal: 2022-2024
+spatial: Great Britain
+access_level: public
+copyrights:
+accrual_periodicity: annual
+specification:
+data_quality: false
+data_dictionary: https://huggingface.co/datasets/getfreecarcheck/uk-mot-reliability-by-model-and-year
+language: en
+license: Open Government Licence v3.0
+publisher:
+  - name: GetFreeCarCheck
+    web: https://getfreecarcheck.co.uk
+organization:
+  - name: GetFreeCarCheck
+    web: https://getfreecarcheck.co.uk
+issued_time: 2026-11-22
+sources:
+  - name: Zenodo record (DOI), MOT reliability by model and year
+    access_url: https://doi.org/10.5281/zenodo.24449105
+  - name: Zenodo record (DOI), MOT failures by model
+    access_url: https://doi.org/10.5281/zenodo.24449109
+  - name: Zenodo record (DOI), car mileage by age and model
+    access_url: https://doi.org/10.5281/zenodo.24449112
+  - name: Zenodo record (DOI), first MOT fail rates by model
+    access_url: https://doi.org/10.5281/zenodo.24358242
+  - name: Hugging Face
+    access_url: https://huggingface.co/datasets/getfreecarcheck/uk-mot-reliability-by-model-and-year
+references:
+  - title: DVSA anonymised MOT tests and results (source data)
+    reference: https://www.data.gov.uk/dataset/e3939ef8-30c7-4ca8-9c7c-ad9475cc9b2f/anonymised-mot-tests-and-results
+  - title: Method
+    reference: https://getfreecarcheck.co.uk/research/mot-reliability-by-model-and-year
