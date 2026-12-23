@@ -1,0 +1,22 @@
+---
+title: US Private Wells by County
+homepage: https://github.com/privatewell/us-private-wells-by-county
+category: EarthScience
+description: County statistics built from about 6.8 million household (domestic) well records in official state databases for 39 US states, covering 2,270 counties with at least 30 records. Includes well depth percentiles and depth bands, static water level, yield, median depth before 1990 and since 2010, a USGS county arsenic estimate, and a second file of measured groundwater quality by county from the Water Quality Portal. Note that deeper new wells do not by themselves show falling water tables.
+version: 2026.11.1
+keywords: groundwater, private wells, domestic wells, well depth, water quality, arsenic, nitrate, county
+image:
+temporal:
+spatial: United States (39 states), county level
+access_level: Public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary: https://github.com/privatewell/us-private-wells-by-county
+language: en
+license: CC BY 4.0
+publisher: PrivateWell
+organization: PrivateWell
+issued_time: 2026-11
+sources: []
