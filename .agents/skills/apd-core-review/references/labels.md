@@ -34,6 +34,16 @@ Verdict labels summarize the report; finding labels keep the specifics. A
 REJECT with `review/promotion` + `review/indirect-link` reads as "rejected
 because it's traffic farming via a landing page".
 
+## Triage label (not a finding or a verdict)
+
+| Label | Status | When |
+|---|---|---|
+| `review/probable` | Awaiting maintainer | No unmet criteria found so far and the dataset looks promising; worth a maintainer's closer look before accepting |
+
+`review/probable` is the one exception to "PASS findings get no label". It
+is not an approval. Remove it when a verdict label is applied, and do not
+combine it with a finding label.
+
 ## Rules of use
 
 1. **Evidence first**: only apply a finding label after the supporting
