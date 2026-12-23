@@ -1,0 +1,38 @@
+---
+title: "Cited Feats: Evidence-Graded Power Rankings of Fictional Characters"
+homepage: https://doi.org/10.5281/zenodo.23278403
+category: Entertainment
+description: Rankings of characters within 26 fictional franchises (anime and manga, comics, video games, film, novels), 694 entries in all, where every placement is backed by a cited feat. 2,438 citations name the work and usually the chapter, episode or page, and each is graded shown (depicted), stated (asserted by a character or narrator) or scaled (inferred by comparison). Also 372 recorded deaths (with whether each was undone) and 124 decisive fights between ranked entries. Four CSV files plus one JSON file with a field dictionary, direct download, no login. Ranks and grades are editorial judgements, not measurements.
+version: "2026-12-02"
+keywords: fiction, fictional characters, power rankings, citations, evidence grading, anime, manga, comics, video games, csv, json
+image:
+temporal: 2026
+spatial:
+access_level: public
+copyrights: Data CC BY 4.0 (SCP Foundation rows CC BY-SA 3.0). The characters and the works cited belong to their owners.
+accrual_periodicity: Regenerated on every update to the rankings
+specification:
+data_quality: true
+data_dictionary: https://citedfeats.com/data/#od-files
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Cited Feats
+    web: https://citedfeats.com/
+issued_time: 2026.10.10
+sources:
+  - name: rankings.csv
+    access_url: https://citedfeats.com/data/rankings.csv
+  - name: citations.csv
+    access_url: https://citedfeats.com/data/citations.csv
+  - name: kills.csv
+    access_url: https://citedfeats.com/data/kills.csv
+  - name: defeats.csv
+    access_url: https://citedfeats.com/data/defeats.csv
+  - name: citedfeats.json (all tables and field dictionary)
+    access_url: https://citedfeats.com/data/citedfeats.json
+references:
+  - title: Kaggle dataset
+    reference: https://www.kaggle.com/datasets/citedfeats/citedfeats-power-rankings
+  - title: How placements and grades are decided
+    reference: https://citedfeats.com/rules/
