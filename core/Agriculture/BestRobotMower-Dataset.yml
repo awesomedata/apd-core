@@ -1,0 +1,30 @@
+---
+title: BestRobotMower Open Robot Lawn Mower Specs & Daily Price History Dataset
+homepage: https://bestrobotmower.co/dataset
+category: Agriculture
+description: Open CC BY 4.0 dataset of 80+ wire-free, RTK, LiDAR, and vision robot lawn mowers with cited manufacturer specifications (coverage m2, slope %, cutting width, navigation type, drive), transparent 0-5 scores, and daily-refreshed street price history (CSV, JSON, and Streamable HTTP MCP at https://bestrobotmower.co/api/mcp).
+version: 1.0
+keywords: robot lawn mower, robotics, agriculture, lawn care, pricing, specifications, open data
+image: https://bestrobotmower.co/opengraph-image
+temporal: 2026-present
+spatial: US, AU, CA, UK, DE, NL, FR
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: daily
+specification: JSON, CSV, MCP
+data_quality: true
+data_dictionary: https://bestrobotmower.co/dataset
+language: en
+license: https://creativecommons.org/licenses/by/4.0/
+publisher:
+  - name: BestRobotMower.co
+    web: https://bestrobotmower.co
+organization:
+  - name: BestRobotMower.co
+    web: https://bestrobotmower.co
+issued_time: 2026
+sources:
+  - name: Robot Mower Specs JSON
+    access_url: https://bestrobotmower.co/api/dataset/mowers.json
+  - name: Daily Price History CSV
+    access_url: https://bestrobotmower.co/api/dataset/price-history.csv
