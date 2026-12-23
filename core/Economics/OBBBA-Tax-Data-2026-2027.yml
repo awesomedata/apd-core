@@ -1,0 +1,35 @@
+---
+title: OBBBA Tax Data 2026-2027
+homepage: https://github.com/archorfight/obbba-tax-data-2026-2027
+category: Economics
+description: Machine-readable US federal tax data for the One Big Beautiful Bill Act (P.L. 119-21) era. Includes official IRS tax year 2026 brackets and standard deductions (Rev. Proc. 2025-32), projected 2027 numbers, the SALT cap ratchet (40,000 USD to 40,804 USD through 2027, 30%-of-MAGI phase-down), and the four new above-the-line deductions from the 2025 law - overtime premium (12,500/25,000 USD caps), tips (25,000 USD), car loan interest (10,000 USD), and the senior deduction (6,000 USD per person) - each with phase-out thresholds and Schedule 1-A phase-down rules. Every number carries a source tag distinguishing official IRS figures from projections. Available as JSON and CSV.
+version: 1.0
+keywords: tax, OBBBA, federal tax, tax brackets, 2026 tax, 2027 tax, SALT cap, tax deduction, United States, IRS
+image:
+temporal: 2025-2028
+spatial: United States
+access_level: public
+copyrights: ODbL 1.0 (data), MIT (other files)
+accrual_periodicity: irregular
+specification:
+data_quality: true
+data_dictionary: https://github.com/archorfight/obbba-tax-data-2026-2027#data-files
+language: en
+license: ODbL-1.0
+publisher:
+  - name: OBBBA Calculators
+    web: https://obbbacalculators.com/
+organization:
+  - name: OBBBA Calculators
+    web: https://obbbacalculators.com/
+issued_time: 2026.12
+sources:
+  - name: OBBBA Tax Data (JSON)
+    access_url: https://raw.githubusercontent.com/archorfight/obbba-tax-data-2026-2027/main/data/obbba-tax-data-2026-2027.json
+  - name: Tax Brackets 2026-2027 (CSV)
+    access_url: https://raw.githubusercontent.com/archorfight/obbba-tax-data-2026-2027/main/data/tax-brackets-2026-2027.csv
+references:
+  - title: IRS Rev. Proc. 2025-32 (official 2026 numbers)
+    reference: https://www.irs.gov/pub/irs-drop/rp-25-32.pdf
+  - title: OBBBA Calculators - free deduction calculators
+    reference: https://obbbacalculators.com/
