@@ -1,0 +1,33 @@
+---
+title: Social Trends Daily
+homepage: https://github.com/shivanshmehendiratta/social-trends-daily
+category: SocialNetworks
+description: What is trending on Google, YouTube, TikTok, Apple Music, GitHub, Hacker News, Reddit and Bluesky, collected once a day by a GitHub Action since 30 Nov 2026. Google trending searches by search volume in five countries, YouTube trending shelves (music, gaming, news, sports), TikTok's top-videos and hashtag boards plus the For You feed and its sounds, Apple Music top 50 songs (US, UK), GitHub daily trending (all, Python, TypeScript, Rust), the Hacker News front page, the top daily posts in ten tech subreddits and Bluesky trending topics. Latest snapshot as JSON, one long CSV per list with date, group, rank, title, url and metric.
+version: 1.0
+keywords: trending, google trends, youtube, tiktok, github trending, hacker news, reddit, bluesky, time series, rankings
+image:
+temporal: 2026-11-30 to present
+spatial: global
+access_level: public
+copyrights:
+accrual_periodicity: daily
+specification:
+data_quality: false
+data_dictionary: https://github.com/shivanshmehendiratta/social-trends-daily#shape
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Groundsocial
+    web: https://groundsocial.dev/data
+organization:
+  - name: Groundsocial
+    web: https://groundsocial.dev
+issued_time: 2026.11
+sources:
+  - name: GitHub
+    access_url: https://github.com/shivanshmehendiratta/social-trends-daily
+  - name: Web view
+    access_url: https://groundsocial.dev/data
+references:
+  - title:
+    reference:
