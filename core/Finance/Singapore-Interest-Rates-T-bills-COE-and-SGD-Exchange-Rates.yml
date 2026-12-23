@@ -1,0 +1,33 @@
+---
+title: Singapore interest rates, T-bill auctions, COE results and SGD exchange rates
+homepage: https://github.com/numbers-sg/data
+category: Finance
+description: 29 open time series for Singapore as CSV and JSON, refreshed nightly from the agencies that publish them. Daily SORA and Compounded SORA since 2005 (MAS); every 6-month and 1-year Singapore T-bill auction since 1987 with cut-off, median and average yields, amounts and bids (MAS); every Singapore Savings Bond issue since 2015; every COE bidding round since 2010 with quota, bids and premium in today's dollars (LTA); CPF Ordinary Wage ceiling since 1955; CPI and MAS Core inflation monthly since 1961 (SingStat); and daily Singapore dollar exchange rates against 10 currencies, some since 1981. Each dataset has a field-by-field README, its sources and their terms, a Frictionless datapackage and a validation check on every commit. Archived yearly on Zenodo with a DOI.
+version: '2026.12'
+keywords: Singapore, SORA, Treasury bills, T-bills, Singapore Savings Bonds, COE, Certificate of Entitlement, CPF, inflation, CPI, exchange rates, SGD, MAS, time series
+temporal: 1955-2026
+spatial: Singapore
+access_level: public
+copyrights: Compiled from the Monetary Authority of Singapore, Land Transport Authority, CPF Board and Singapore Department of Statistics under their open data terms; each dataset's README names its source and terms.
+language: en
+license: CC BY 4.0
+publisher:
+- name: Numbers.sg
+  web: https://numbers.sg/
+organization:
+- name: Numbers Publishing Pte. Ltd.
+  web: https://numbers.sg/company/
+issued_time: '2026.11'
+accrual_periodicity: daily
+sources:
+- name: GitHub repository (CSV + JSON, nightly)
+  access_url: https://github.com/numbers-sg/data
+- name: Monthly snapshot (zip)
+  access_url: https://github.com/numbers-sg/data/releases/latest
+references:
+- title: Zenodo archive (DOI 10.5281/zenodo.24576628)
+  reference: https://doi.org/10.5281/zenodo.24576628
+- title: Frictionless data package
+  reference: https://github.com/numbers-sg/data/blob/main/datapackage.json
+- title: Monetary Authority of Singapore statistics
+  reference: https://www.mas.gov.sg/statistics
