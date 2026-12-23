@@ -1,0 +1,31 @@
+---
+title: Traditional Land Units of Latin America, Spain and Brazil
+homepage: https://github.com/converterin/traditional-land-units
+category: Agriculture
+description: 22 traditional land area units still found in deeds, farm sales and historical records in Latin America, Spain, Brazil and the US Southwest (manzana, tarea, fanegada, cuerda, caballería, alqueire and the Spanish vara units of Texas). For each unit, its value in square meters, hectares and acres, the local definition (e.g. 100 × 100 varas of 0.80 m), the countries or states where it is used, whether the value is fixed by law, given in an official statistics table, customary or historical, and the source of each value. CSV and JSON.
+version: 1.0.0
+keywords: land units, area measurement, historical metrology, manzana, tarea, fanegada, alqueire, vara, Latin America, Brazil
+image:
+temporal:
+spatial: Latin America, Caribbean, Spain, Brazil, Texas
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary: https://github.com/converterin/traditional-land-units#readme
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Converterin
+    web: https://github.com/converterin
+organization:
+  - name: Converterin
+    web: https://github.com/converterin
+issued_time: 2026.11
+sources:
+  - name: Zenodo archive
+    access_url: https://doi.org/10.5281/zenodo.24616047
+references:
+  - title: Traditional land units of Latin America, Spain and Brazil (Zenodo)
+    reference: https://doi.org/10.5281/zenodo.24616047
