@@ -1,7 +1,7 @@
 ---
 title: Mark Six Draw Dataset
 homepage: https://github.com/marksixdata/marksix-draws-dataset
-category: Government
+category: Entertainment
 description: "Historical public draw records for Mark Six in Macau and Hong Kong: 3,266 draws (2,454 Macau draws from 7 March 2020 and 812 Hong Kong draws from 2 January 2020), each with issue, date, the six drawn numbers, the special number, and derived zodiac, colour-wave and five-element attributes. Provided as CSV and JSON (one file per region) with a documented schema, and updated after each draw. Historical public results for statistics, verification and reproducible analysis; no predictions."
 version: "1.0"
 keywords:
