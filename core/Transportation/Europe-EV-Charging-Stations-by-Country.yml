@@ -1,0 +1,33 @@
+---
+title: Public EV Charging Stations in Europe by Country
+homepage: https://github.com/experto44/europe-ev-charging-stats
+category: Transportation
+description: Per-country counts of public EV charging stations in 41 European countries plus Georgia (406,514 stations, 1,316,267 plugs in the 2026-12-01 snapshot). For each country - stations, plugs, DC vs AC share, stations by power band (150 kW+, 50-149, 22-49, under 22 kW), stations offering Type 2 / CCS2 / CHAdeMO, and the five largest DC fast-charging networks. Built from national registers and access points (NOBIL, Germany's Federal Network Agency, France's IRVE, Poland's register, Türkiye's EPDK, UK open charge point data) and operators' open feeds; method and caveats documented in the README. Dated snapshots are kept unchanged.
+version: 2026-12-01
+keywords: Electric Vehicles, EV Charging, Charging Stations, Europe, AFIR, Transportation, Energy
+image:
+temporal: 2026-11-16 onwards (snapshots)
+spatial: Europe
+access_level: public
+copyrights:
+accrual_periodicity: irregular snapshots
+specification: https://github.com/experto44/europe-ev-charging-stats#columns
+data_quality: https://github.com/experto44/europe-ev-charging-stats#method
+data_dictionary: https://github.com/experto44/europe-ev-charging-stats#columns
+language: en
+license: CC BY 4.0
+publisher:
+  - name: GeoCharge
+    web: https://geocharge.net
+organization:
+  - name: GeoCharge
+    web: https://geocharge.net
+issued_time: 2026.11
+sources:
+  - name: europe-ev-charging-by-country.csv
+    access_url: https://raw.githubusercontent.com/experto44/europe-ev-charging-stats/main/europe-ev-charging-by-country.csv
+  - name: europe-ev-charging-by-country.json
+    access_url: https://raw.githubusercontent.com/experto44/europe-ev-charging-stats/main/europe-ev-charging-by-country.json
+references:
+  - title: Zenodo archive (DOI 10.5281/zenodo.24272386)
+    reference: https://doi.org/10.5281/zenodo.24272386
