@@ -1,0 +1,38 @@
+---
+title: U.S. Construction BLS PPI Preliminary-to-Final Revision Benchmark (2020-2026)
+homepage: https://github.com/thepricechart/us-construction-bls-ppi-revision-benchmark
+category: Economics
+description: Point-in-time vintage benchmark measuring 4-month revision drift between U.S. Bureau of Labor Statistics (BLS) Producer Price Index (PPI) Preliminary (P) releases and Final figures across 28 construction, MEP, power-grid, and freight series (2,156 finalized monthly pairs spanning 2020-2026). Includes reproducible Python build scripts, series-level summary statistics, and automated tests. Available as CSV and JSONL under CC0-1.0, with a fixed v1.0.0 archive on Zenodo.
+version: 1.0.0
+keywords: BLS PPI, Producer Price Index, construction economics, material price revisions, vintage data, open data
+temporal: 2020-01 to 2026-10
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: monthly (as BLS finalizes 4-month preliminary PPI releases)
+specification: https://github.com/thepricechart/us-construction-bls-ppi-revision-benchmark/blob/main/README.md
+data_quality: true
+data_dictionary: https://github.com/thepricechart/us-construction-bls-ppi-revision-benchmark/blob/main/README.md
+language: en
+license: CC0 1.0
+publisher:
+  - name: ThePriceChart
+    web: https://github.com/thepricechart/us-construction-bls-ppi-revision-benchmark
+organization:
+  - name: ThePriceChart
+    web: https://thepricechart.com
+issued_time: 2026.11
+sources:
+  - name: Vintage revisions CSV (GitHub)
+    access_url: https://raw.githubusercontent.com/thepricechart/us-construction-bls-ppi-revision-benchmark/main/data/vintage_revisions.csv
+  - name: Vintage revisions JSONL (GitHub)
+    access_url: https://raw.githubusercontent.com/thepricechart/us-construction-bls-ppi-revision-benchmark/main/data/vintage_revisions.jsonl
+  - name: Series summary CSV (GitHub)
+    access_url: https://raw.githubusercontent.com/thepricechart/us-construction-bls-ppi-revision-benchmark/main/data/series_summary.csv
+  - name: Series summary JSON (GitHub)
+    access_url: https://raw.githubusercontent.com/thepricechart/us-construction-bls-ppi-revision-benchmark/main/data/series_summary.json
+references:
+  - title: Zenodo DOI for v1.0.0 release
+    reference: https://doi.org/10.5281/zenodo.24755641
+  - title: Interactive revision drift explorer & documentation
+    reference: https://thepricechart.com/data/bls-preliminary-revision-tracker/
