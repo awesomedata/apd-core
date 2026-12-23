@@ -1,0 +1,35 @@
+---
+title: NVIDIA B300 Inference Benchmark
+homepage: https://github.com/everxcloud/b300-inference-benchmark
+category: MachineLearning
+description: >-
+  Measured LLM serving throughput and latency on one NVIDIA B300 288 GB GPU
+  with vLLM 0.34.0. 11 runs: gpt-oss-120b and Llama 3.3 70B Instruct FP8 on a
+  whole GPU, gpt-oss-20b on one MIG 1g.34gb slice, at 1, 32 and 128 concurrent
+  requests, plus 120,000-token prompts. Columns give model, precision, GPU
+  share, concurrency, prompt and output length, output tokens per second,
+  median and p99 time to first token, and median time per output token.
+  CSV, direct download, no login.
+version: "2026-11"
+keywords: llm inference, gpu benchmark, vllm, nvidia b300, throughput, latency
+temporal: 2026-11-23
+spatial: Not applicable
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: irregular
+data_dictionary: https://github.com/everxcloud/b300-inference-benchmark#columns
+language: en
+license: CC BY 4.0
+publisher:
+  - name: EverXCloud
+    web: https://everxcloud.ai
+organization:
+  - name: EverXCloud
+    web: https://everxcloud.ai
+issued_time: 2026.11
+sources:
+  - name: CSV in repository
+    access_url: https://raw.githubusercontent.com/everxcloud/b300-inference-benchmark/main/data/b300-inference-benchmark-2026-11.csv
+references:
+  - title: Method and setup
+    reference: https://everxcloud.ai/en/reports/b300-inference-benchmark-2026-11
