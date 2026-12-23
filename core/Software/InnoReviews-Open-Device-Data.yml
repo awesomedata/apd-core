@@ -1,0 +1,37 @@
+---
+title: InnoReviews Open Device Data (smartphone, laptop, tablet, chipset, CPU and GPU rankings)
+homepage: https://huggingface.co/datasets/innoreviews/innoreviews-open-device-data
+category: Software
+description: "Ten CSV files of consumer-hardware rankings and studies (snapshot 2026-11-01). Seven ranking tables list every scored device in a category with a 0-100 composite score, category sub-scores (for example performance, display and battery), release date and launch price in USD: 1,369 smartphones, 570 laptops, 312 tablets, 177 mobile chipsets, 196 laptop processors, 228 desktop processors and 120 graphics cards. Three study files cover battery capacity, wired charging power, weight and thickness for 1,104 phones launched since 2024 (manufacturer specifications); 178 laptop processors grouped by marketing badge (Core i7, Ryzen 7 and so on) with cores, threads and a speed tier; and the percentage change between AnTuTu V11 and V12 results for 126 devices. Raw third-party benchmark results are not redistributed. Archived on Zenodo with a DOI and mirrored on Kaggle. Data CC BY 4.0."
+version: "2026-11-01"
+keywords: smartphones, laptops, tablets, mobile chipsets, CPU, GPU, consumer electronics, device specifications, battery capacity, benchmark scores, rankings, csv
+image:
+temporal: 2026-11-01 snapshot
+spatial:
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: irregular
+specification:
+data_quality: false
+data_dictionary: https://huggingface.co/datasets/innoreviews/innoreviews-open-device-data#files
+language: en
+license: CC BY 4.0
+publisher:
+  - name: InnoReviews (BENEERA LLC)
+    web: https://innoreviews.com
+organization:
+  - name: InnoReviews
+    web: https://innoreviews.com/about
+issued_time: 2026.11
+sources:
+  - name: Zenodo record (concept DOI, resolves to the newest snapshot)
+    access_url: https://doi.org/10.5281/zenodo.23858976
+  - name: Hugging Face files
+    access_url: https://huggingface.co/datasets/innoreviews/innoreviews-open-device-data/tree/main
+  - name: Kaggle mirror
+    access_url: https://www.kaggle.com/datasets/thebillah/smartphone-laptop-and-chip-rankings-innoreviews
+  - name: Live CSV files (update as devices are added)
+    access_url: https://innoreviews.com/data
+references:
+  - title: Scoring methodology
+    reference: https://innoreviews.com/methodology
