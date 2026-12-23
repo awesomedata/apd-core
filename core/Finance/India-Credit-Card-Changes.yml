@@ -1,0 +1,30 @@
+---
+title: India Credit Card Changes (fee, reward and lounge changes, 2025 to present)
+homepage: https://github.com/Qubera-Club/india-credit-card-changes
+category: Finance
+description: One row per change Indian banks made to their credit cards since January 2025 (fee hikes, reward rate cuts and caps, lounge access rules, spend exclusions, discontinued cards), with effective date, cards affected, old and new rule where published, and a link to the bank's own official notice for every row. 70 rows from 12 issuers at release. CSV and JSON, direct download, CC BY 4.0.
+version:
+keywords:
+  - credit cards
+  - india
+  - consumer finance
+  - banking
+  - fees
+  - rewards
+image:
+temporal: 2025 to present
+spatial: India
+access_level: public
+copyrights:
+accrual_periodicity: irregular
+specification:
+data_quality: false
+data_dictionary: https://github.com/Qubera-Club/india-credit-card-changes#columns
+language: en
+license: CC BY 4.0
+publisher: Qubera
+organization:
+issued_time: 2026-11-30
+sources:
+  - name: GitHub (CSV and JSON)
+    access_url: https://github.com/Qubera-Club/india-credit-card-changes/tree/main/data
