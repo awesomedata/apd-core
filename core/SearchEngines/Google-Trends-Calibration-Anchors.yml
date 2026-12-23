@@ -1,0 +1,36 @@
+---
+title: Google Trends Calibration Anchors (MEKA v1)
+homepage: https://github.com/meka-im/google-trends-for-agent/blob/main/docs/baselines.md
+category: SearchEngines
+description: Open catalog of 59 Google Ads Keyword Planner search-volume calibration anchors across 7 regions (Worldwide, US, CA, GB, DE, FR, JP) with daily search baselines and ±50% tolerance bands for converting relative Google Trends 0-100 indices into daily search-volume estimates.
+version: 1.0
+keywords:
+  - google-trends
+  - google-ads
+  - search-volume
+  - calibration-anchors
+  - keyword-research
+image:
+temporal: 2026-11
+spatial: Worldwide, US, CA, GB, DE, FR, JP
+access_level: public
+copyrights:
+accrual_periodicity: irregular
+specification: https://meka.im/datasets/google-trends-anchors
+data_quality: true
+data_dictionary: https://github.com/meka-im/google-trends-for-agent/blob/main/docs/baselines.md
+language: en
+license: MIT
+publisher:
+  - name: MEKA
+    web: https://meka.im/datasets/google-trends-anchors
+organization:
+  - name: MEKA
+    web: https://github.com/meka-im/google-trends-for-agent
+issued_time: 2026.11
+sources:
+  - name: MEKA v1 Baselines JSON
+    access_url: https://meka.im/data/google-trends-anchors/baselines/v1/index.json
+references:
+  - title: Regional calibration baselines documentation
+    reference: https://github.com/meka-im/google-trends-for-agent/blob/main/docs/baselines.md
