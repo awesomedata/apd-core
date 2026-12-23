@@ -1,0 +1,35 @@
+---
+title: Samsung Galaxy Firmware Build History (FirmwareIndex)
+homepage: https://github.com/looksgoods/samsung-firmware-history
+category: CyberSecurity
+description: One CSV row per Samsung Galaxy model code, region code (CSC) and firmware build (867,935 rows, 2,669 model codes, 232 regions), collected daily from Samsung's public firmware update servers (FUS). Columns include build number, update type (security or feature), bootloader revision, Android version and release date. A second file gives how many days each region trails the first region for security updates (Nov 2025 to Oct 2026). Metadata only, no firmware files.
+version: 2026-11-29
+keywords: samsung, galaxy, firmware, android, security patch, security update, csc, fota, update latency, mobile security
+image:
+temporal: 2010-2026
+spatial: worldwide (232 Samsung region and carrier codes)
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: irregular (snapshots; the JSON API updates daily)
+specification:
+data_quality: true
+data_dictionary: https://github.com/looksgoods/samsung-firmware-history#columns-of-buildscsv
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: FirmwareIndex
+    web: https://firmwareindex.com/
+organization:
+  - name: FirmwareIndex
+    web: https://firmwareindex.com/
+issued_time: 2026.11
+sources:
+  - name: Zenodo archive (DOI)
+    access_url: https://doi.org/10.5281/zenodo.24657288
+  - name: Kaggle dataset
+    access_url: https://www.kaggle.com/datasets/plainnumbers/samsung-galaxy-firmware-build-history
+  - name: JSON API (daily)
+    access_url: https://firmwareindex.com/open-data/
+references:
+  - title: Methodology
+    reference: https://firmwareindex.com/methodology/
