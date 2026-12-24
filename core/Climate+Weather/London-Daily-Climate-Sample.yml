@@ -1,0 +1,19 @@
+---
+title: London daily climate sample, 2016 to 2025
+homepage: https://doi.org/10.5281/zenodo.24943238
+category: Climate+Weather
+description: Ten years of daily maximum, minimum and mean temperature and daily rainfall for London, with monthly summaries and monthly normals, from a reanalysis grid cell (not station data). Three CSV files.
+version: 1.0
+keywords: weather, climate, temperature, precipitation, London, time series
+temporal: 2016-01-01 to 2025-12-31
+spatial: London, United Kingdom (one grid cell)
+access_level: public
+language: en
+license: CC BY 4.0
+publisher:
+  - name: PastClimate
+    web: https://www.pastclimate.com/
+issued_time: 2026.12
+sources:
+  - name: Copernicus Climate Change Service (ERA5, ERA5-Land)
+    access_url: https://cds.climate.copernicus.eu/
