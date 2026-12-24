@@ -1,0 +1,31 @@
+---
+title: Emojery public reactions log
+homepage: https://emojery.app/transparency-log
+category: SocialNetworks
+description: Append-only public log of emoji reactions left on posts, videos, repositories and products across supported websites. Each entry is one reaction under a pseudonym (no names or emails), published as C2SP tlog-tiles with signed checkpoints and verifiable with an open-source verifier.
+version: 1.1
+keywords: social media, reactions, emoji, transparency log, merkle tree
+image:
+temporal:
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity: continuous
+specification: https://github.com/khasky/emojery-verifier
+data_quality: false
+data_dictionary:
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Emojery
+    web: https://emojery.app
+organization:
+  - name:
+    web:
+issued_time: 2026.09
+sources:
+  - name: Log tiles, checkpoints and the verifier that reads them
+    access_url: https://github.com/khasky/emojery-verifier
+references:
+  - title:
+    reference:
