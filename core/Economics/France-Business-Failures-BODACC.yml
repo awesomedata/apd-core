@@ -1,0 +1,35 @@
+---
+title: France business failures per month (BODACC)
+homepage: https://huggingface.co/datasets/EuroScrape/france-business-failures-monthly
+category: Economics
+description: Monthly number of French company failures since February 2008, counted from the opening judgments published in the BODACC, the French official gazette of commercial notices (DILA). A failure is the opening of a receivership (redressement judiciaire) or of a direct judicial liquidation; safeguard proceedings (sauvegarde) are given apart and not counted. Each opening judgment is counted once, from its first notice; corrections, cancellations and extensions are left out. Months are months of publication in the BODACC, so values differ from the Banque de France statistic, which dates failures by judgment. All of France, overseas departments included, complete months only, with a rolling 12-month total; a row is added after each month end. Aggregates only, no personal data.
+version: 1.0
+keywords: business failures, insolvency, bankruptcy, judicial liquidation, receivership, BODACC, France, time series
+image:
+temporal: 2008-02-present (monthly)
+spatial: France (overseas departments included)
+access_level: public
+copyrights: EuroScrape (compilation); BODACC notices published by DILA as open data under the Licence Ouverte 2.0
+accrual_periodicity: monthly
+specification:
+data_quality:
+data_dictionary: https://huggingface.co/datasets/EuroScrape/france-business-failures-monthly
+language: en
+license: Licence Ouverte 2.0 (Etalab)
+publisher:
+  - name: EuroScrape
+    web: https://euroscrape.com
+organization:
+  - name: EuroScrape
+    web: https://euroscrape.com
+issued_time: 2026.12
+sources:
+  - name: Complete months with rolling 12-month total (CSV, Hugging Face)
+    access_url: https://huggingface.co/datasets/EuroScrape/france-business-failures-monthly/resolve/main/data.csv
+  - name: Same series, Kaggle mirror (CSV)
+    access_url: https://www.kaggle.com/datasets/euroscrape/france-business-failures-monthly
+  - name: BODACC commercial notices (source data, DILA)
+    access_url: https://bodacc-datadila.opendatasoft.com/explore/dataset/annonces-commerciales/
+references:
+  - title: Method, columns and yearly totals (dataset card)
+    reference: https://huggingface.co/datasets/EuroScrape/france-business-failures-monthly
