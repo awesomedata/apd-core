@@ -1,16 +1,17 @@
 ---
-title: USCIS Naturalization Civics Test (2025 & 2008), Live U.S. Officials & ZIP-to-District Dataset
+title: USCIS Naturalization Civics and English Test Open Dataset (2025 & 2008)
 homepage: https://github.com/ByKite/uscis-civics-test-dataset
-category: Government
+category: Education
 description: >
-  Schema-validated CC0-1.0 open dataset combining the 2025 (128-question, Form M-1778)
-  and 2008 (100-question, rev. 08/21) USCIS naturalization civics tests, live U.S.
-  federal/state/D.C./territorial/119th Congress officeholders, 33,791 U.S. Census
-  2020 ZCTA5-to-congressional-district mappings (with split-district ordering and
-  sub-1% GIS boundary sliver filtering), official Reading and Writing vocabulary lists,
-  50 vocabulary-verified practice sentences, and 40 plain-English N-400 legal terms.
-  Distributed in JSON, RFC 4180 CSV, and JSONL with JSON Schemas, Frictionless
-  datapackage manifests, SHA-256 checksums, and weekly automated sync.
+  CC0-1.0 educational dataset for U.S. naturalization test preparation, with
+  the 2025 (128-question, Form M-1778) and 2008 (100-question) civics question banks,
+  official reading and writing vocabulary, 50 vocabulary-verified practice
+  sentence pairs, and 40 plain-English N-400 interview terms. U.S. officeholder
+  records and 33,791 Census ZCTA5-to-congressional-district mappings support
+  location-dependent civics questions. The data are available in JSON, CSV,
+  and JSONL with schemas, data package manifests, and checksums. Officeholder
+  records have a weekly sync workflow. This is an independent resource, not
+  affiliated with USCIS.
 version: 2026.12.1
 keywords: uscis, citizenship test, civics test, naturalization, n-400, us congress, zcta5, congressional districts, us officials, United States, public domain, open data
 image:
@@ -28,8 +29,6 @@ publisher:
   - name: CivicsTutor Open Data Maintainers
     web: https://github.com/ByKite/uscis-civics-test-dataset
 organization:
-  - name: CivicsTutor Open Data Maintainers
-    web: https://civicstutor.com
 issued_time: 2026.12
 sources:
   - name: GitHub Open Dataset Repository
