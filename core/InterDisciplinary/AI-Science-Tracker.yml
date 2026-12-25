@@ -1,0 +1,22 @@
+---
+title: AI Science Tracker
+homepage: https://huggingface.co/datasets/marcello-pichini/ai-science-tracker
+category: InterDisciplinary
+description: Open catalog of about 5,400 scientific results obtained with AI (medicine, biology, chemistry, materials, math, physics, earth science, astronomy), each linked to its original source with an evidence level.
+version:
+keywords: AI for science, scientific discoveries, evidence level, catalog
+image:
+temporal:
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: CC BY 4.0
+publisher:
+organization:
+issued_time: 2026.11
+sources: []
