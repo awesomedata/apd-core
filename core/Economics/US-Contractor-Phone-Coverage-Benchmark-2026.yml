@@ -1,0 +1,33 @@
+---
+title: US Contractor Phone Coverage Benchmark 2026
+homepage: https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026
+category: Economics
+description: Open CC-BY-4.0 dataset auditing 7,749 readable US home-service contractor websites across 13 metro areas (HVAC, plumbing, electrical, roofing, and adjacent trades) on published office hours, 24/7 availability claims, answering-service mentions, AI receptionist adoption, and field-service management (FSM) software signals. Across websites with readable hours, 78% close by 6 PM, 32% advertise 24/7 coverage, and only 26 mention an answering service. Available as raw CSV and structured JSON API.
+version: 1.0
+keywords: small business, home services, contractors, hvac, plumbing, electrical, roofing, telecommunications, answering service, labor economics
+image:
+temporal: 2026
+spatial: United States (13 metro areas)
+access_level: public
+copyrights: CC-BY-4.0
+accrual_periodicity: annual
+specification:
+data_quality: true
+data_dictionary: https://oncrew.ai/resources/contractor-phone-coverage-study
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: OnCrew
+    web: https://oncrew.ai/
+organization:
+  - name: OnCrew
+    web: https://oncrew.ai/
+issued_time: 2026.10
+sources:
+  - name: US Contractor Phone Coverage Benchmark 2026 (CSV)
+    access_url: https://oncrew.ai/data/contractor-phone-coverage-study-2026.csv
+  - name: US Contractor Phone Coverage Benchmark 2026 (JSON API)
+    access_url: https://oncrew.ai/api/coverage-study.json
+references:
+  - title: Contractor Phone Coverage Study Methodology (7,749 Websites)
+    reference: https://oncrew.ai/resources/contractor-phone-coverage-study
