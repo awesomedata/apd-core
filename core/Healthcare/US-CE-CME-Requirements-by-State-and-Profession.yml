@@ -1,9 +1,9 @@
 ---
 title: US Continuing Education (CE/CME) Requirements by State and Profession
-homepage: https://doi.org/10.17632/z8kmpbw95c
+homepage: https://doi.org/10.5281/zenodo.23924693
 category: Healthcare
-description: License renewal rules for 14 US health professions (physicians, physician assistants, nurse practitioners, nurses, pharmacists, pharmacy technicians, dentists, dental hygienists, veterinarians, veterinary technicians, psychologists, social workers, counselors and marriage and family therapists) in the 50 states, DC and Puerto Rico. Each rule gives the required CE/CME hours, renewal period, mandatory topics, reporting method, the official state board source and the date it was checked. CSV and JSON, CC BY 4.0.
-version: 1.0
+description: License renewal rules for 17 US health professions (physicians, physician assistants, nurse practitioners, nurses, pharmacists, pharmacy technicians, dentists, dental hygienists, veterinarians, veterinary technicians, psychologists, social workers, counselors, marriage and family therapists, physical therapists, occupational therapists and speech-language pathologists) in the 50 states, DC and Puerto Rico. Each rule gives the required CE/CME hours, renewal period, mandatory topics, reporting method, the official state board source and the date it was checked. CSV and JSON, CC BY 4.0. New versions are deposited on Zenodo; the concept DOI always resolves to the latest one.
+version: 2026.12
 keywords: continuing education, CME, license renewal, nursing, pharmacy, state boards
 image:
 temporal: 2026
@@ -23,10 +23,10 @@ organization:
     web: https://medcehub.com/
 issued_time: 2026.11
 sources:
+  - name: Zenodo (latest version)
+    access_url: https://doi.org/10.5281/zenodo.23924693
   - name: Mendeley Data
     access_url: https://doi.org/10.17632/z8kmpbw95c
-  - name: Zenodo
-    access_url: https://doi.org/10.5281/zenodo.23924694
 references:
   - title:
     reference:
