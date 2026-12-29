@@ -1,0 +1,31 @@
+---
+title: MachinePass University Research Machines
+homepage: https://github.com/haquearsh/machinepass-data
+category: Education
+description: Open CC BY 4.0 inventory of 10,115 research and fabrication machines at 560 U.S. universities and related institutions, with 17,044 published external rate lines and 218 taxonomy entries. Compiled from public facility and fee-table pages. Personal contacts and internal rates are not included.
+version: 0.1.0
+keywords: universities, research equipment, core facilities, recharge centers, fee tables, open science.
+image:
+temporal: 2026
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0
+accrual_periodicity: irregular
+specification:
+data_quality: false
+data_dictionary: https://github.com/haquearsh/machinepass-data/blob/main/DATA_DICTIONARY.md
+language: en
+license: Creative Commons Attribution 4.0 International
+publisher:
+  - name: Arsh Haque
+    web: https://machinepass.tech/about
+organization:
+  - name:
+    web:
+issued_time: 2026.12
+sources:
+  - name: Public university core-facility and recharge-center fee schedules
+    access_url: https://github.com/haquearsh/machinepass-data
+references:
+  - title: MachinePass
+    reference: https://machinepass.tech
