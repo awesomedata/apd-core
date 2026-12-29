@@ -1,0 +1,33 @@
+﻿---
+title: Japan Food Composition Tables (8th edition, expanded 2023, flat CSV)
+homepage: https://github.com/w918968-sudo/jp-food-and-prefecture-data
+category: Government
+description: 2,538 foods x 57 nutrient fields flattened from the MEXT Standard Tables of Food Composition in Japan (8th edition, expanded 2023), with the March 2026 errata already applied. The official release is a workbook of merged header cells; this is a single UTF-8 CSV where the per-100g values keep the source notation (Tr for trace, - for not measured, ( ) for estimated) instead of silently zeroing them. A second CSV in the same repository carries population, ageing rate and population density for all 47 prefectures, with the as-of date on every row.
+version: "2026-11"
+keywords: food composition, nutrition, japan, MEXT, nutrient values, protein, calories, prefecture population, ageing rate, open data, CSV
+image:
+temporal: 2023 (8th edition, expanded), errata 2026-03
+spatial: Japan (national food items; 47 prefectures for the second CSV)
+access_level: public
+copyrights:
+accrual_periodicity: irregular (on each edition and errata release)
+specification: UTF-8 CSV, one header row, one unit per column, Tr/-/( ) kept verbatim
+data_quality: false
+data_dictionary: https://github.com/w918968-sudo/jp-food-and-prefecture-data/blob/master/DATA-DICTIONARY.md
+language: en
+license: CC BY 4.0 (values themselves are not subject to copyright; attribution and the indication of processing are required by the source terms)
+publisher:
+  - name: Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan
+    web: https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html
+organization:
+  - name: Extracted and reshaped as a CSV by an independent project
+    web: https://github.com/w918968-sudo/jp-food-and-prefecture-data
+issued_time: 2026.11
+sources:
+  - name: Standard Tables of Food Composition in Japan, 8th edition, expanded 2023 (with the 2026-03-27 errata)
+    access_url: https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html
+  - name: Population estimates and the area survey used for the second CSV
+    access_url: https://www.stat.go.jp/data/jinsui/
+references:
+  - title: DATA-DICTIONARY (column by column, notation rules, rebuild script)
+    reference: https://github.com/w918968-sudo/jp-food-and-prefecture-data/blob/master/DATA-DICTIONARY.md
