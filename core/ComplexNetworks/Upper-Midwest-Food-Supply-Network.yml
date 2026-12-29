@@ -1,0 +1,22 @@
+---
+title: Upper Midwest Food Supply Network
+homepage: https://github.com/lodge-data/upper-midwest-food-supply-network
+category: ComplexNetworks
+description: Supply chain knowledge graph of 343,318 nodes and 332,318 edges linking Upper Midwest food facilities, operators, products, inspections, enforcement actions, recalls, contracts and weather events. CSV and RDF downloads with schema, sources and checksums.
+version: 2026.07.26
+keywords: supply chain, food safety, knowledge graph, network analysis, recalls, inspections
+image:
+temporal:
+spatial: Upper Midwest, United States
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary: https://github.com/lodge-data/upper-midwest-food-supply-network#download
+language: en
+license: ODC-By 1.0
+publisher: Lodge Labs, Inc.
+organization: Lodge Labs, Inc.
+issued_time: 2026.07
+sources: []
