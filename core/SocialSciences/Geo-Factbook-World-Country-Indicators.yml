@@ -1,0 +1,20 @@
+---
+title: Geo Factbook World Country Indicators
+homepage: https://doi.org/10.5281/zenodo.24830136
+category: SocialSciences
+description: 176 country-level indicators (population, economy, health, education, environment) for 296 countries, territories and regions, 1960-2026, in one tidy CSV with ISO codes, per-value source and licence. Compiled from World Bank, UN, FAO, IMF, UNDP, UNESCO and CIA World Factbook data.
+version: 2026-12-04
+keywords: countries, statistics, demographics, economics, development indicators
+image:
+temporal: 1960-2026
+spatial: World
+access_level: public
+copyrights:
+accrual_periodicity: quarterly
+specification:
+data_quality: false
+data_dictionary: https://huggingface.co/datasets/geofactbook/world-country-indicators
+language: en
+license: CC BY 4.0
+issued_time: 2026.12
+sources: [{name: Geo Factbook, access_url: "https://geofactbook.com"}]
