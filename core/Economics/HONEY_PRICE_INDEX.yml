@@ -27,6 +27,10 @@ issued_time: '2026-09-09'
 sources:
   - name: USDA-derived honey price observations CSV
     access_url: https://rawhoneyguide.com/price-data/honey-price-index.csv
+  - name: Hugging Face dataset mirror
+    access_url: https://huggingface.co/datasets/samfrench9/honey-price-index
+  - name: Kaggle dataset mirror
+    access_url: https://www.kaggle.com/datasets/samf6969/honey-price-index
 references:
   - title: Honey Price Index methodology, source attribution and limitations
     reference: https://rawhoneyguide.com/tools/honey-price-compare/methodology
