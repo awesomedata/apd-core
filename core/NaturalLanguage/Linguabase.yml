@@ -1,0 +1,33 @@
+---
+title: Linguabase
+homepage: https://doi.org/10.5281/zenodo.20788427
+category: NaturalLanguage
+description: A dataset of how English words and phrases relate, released under CC0. Thirteen tables, among them vocabulary, associations, senses, antonyms, word families, definitions and clues, each as .parquet and .tsv.gz. A core of 400,000 curated headwords; about 2 million terms, ranked by familiarity, and 250 million+ relationships in the full release.
+version: 1.1
+keywords: word associations, word senses, antonyms, word families, definitions, lexical semantics, English
+image:
+temporal:
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: CC0-1.0
+publisher:
+  - name: IDEA.org
+    web:
+organization:
+  - name: IDEA.org
+    web:
+issued_time: 2026-11-30
+sources:
+  - name: Zenodo (DOI 10.5281/zenodo.20788427)
+    access_url: https://doi.org/10.5281/zenodo.20788427
+  - name: Hugging Face
+    access_url: https://huggingface.co/datasets/linguabase/linguabase
+references:
+  - title:
+    reference:
