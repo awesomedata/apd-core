@@ -1,0 +1,18 @@
+---
+title: FameMetric paired social profile ranks
+homepage: https://famemetric.com/data/paired-social-profile-ranks/ig-x.csv
+category: SocialNetworks
+description: Dated follower counts and within-sample ranks for the same public profiles across Instagram and X, Facebook and X, and Facebook and Instagram. Tables include source URLs and precision flags. The matched samples do not represent whole-platform rankings.
+keywords: social media, follower counts, paired rankings, Instagram, Facebook, X
+access_level: public
+language: en
+publisher:
+  - name: FameMetric
+    web: https://famemetric.com/en/research/social-profile-coverage
+sources:
+  - name: Instagram and X paired ranks
+    access_url: https://famemetric.com/data/paired-social-profile-ranks/ig-x.csv
+  - name: Facebook and X paired ranks
+    access_url: https://famemetric.com/data/paired-social-profile-ranks/fb-x.csv
+  - name: Facebook and Instagram paired ranks
+    access_url: https://famemetric.com/data/paired-social-profile-ranks/fb-ig.csv
