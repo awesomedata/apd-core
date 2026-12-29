@@ -1,0 +1,33 @@
+---
+title: Synthetic Korean firm-level records, manufacturing and professional services 2024 (synthetic-firms-kr)
+homepage: https://github.com/syntab-kr/synthetic-firms-kr
+category: Economics
+description: Synthetic firm-level records for Korea (reference year 2024) generated from published aggregate tables of Korean official statistics (KOSIS) - 611,107 manufacturing firms and 355,406 professional, scientific and technical services firms, with industry, province, size class, legal form, employees, sales and firm age, plus experimental column files and template-based Korean firm descriptions. These are not real firms and not official statistics; large-firm employee counts and sales are blanked, and some experimental columns are explicitly unvalidated (documented with validation grades). The generating scripts use only the Python standard library and reproduce the released files byte for byte. Intended for test databases, teaching and sampling-design exercises, and LLM-based survey pretests where real firm microdata cannot be shared.
+version: 4.5
+keywords: synthetic data, firm-level data, Korea, KOSIS, manufacturing, small and medium enterprises, official statistics, microdata
+image:
+temporal: 2024
+spatial: South Korea
+access_level: public
+copyrights: syntab-kr (synthetic records and documentation, CC BY 4.0; code MIT); KOSIS source tables keep their publishers' terms of use
+accrual_periodicity: irregular
+specification:
+data_quality: false
+data_dictionary: https://github.com/syntab-kr/synthetic-firms-kr/blob/main/docs/data_dictionary_en.md
+language: ko, en
+license: CC BY 4.0
+publisher:
+  - name: syntab-kr
+    web: https://github.com/syntab-kr
+organization:
+  - name: syntab-kr
+    web: https://github.com/syntab-kr
+issued_time: 2026.12
+sources:
+  - name: Hugging Face dataset
+    access_url: https://huggingface.co/datasets/syntab-kr/synthetic-firms-kr
+  - name: Zenodo archive (all versions)
+    access_url: https://doi.org/10.5281/zenodo.24652090
+references:
+  - title: Methods and validation (Korean)
+    reference: https://github.com/syntab-kr/synthetic-firms-kr/blob/main/docs/%EB%B0%A9%EB%B2%95%EA%B3%BC_%EA%B2%80%EC%A6%9D.md
