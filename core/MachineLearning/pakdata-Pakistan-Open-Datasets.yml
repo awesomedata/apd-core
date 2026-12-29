@@ -1,0 +1,22 @@
+---
+title: pakdata - Pakistan Open Datasets for Machine Learning
+homepage: https://github.com/junaidaslam2006/pakData
+category: MachineLearning
+description: >-
+  Eight openly licensed Pakistan-specific tabular datasets prepared for machine learning:
+  daily weather for 16 cities 2016-2025 (ERA5), daily PM2.5 and air quality for 10 cities
+  2022-2025 (CAMS), 2023 census indicators for 136 districts (Pakistan Bureau of Statistics),
+  World Bank indicators 1960-2025, FAOSTAT production of 79 crops 1961-2024, USGS earthquakes
+  M4+ 1973-2025, UNOSAT 2022 flood exposure for 160 districts, and 575 GeoNames places.
+  Each dataset has a data card and a reproducible build script.
+keywords: Pakistan, South Asia, tabular data, machine learning, weather, air quality, census, floods, earthquakes, crops, economy
+spatial: Pakistan
+access_level: public
+language: en
+license: CC BY 4.0, CC BY-SA 4.0, US public domain and PBS open licence (per dataset; see DATA_LICENSES.md)
+publisher:
+  - name: pakdata contributors
+    web: https://github.com/junaidaslam2006/pakData
+references:
+  - title: Zenodo archive
+    reference: https://doi.org/10.5281/zenodo.24662545
