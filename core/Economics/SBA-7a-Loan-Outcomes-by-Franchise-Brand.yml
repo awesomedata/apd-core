@@ -1,0 +1,30 @@
+---
+title: SBA 7(a) Loan Outcomes by Franchise Brand
+homepage: https://franchiseloanstats.com/data/
+category: Economics
+description: Charge-off rates with 95% Wilson confidence intervals for SBA 7(a) loans to 1,342 US franchise brands, computed from the SBA's public 7(a) FOIA loan files (about 1.98 million loans since FY1991) joined to the SBA Franchise Directory. Rates use loans approved FY2012-2021 so they have had time to season; brands below 10 seasoned loans get no rate and below 30 are not ranked. Also loan counts, median loan size and initial interest rate. One CSV, refreshed when the SBA updates its files. Free, no signup.
+version: 2026-09-30
+keywords: SBA, small business, franchise, loans, charge-off, default, FOIA, economics, public records
+image:
+temporal: 1991-2026
+spatial: United States
+access_level: public
+copyrights: CC-BY-4.0
+accrual_periodicity: quarterly
+specification:
+data_quality: true
+data_dictionary: https://franchiseloanstats.com/methodology/
+language: en
+license: CC-BY-4.0
+publisher:
+  - name: Franchise Loan Stats
+    web: https://franchiseloanstats.com
+organization:
+  - name: Franchise Loan Stats
+    web: https://franchiseloanstats.com
+issued_time: 2026.11
+sources:
+  - name: Brand table (CSV)
+    access_url: https://franchiseloanstats.com/data/franchise-loan-stats-brands.csv
+  - name: GitHub repository (pipeline and data)
+    access_url: https://github.com/joakimarvidsson/franchise-loan-stats
