@@ -1,0 +1,31 @@
+---
+title: SWR-Bench Multi-View Hyperspectral Benchmark
+homepage: https://huggingface.co/datasets/ming0531/SWR-Bench
+category: ImageProcessing
+description: Synthetic multi-view hyperspectral benchmark for 3D hyperspectral unmixing. 8 indoor and outdoor worlds plus 4 City variants (12 datasets, 2,364 views) rendered with measured reflectance spectra (ECOSTRESS, USGS). Each view has a 64-band radiance cube (420-980 nm, noisy and clean) with pixel-aligned material maps, sub-pixel abundances, shading coefficients, instances, depth, normals and NeRF-convention camera poses, with fixed train/val/test splits.
+version: 1.0
+keywords: hyperspectral imaging, spectral unmixing, abundance estimation, material segmentation, novel view synthesis, Gaussian splatting, NeRF, synthetic data.
+image: https://ming053l.github.io/images/web/swr-query-preview.webp
+temporal:
+spatial: 960*540
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: http://creativecommons.org/licenses/by/4.0
+publisher:
+  - name:
+    web:
+organization:
+  - name:
+    web:
+issued_time: 2026.10
+sources:
+  - name: SWR-Bench (Hugging Face)
+    access_url: https://huggingface.co/datasets/ming0531/SWR-Bench
+references:
+  - title: "Spectral World Renderer: Unified 3D Hyperspectral Unmixing"
+    reference: https://arxiv.org/abs/2610.19520
