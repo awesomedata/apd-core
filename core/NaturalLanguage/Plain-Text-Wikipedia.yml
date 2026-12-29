@@ -1,0 +1,31 @@
+---
+title: Plain Text Wikipedia (Simple English)
+homepage: https://doi.org/10.5281/zenodo.24148436
+category: NaturalLanguage
+description: Clean plain-text articles from Simple English Wikipedia, extracted from Wikimedia dumps and published in Parquet format for NLP research and language-model training. Flagship edition of the PlainTextWikipedia fleet, which applies the same pipeline to 200+ Wikipedia languages with editions on Kaggle, Hugging Face and Zenodo. Used as a corpus in EMNLP Findings 2025 and PLDI 2026 papers.
+version:
+keywords: wikipedia, plain text corpus, natural language processing, language modeling, parquet, Simple English
+image:
+temporal:
+spatial:
+access_level: public
+copyrights:
+accrual_periodicity:
+specification:
+data_quality: false
+data_dictionary:
+language: en
+license: CC BY-SA 4.0
+publisher:
+  - name: Alexander Huso (ffatty)
+    web: https://www.kaggle.com/ffatty
+organization:
+  - name:
+    web:
+issued_time:
+sources:
+  - name: Wikimedia dumps - Simple English Wikipedia
+    access_url: https://dumps.wikimedia.org/simplewiki/latest
+references:
+  - title:
+    reference:
