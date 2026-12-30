@@ -1,0 +1,33 @@
+---
+title: Craft Quantities Construction Quantity Data and Benchmark
+homepage: https://github.com/Axelima/craftquantities-open-data
+category: Architecture
+description: Machine-readable construction quantity data in Parquet and JSONL. It covers 1,257 calculator definitions with 5,018 typed inputs and units; 3,820 test vectors with expected values, tolerances and worked steps; 28 formulas; 137 units with exact conversion factors; 50 reference tables (1,773 rows), each row carrying its own source; a 153-concept US/CA/UK/AU construction glossary; a codes-and-standards register; and a corrections ledger. It also includes a 3,820-item numerical reasoning benchmark with a no-network scoring script.
+version: 1.9.0
+keywords: construction, building materials, quantity takeoff, civil engineering, units, reference tables, benchmark, Parquet, JSONL
+image:
+temporal: 2026
+spatial: US, Canada, UK, Australia
+access_level: public
+copyrights: Craft Quantities
+accrual_periodicity: irregular
+specification:
+data_quality: true
+data_dictionary: https://github.com/Axelima/craftquantities-open-data/blob/main/README.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Zenodo
+    web: https://doi.org/10.5281/zenodo.24679327
+organization:
+  - name: Craft Quantities
+    web: https://craftquantities.com
+issued_time: 2026.11
+sources:
+  - name: Zenodo (DOI 10.5281/zenodo.24679327)
+    access_url: https://doi.org/10.5281/zenodo.24679327
+  - name: Hugging Face
+    access_url: https://huggingface.co/datasets/Craftquantities/craftquantities-open-data
+references:
+  - title: Craft Quantities open data documentation
+    reference: https://craftquantities.com/developers/open-data/
