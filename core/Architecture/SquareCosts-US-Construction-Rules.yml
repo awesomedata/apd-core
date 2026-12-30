@@ -1,0 +1,33 @@
+---
+title: SquareCosts Open Data - US Residential Construction Rules, Permit Offices and Housing Stock
+homepage: https://github.com/colchislab/squarecosts-open-data
+category: Architecture
+description: Source-linked tables for home building in the 50 US states and DC. 274 state rules (contractor licensing thresholds, residential and energy code editions, owner-builder and permit rules, sales tax on construction work, home-improvement contract rules, design climate values such as frost depth, snow, wind and seismic), each with an official source URL and check date; building permit offices for 351 US cities (all places with 100,000+ people and every state capital); housing stock by state from ACS 2024; FEMA National Risk Index 2025 building-loss ratings by state. CSV, no login.
+version: 1.0.0
+keywords: building codes, contractor licensing, building permits, construction, housing stock, FEMA National Risk Index, ACS, United States, CSV
+image:
+temporal: 2024-2026
+spatial: United States (50 states and DC)
+access_level: public
+copyrights:
+accrual_periodicity: Quarterly
+specification:
+data_quality: false
+data_dictionary: https://github.com/colchislab/squarecosts-open-data#columns
+language: en
+license: CC BY 4.0
+publisher:
+  - name: Zenodo
+    web: https://doi.org/10.5281/zenodo.24744752
+organization:
+  - name: Colchis Lab LLC (SquareCosts Research Team)
+    web: https://colchislab.com
+issued_time: 2026.12
+sources:
+  - name: GitHub repository (CSV files)
+    access_url: https://github.com/colchislab/squarecosts-open-data/tree/main/data
+  - name: Zenodo archive (DOI 10.5281/zenodo.24744752)
+    access_url: https://doi.org/10.5281/zenodo.24744752
+references:
+  - title: Method and column definitions
+    reference: https://github.com/colchislab/squarecosts-open-data#method
