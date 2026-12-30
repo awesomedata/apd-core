@@ -1,0 +1,35 @@
+---
+title: US Paycheck Withholding Rules 2026 (federal, FICA and 44 states + DC)
+homepage: https://github.com/96ssg/us-paycheck-withholding-data
+category: Economics
+description: "Machine-readable 2026 employee paycheck withholding rules for the United States. Federal income tax withholding from IRS Publication 15-T (percentage-method tables), Social Security and Medicare rates, supplemental wage rates, and state income tax withholding for 44 states and the District of Columbia: withholding method, brackets or tables, allowances, standard deductions, and employee-paid state payroll taxes (SDI, PFML, UI where they apply). One JSON file per state plus a states CSV summary. Every file carries a sources array with the official IRS or state tax agency document URL and the date it was last checked; where a state has not published a 2026 edition the file says so. Not yet included: AZ, MA, MI, ND, RI, WY. Directly downloadable from GitHub, no login."
+version: "2026"
+keywords: payroll, paycheck, withholding, income tax, FICA, IRS Publication 15-T, state income tax, SDI, PFML, United States
+image:
+temporal: 2026
+spatial: United States
+access_level: public
+copyrights: compilation by 96 Pay under CC BY 4.0; source publications are public documents of the IRS and state tax agencies
+accrual_periodicity: daily (one state re-checked against its sources per day)
+specification:
+data_quality: true
+data_dictionary: https://github.com/96ssg/us-paycheck-withholding-data#files
+language: en
+license: CC BY 4.0
+publisher:
+  - name: 96 Pay
+    web: https://pay.96ssg.com/
+organization:
+  - name: Internal Revenue Service and state tax agencies (source documents)
+    web: https://www.irs.gov/publications/p15t
+issued_time: 2026.12
+sources:
+  - name: State withholding rules (JSON, one file per state)
+    access_url: https://github.com/96ssg/us-paycheck-withholding-data/tree/main/data/2026/states
+  - name: States summary (CSV)
+    access_url: https://raw.githubusercontent.com/96ssg/us-paycheck-withholding-data/main/data/2026/states.csv
+  - name: Federal tables (JSON)
+    access_url: https://raw.githubusercontent.com/96ssg/us-paycheck-withholding-data/main/data/2026/national/federal.json
+references:
+  - title: Methodology
+    reference: https://pay.96ssg.com/methodology/
