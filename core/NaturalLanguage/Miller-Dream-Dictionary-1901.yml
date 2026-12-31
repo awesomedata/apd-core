@@ -1,0 +1,35 @@
+---
+title: Miller's Ten Thousand Dreams Interpreted (1901), structured
+homepage: https://huggingface.co/datasets/npobognik/miller-dream-dictionary
+category: NaturalLanguage
+description: Gustavus Hindman Miller's 1901 dream dictionary turned from a scanned plain text into structured data. 2,261 headword entries and 5,126 interpretation paragraphs (about 125,000 words), with the page of the 1901 edition from the book's own index and its "See ..." cross-references. JSONL and CSV; the build script is included. A historical text, kept unchanged, with its OCR and content limitations documented in the dataset card.
+version: 1.0
+keywords: dreams, dream dictionary, folklore, historical text, public domain, 19th century
+image:
+temporal: 1901
+spatial:
+access_level: public
+copyrights: The original text (1901) is in the public domain.
+accrual_periodicity:
+specification: https://huggingface.co/datasets/npobognik/miller-dream-dictionary#files
+data_quality: false
+data_dictionary: https://huggingface.co/datasets/npobognik/miller-dream-dictionary#entries
+language: en
+license: CC0 1.0
+publisher:
+  - name:
+    web:
+organization:
+  - name:
+    web:
+issued_time: 2026.12
+sources:
+  - name: Hugging Face
+    access_url: https://huggingface.co/datasets/npobognik/miller-dream-dictionary
+  - name: GitHub
+    access_url: https://github.com/siteboss777-lgtm/miller-dream-dictionary
+  - name: Zenodo (DOI 10.5281/zenodo.24792457)
+    access_url: https://doi.org/10.5281/zenodo.24792457
+references:
+  - title:
+    reference:
