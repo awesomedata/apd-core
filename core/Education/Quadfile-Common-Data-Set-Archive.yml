@@ -1,12 +1,13 @@
 ---
 title: Quadfile Common Data Set Archive
-homepage: https://www.quadfile.org/snapshots/latest/manifest.json
+homepage: https://github.com/bolewood/quadfile
 category: Education
 description: >-
   Structured Common Data Set extracts for U.S. colleges, with source-labeled
   IPEDS and College Scorecard baselines. No account required. Bulk snapshots
-  (JSONL/JSON) are published at the homepage URL; the interactive archive and
-  no-auth API are at https://www.quadfile.org. As of 2026-12-05 the archive
+  (JSONL/JSON) are published at
+  https://www.quadfile.org/snapshots/latest/manifest.json; the interactive
+  archive and no-auth API are at https://www.quadfile.org. As of 2026-12-05 the archive
   held 6,230 original school reports from 755 colleges (1997–2026) and federal
   baselines for 6,322 institutions. Original CDS documents belong to the
   schools; federal figures remain federal. Code is at
