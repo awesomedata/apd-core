@@ -55,7 +55,7 @@ jobs:
       # actions/github-script lets us call the GitHub API with a few lines of
       # JavaScript, with no need to install anything.
       - name: Comment on and close the PR
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             // Pull out the bits of the event we need.
